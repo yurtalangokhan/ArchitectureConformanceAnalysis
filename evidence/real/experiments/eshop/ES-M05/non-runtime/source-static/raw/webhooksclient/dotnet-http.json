@@ -1,0 +1,125 @@
+{
+  "engine_requested": "OSS",
+  "errors": [],
+  "paths": {
+    "scanned": [
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Endpoints\\AuthenticationEndpoints.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Endpoints\\WebhookEndpoints.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Extensions\\Extensions.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\GlobalUsings.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\IntegrationEvents\\ESM05OrderStatusSubscription.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Program.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\HooksRepository.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebhookClientOptions.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebhookData.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebHookReceived.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebhookResponse.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebHooksClient.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebhookSubscriptionRequest.cs",
+      "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Services\\WebhookType.cs"
+    ]
+  },
+  "profiling_results": [],
+  "results": [
+    {
+      "check_id": "E.Repositories.PythonProjects.ArchitectureDrift.rules.semgrep.packs.archdrift.dotnet.http-client-base-address",
+      "end": {
+        "col": 104,
+        "line": 25,
+        "offset": 1052
+      },
+      "extra": {
+        "engine_kind": "OSS",
+        "fingerprint": "requires login",
+        "lines": "requires login",
+        "message": "ARCHDRIFT_TARGET=\"http://webhooks-api\"",
+        "metadata": {
+          "archdrift": {
+            "interaction": "SERVICE_CALL",
+            "protocol": "http"
+          }
+        },
+        "severity": "INFO",
+        "validation_state": "NO_VALIDATOR"
+      },
+      "path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M05\\src\\WebhookClient\\Extensions\\Extensions.cs",
+      "start": {
+        "col": 9,
+        "line": 25,
+        "offset": 957
+      }
+    }
+  ],
+  "skipped_rules": [],
+  "time": {
+    "fixpoint_timeouts": [],
+    "matching_time": {
+      "per_file_and_rule_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "total_time": 0.0,
+      "very_slow_rules_on_files": [],
+      "very_slow_stats": {
+        "count_ratio": 0.0,
+        "time_ratio": 0.0
+      }
+    },
+    "max_memory_bytes": 119243520,
+    "parsing_time": {
+      "per_file_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "total_time": 0.0,
+      "very_slow_files": [],
+      "very_slow_stats": {
+        "count_ratio": 0.0,
+        "time_ratio": 0.0
+      }
+    },
+    "prefiltering": {
+      "file_level_time": 0.0,
+      "project_level_time": 0.0,
+      "rules_matched_ratio": 0.07142857142857142,
+      "rules_selected_ratio": 0.07142857142857142,
+      "rules_with_file_prefilters_ratio": 1.0,
+      "rules_with_project_prefilters_ratio": 0.0
+    },
+    "profiling_times": {
+      "config_time": 0.16623497009277344,
+      "core_time": 0.571068286895752,
+      "ignores_time": 0.0010013580322265625,
+      "total_time": 0.7622957229614258
+    },
+    "rules": [],
+    "rules_parse_time": 0.009702682495117188,
+    "scanning_time": {
+      "per_file_time": {
+        "mean": 0.005240355219159808,
+        "std_dev": 9.262914759677662e-05
+      },
+      "total_time": 0.0733649730682373,
+      "very_slow_files": [],
+      "very_slow_stats": {
+        "count_ratio": 0.0,
+        "time_ratio": 0.0
+      }
+    },
+    "tainting_time": {
+      "per_def_and_rule_time": {
+        "mean": 0.0,
+        "std_dev": 0.0
+      },
+      "total_time": 0.0,
+      "very_slow_rules_on_defs": [],
+      "very_slow_stats": {
+        "count_ratio": 0.0,
+        "time_ratio": 0.0
+      }
+    },
+    "targets": [],
+    "total_bytes": 0
+  },
+  "version": "1.178.0"
+}

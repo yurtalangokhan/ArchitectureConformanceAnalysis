@@ -1,0 +1,375 @@
+{
+  "schema_version": "1.0",
+  "system_id": "eshop",
+  "variant": "ES-M03",
+  "observations": [
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "basket-api",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:31:resource:basket-api",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "catalog-api",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:37:resource:catalog-api",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "eventbus",
+        "type": "BROKER"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:9:resource:eventbus",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "identity-api",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:24:resource:identity-api",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "order-processor",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:48:resource:order-processor",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "ordering-api",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:41:resource:ordering-api",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "payment-processor",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:53:resource:payment-processor",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "postgres",
+        "type": "DATASTORE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:11:resource:postgres",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "redis",
+        "type": "DATASTORE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:8:resource:redis",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:71:resource:webapp",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "webhooks-api",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:56:resource:webhooks-api",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "webhooksclient",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:67:resource:webhooksclient",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "ordering-api",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "catalog-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:44:WithReference",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webhooksclient",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "webhooks-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:68:WithReference",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "basket-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:74:WithReference",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "catalog-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:75:WithReference",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "ordering-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "REPOSITORY_CONFIG",
+          "artifact": "src/eShop.AppHost/Program.cs",
+          "locator": "line:76:WithReference",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "catalog-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/WebApp/Extensions/Extensions.cs",
+          "locator": "line:34;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "ordering-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/WebApp/Extensions/Extensions.cs",
+          "locator": "line:38;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webhooksclient",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "webhooks-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/WebhookClient/Extensions/Extensions.cs",
+          "locator": "line:19;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    }
+  ]
+}
