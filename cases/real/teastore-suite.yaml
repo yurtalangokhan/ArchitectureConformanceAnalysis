@@ -1,0 +1,10 @@
+schema_version: '1.0'
+suite_id: architecture-drift-teastore-real
+metadata:
+  purpose: Empirical TeaStore controlled mutation evaluation.
+cases:
+- cases/real/teastore/TS-M01.yaml
+- cases/real/teastore/TS-M02.yaml
+- cases/real/teastore/TS-M03.yaml
+- cases/real/teastore/TS-M04.yaml
+- cases/real/teastore/TS-M05.yaml

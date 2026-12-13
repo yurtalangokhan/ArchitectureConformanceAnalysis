@@ -89,6 +89,9 @@ def paper_results(result: ExperimentSuiteResult) -> str:
 def main() -> None:
     parser = argparse.ArgumentParser(description="Evaluate the complete empirical master suite.")
     parser.add_argument("--project-root", type=Path, default=Path.cwd())
+    parser.add_argument(
+        "--paper", action="store_true", help="Also write the ICSA Results and Discussion draft.",
+    )
     args = parser.parse_args()
     root = args.project_root.resolve()
     case_paths = []
@@ -118,7 +121,10 @@ def main() -> None:
     result = run_suite(project_root=root, suite_file=suite_file)
     output = root / "results" / "real-experiments" / "master"
     print(write_suite_reports(result=result, output_dir=output))
-    (output / "icsa-2027-results-discussion.md").write_text(paper_results(result), encoding="utf-8")
+    if args.paper:
+        (output / "icsa-2027-results-discussion.md").write_text(
+            paper_results(result), encoding="utf-8",
+        )
 
 
 if __name__ == "__main__":

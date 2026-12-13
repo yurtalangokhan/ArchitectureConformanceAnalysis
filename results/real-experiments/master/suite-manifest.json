@@ -1,0 +1,857 @@
+{
+  "cases": [
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/astronomy-shop/AS-M01.yaml",
+          "sha256": "4517d991df240349300b5a5099c8c778b89402efca6228fa0ac376b3c8d83e53",
+          "size_bytes": 1157
+        },
+        {
+          "path": "contracts/astronomy-shop.yaml",
+          "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+          "size_bytes": 1986
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/observations.json",
+          "sha256": "25545b5203c05c39301cbd604cb0e6dfaedd8143ffca7e2daa7651a0b0558dd6",
+          "size_bytes": 49721
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/baseline.execution.json",
+          "sha256": "c50f811df148b477a0916238abe70bf5d316b8fe520e5433dc0173ba7eec7c2c",
+          "size_bytes": 429
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/baseline.otlp.json",
+          "sha256": "ebc4f91ff98e55fba8d88bdfe0ba4808160162d8cc6dde27b2666e7d25b2b293",
+          "size_bytes": 1365769
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.execution.json",
+          "sha256": "efa9caf50a86fb3f22a8949f68437df61207f14dcd6d1f95038591253909925d",
+          "size_bytes": 564
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.otlp.json",
+          "sha256": "93580a36967f45fb1f89d78cc40031af1dc8b651793b046ff49a2143ff51ef4b",
+          "size_bytes": 721408
+        },
+        {
+          "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+          "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+          "size_bytes": 1606
+        },
+        {
+          "path": "mutations/astronomy-shop/AS-M01.yaml",
+          "sha256": "8bd1fe8c5984b695077179f70e546d9d4687e144806edb8ef61058bc682d6876",
+          "size_bytes": 904
+        }
+      ],
+      "case_file": "cases/real/astronomy-shop/AS-M01.yaml",
+      "input_fingerprint": "1db6ed29c44bf490a8fe4b3212ac908dd4ce3981206e72383282f089930832d0",
+      "mutation_id": "AS-M01",
+      "system_id": "astronomy-shop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/astronomy-shop/AS-M02.yaml",
+          "sha256": "cf9e3701d4c797dce7e7f407e2543bfafb16e85d45c81b3d7b6da12aef2b8225",
+          "size_bytes": 1157
+        },
+        {
+          "path": "contracts/astronomy-shop.yaml",
+          "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+          "size_bytes": 1986
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/observations.json",
+          "sha256": "256702a8b2276e96aec93a942bf9780341ed93326e8e95253c6840b71444b653",
+          "size_bytes": 50321
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.execution.json",
+          "sha256": "2a36bab0f0ccff1201db936426697ef860e07b0fe775ba44faa7c1a3eb77af7d",
+          "size_bytes": 429
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.otlp.json",
+          "sha256": "5bdd9a10097ed452bc37a635f701e7ec01db8ab36e04a188e12b5252f592a5cd",
+          "size_bytes": 759943
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.execution.json",
+          "sha256": "e8356daf452065bfd90601531cf1050e3ae00b71e4acbec7388ec112a7a56c6d",
+          "size_bytes": 564
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.otlp.json",
+          "sha256": "ae53a934878e0d6206836af39c25af722aff8c26a6a8364bbe1d75338e22950c",
+          "size_bytes": 657902
+        },
+        {
+          "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+          "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+          "size_bytes": 1606
+        },
+        {
+          "path": "mutations/astronomy-shop/AS-M02.yaml",
+          "sha256": "7e16f63295b5564da3da6afbcc9af7a6105a7602e2710e6527e77217be745845",
+          "size_bytes": 600
+        }
+      ],
+      "case_file": "cases/real/astronomy-shop/AS-M02.yaml",
+      "input_fingerprint": "76c693fb31282ea88b0404c3c9e148343f1e088202222968e04ff5ae4e63645f",
+      "mutation_id": "AS-M02",
+      "system_id": "astronomy-shop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/astronomy-shop/AS-M03.yaml",
+          "sha256": "6ae9fe1d37d83b1e0ce54450339f9e008c59af87672e72907944838548f38d94",
+          "size_bytes": 1157
+        },
+        {
+          "path": "contracts/astronomy-shop.yaml",
+          "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+          "size_bytes": 1986
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/observations.json",
+          "sha256": "e8b2c1ca8c3f93f451500c42320f441f4c09c95dc99eccb8e90edf216b1657f9",
+          "size_bytes": 50929
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.execution.json",
+          "sha256": "3123095672bb39767009d10802b2ef047d4df1cf1efedc2fbffa06808fafd9cf",
+          "size_bytes": 429
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.otlp.json",
+          "sha256": "21d8648f9ef9f346f1c9985cfc2429edafe498a31911b56b6b6d57cb4f230476",
+          "size_bytes": 1053644
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.execution.json",
+          "sha256": "7922db939ce20e0767a0f59958b410c2500bd58f27fd637a92158bdcd9285d14",
+          "size_bytes": 564
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json",
+          "sha256": "f39d3387258279f8eeb227ac2f317a58d62ad6d2da36cd76d20c3555944ba055",
+          "size_bytes": 1200821
+        },
+        {
+          "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+          "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+          "size_bytes": 1606
+        },
+        {
+          "path": "mutations/astronomy-shop/AS-M03.yaml",
+          "sha256": "4d758475e97b24dfa67ba0a5653b5e2ae323c9cac36c7d104161e0a12c189aec",
+          "size_bytes": 536
+        }
+      ],
+      "case_file": "cases/real/astronomy-shop/AS-M03.yaml",
+      "input_fingerprint": "3abeddc54684aa6e0045152c2cb873504c1cd6b20ab022b667b15c58ac3d2176",
+      "mutation_id": "AS-M03",
+      "system_id": "astronomy-shop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/astronomy-shop/AS-M04.yaml",
+          "sha256": "2f32bcd5f3fc26fea1a5cc860ba3f76443eb131b6d69ec8c53808baa47ba753f",
+          "size_bytes": 1157
+        },
+        {
+          "path": "contracts/astronomy-shop.yaml",
+          "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+          "size_bytes": 1986
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/observations.json",
+          "sha256": "e008356b6af7fcbf242a146c9006333abd9b0fa1b4e3ecb7329a3097353e0491",
+          "size_bytes": 49721
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/baseline.execution.json",
+          "sha256": "50b874c1db673e51c5322282470462fc4bd463297371293458263477b13ec0d8",
+          "size_bytes": 429
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/baseline.otlp.json",
+          "sha256": "914a1faf50a9ed1514fed8e7e6d30afd01d05db80dffa97c6c6526cb1d26ba0d",
+          "size_bytes": 545955
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/mutant.execution.json",
+          "sha256": "e36d5b6083b6d558df67979c29b89ec750db2e48fd1ef4d29a1d32c4f97d0b71",
+          "size_bytes": 564
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/mutant.otlp.json",
+          "sha256": "8242b012372c4319015d4130ed8ad2d764c3cd522600a36df1540517e1519f91",
+          "size_bytes": 651673
+        },
+        {
+          "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+          "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+          "size_bytes": 1606
+        },
+        {
+          "path": "mutations/astronomy-shop/AS-M04.yaml",
+          "sha256": "c8871a0b05c92c8632b991a206bc92b82700e798033e8d72e078022f1df1140e",
+          "size_bytes": 603
+        }
+      ],
+      "case_file": "cases/real/astronomy-shop/AS-M04.yaml",
+      "input_fingerprint": "7b52a6cee8b478409ea300b6945bb948f9db7ecadecb7dfde89f68e4e00cf9e7",
+      "mutation_id": "AS-M04",
+      "system_id": "astronomy-shop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/astronomy-shop/AS-M05.yaml",
+          "sha256": "b51512438bf7e58f0c172774a6ad6dafb76dc289deb6a9489104514e4a3cfa1d",
+          "size_bytes": 1157
+        },
+        {
+          "path": "contracts/astronomy-shop.yaml",
+          "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+          "size_bytes": 1986
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/observations.json",
+          "sha256": "c06aa173af3c2c1cf22b340fc6824a3dbb551680c3e3af9cf4024ea0c84a5c44",
+          "size_bytes": 49721
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/baseline.execution.json",
+          "sha256": "bfced7280f8ba677cbd205a1c4c7270b6d599f243ffc278cdf846524af323443",
+          "size_bytes": 429
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/baseline.otlp.json",
+          "sha256": "a86ec5f5998fc75f618bc33adbb47873b2aa867311f05222c8f2abc6b6c261d9",
+          "size_bytes": 1714275
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.execution.json",
+          "sha256": "7510998f7d8ce865e42e51403cf68ffc1681d51fc00a38f6c85096202313c1be",
+          "size_bytes": 564
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.otlp.json",
+          "sha256": "f90a22d81d5ed226e41271ecef2b3737858bd55a67cafc1153b492ac0c81f2d7",
+          "size_bytes": 846099
+        },
+        {
+          "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+          "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+          "size_bytes": 1606
+        },
+        {
+          "path": "mutations/astronomy-shop/AS-M05.yaml",
+          "sha256": "1255155249fdc231b749e8322807bfe733f8988163902916ecab734770878c41",
+          "size_bytes": 561
+        }
+      ],
+      "case_file": "cases/real/astronomy-shop/AS-M05.yaml",
+      "input_fingerprint": "2cda4dbfc060d04ed3f85121c9a2d608e76d03e82a4df1921b616899c7d96753",
+      "mutation_id": "AS-M05",
+      "system_id": "astronomy-shop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/astronomy-shop/AS-M06.yaml",
+          "sha256": "f09438f832348522ab1dfdf2cd4181474c8f9443f867fbaac39155f9d8455933",
+          "size_bytes": 1157
+        },
+        {
+          "path": "contracts/astronomy-shop.yaml",
+          "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+          "size_bytes": 1986
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/observations.json",
+          "sha256": "36143cda57ac7932810d4a0750a2867e5fcaa9f16ab3d76994e2dcc267e5f31c",
+          "size_bytes": 49721
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/baseline.execution.json",
+          "sha256": "83432437d9b40ea73b7d9c3d1d55400a95c2e2c9a6a8a32b6dd42a6f61ce2685",
+          "size_bytes": 429
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/baseline.otlp.json",
+          "sha256": "05e56499c56de895806e5a4a1893edbf824f86fa87c4a17a568e22fbfd7f97fc",
+          "size_bytes": 442621
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.execution.json",
+          "sha256": "a993eafc83a7011d46a29a86a875d96897ec55c5cb94b4606ac2f38bce3832c6",
+          "size_bytes": 564
+        },
+        {
+          "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.otlp.json",
+          "sha256": "c341baa71bfed5aae5abad4a3abab0fabd05a0c674f327ff0d2b96cdfbe73fcb",
+          "size_bytes": 762175
+        },
+        {
+          "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+          "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+          "size_bytes": 1606
+        },
+        {
+          "path": "mutations/astronomy-shop/AS-M06.yaml",
+          "sha256": "7c53aafbd08bc1e13eca537a7eb0c07e45ac9b64ad75079a5f577e8f7ff5661c",
+          "size_bytes": 552
+        }
+      ],
+      "case_file": "cases/real/astronomy-shop/AS-M06.yaml",
+      "input_fingerprint": "9c5ec88f20732d247e4b7ba7c1724501231a6b18184b4356ad421b5a113a8e57",
+      "mutation_id": "AS-M06",
+      "system_id": "astronomy-shop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M01.yaml",
+          "sha256": "230a7ed368390d9584181f18d07a6690028e08671a8aaa157e26d077570a9cbc",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/non-runtime/observations.json",
+          "sha256": "aa1aaf95c8a0ac2797f3f5f5e79b2ede74e1bf237ac7ac3833d02808b6be2401",
+          "size_bytes": 8655
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.execution.json",
+          "sha256": "729d83ebd2170c9f193931b1ff3a035a6caf5b7a0c323fbbbde4a6f23f1234e3",
+          "size_bytes": 1191
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.otlp.json",
+          "sha256": "17fb0241f4f758d0a8251fd6f614122423be3bcb8b88e2ad85671920624cdde7",
+          "size_bytes": 207794
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.execution.json",
+          "sha256": "8c8cbae0cf77b56ba9f8de20d9fce48a6853c5638d5c352e61e712d68c6ff464",
+          "size_bytes": 1149
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+          "sha256": "7147660ea4580f1924b6de5f2e2d30bff2cf1103f3e25fb27f9c400638a83c64",
+          "size_bytes": 244923
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M01.yaml",
+          "sha256": "e07f323c641006b11f0f50d4b65d824ab789c0b13b59d4ca1af9f1f8c011484b",
+          "size_bytes": 515
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M01.yaml",
+      "input_fingerprint": "f33c166e4206771ecae1e88b6c60bb05aa4aff6628296b73975c5937247fa841",
+      "mutation_id": "ES-M01",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M02.yaml",
+          "sha256": "2202a7b739582bb429a6f637312cc62c788b400fdbdc136fd17a22d968c39658",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/non-runtime/observations.json",
+          "sha256": "8093c3959616e78392a78c0b2e21aea3d9a4a351de2d10623f99989d81fc8292",
+          "size_bytes": 9182
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.execution.json",
+          "sha256": "d236d889ec1dbc331f3571fa39bada5325ab00fc218e319969c652457b7c8a62",
+          "size_bytes": 1157
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.otlp.json",
+          "sha256": "e606221aaefec68fb57ec67489181aeaea684cad1c087454c99d27ca730c496f",
+          "size_bytes": 1195243
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.execution.json",
+          "sha256": "823d8797b2ad975fb0d2bdccddcf44175850b65e45ce6fd5bc12fa427ca42cf5",
+          "size_bytes": 1179
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.otlp.json",
+          "sha256": "afd9f0c92b1f90cb7e5b9c30b12fde8d96d7d7c431ebacba80dbd0b575d99a77",
+          "size_bytes": 1094771
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M02.yaml",
+          "sha256": "9f2bea57eb1b6e6494276e76e5ba46e786201a1d2362614bc3aa865781926161",
+          "size_bytes": 510
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M02.yaml",
+      "input_fingerprint": "ed8563fdcf7609276d09fca00c90c55b13d071bd4e63b96a3fb692564c49d9bc",
+      "mutation_id": "ES-M02",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M03.yaml",
+          "sha256": "107baab971069e361e6bce5d977b4b66f1bba7f92eaf19047f00195c5273239f",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/non-runtime/observations.json",
+          "sha256": "a8b2c2c3811a089246a8a9ce30c89112de3361beeaf06c18fd056ac7311b69eb",
+          "size_bytes": 9187
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.execution.json",
+          "sha256": "c954781d0c6f9723a00db3ef81448486baa10b8138da4041f7a32c6f53769821",
+          "size_bytes": 1185
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.otlp.json",
+          "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+          "size_bytes": 1234731
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.execution.json",
+          "sha256": "e046d1160c43e33967235cc048fb329c32adc2e28fa3e4c486ae8dffe115716f",
+          "size_bytes": 1182
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.otlp.json",
+          "sha256": "7d8ffa1ffbee9cafe40aee4d22ac8d247f5782fb0fe4fcacd32de40aa9689420",
+          "size_bytes": 1248719
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M03.yaml",
+          "sha256": "cf11036e1ca4ec5fe5f0192f514f263b818fd2c5f4a8452c033b7c52b7d3d2ac",
+          "size_bytes": 539
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M03.yaml",
+      "input_fingerprint": "4de8be8d1fb42092fb968c037059d348c3422f6a0d767d8a09c160cd5e1a9858",
+      "mutation_id": "ES-M03",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M04.yaml",
+          "sha256": "a5c78af547f11853785b17d1eb97a094eff238182f67816cf63a60c97ee5c15f",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/non-runtime/observations.json",
+          "sha256": "e0d6f11f2f90f109e9a05ac379a243b018c392f414f178b8b6526119a175aef6",
+          "size_bytes": 8655
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.execution.json",
+          "sha256": "081bfb15875ffb41eb421ab98afb936843d0d4882f85f542452c775feb3728e9",
+          "size_bytes": 1226
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.otlp.json",
+          "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+          "size_bytes": 1234731
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.execution.json",
+          "sha256": "d0fee4525a1bea8ca33ef357c7eca63a64d8a07ea2342bc06c276f7002b85704",
+          "size_bytes": 1183
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.otlp.json",
+          "sha256": "20bbcfa1f6daa3e3c5df6aabda558d8b2037529bf4b98274c0050ab681dd146f",
+          "size_bytes": 1249972
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M04.yaml",
+          "sha256": "3c30ada93a239cfebac4c37d9993c86e1c044dbe454f9a88c759fda04f4259d2",
+          "size_bytes": 563
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M04.yaml",
+      "input_fingerprint": "96c91f728dd9819eba74b009deca256cfb606af2efbb7b7edd8327a0a8f039aa",
+      "mutation_id": "ES-M04",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M05.yaml",
+          "sha256": "7560f24340402d5265a9ec53cba171fc55a9409a9583067e9265759d1edd0193",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/non-runtime/observations.json",
+          "sha256": "9ec8676e8cc21aabe0953584ca873189042b2002f77b1625954143b33820eb56",
+          "size_bytes": 8655
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.execution.json",
+          "sha256": "3fdecd6e9698c28d6a22d1c4a333a30ccdb2ca255e4e22f6981d361c2ebbb5dc",
+          "size_bytes": 1226
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.otlp.json",
+          "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+          "size_bytes": 1234731
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.execution.json",
+          "sha256": "accb858c8dad7671c2dc7c0ae8d54ed3514903f0410601b3a8990049dbc7dde7",
+          "size_bytes": 1196
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.otlp.json",
+          "sha256": "99d44c556eaa6dbb68f34ab7a47f4a143173f114e23438a32266c818bc6e9695",
+          "size_bytes": 1228502
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M05.yaml",
+          "sha256": "ac752dd1ca2673d7ac81d3051eaca7ec8f6cd22ae94365ade76b9a7c796d8aad",
+          "size_bytes": 631
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M05.yaml",
+      "input_fingerprint": "3f2875e1c8069fe43d54508a0f7d320f95ab379a6131ce139b37d99e6408af7d",
+      "mutation_id": "ES-M05",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M01.yaml",
+          "sha256": "48dd0f4be9bcf240ecda863dbfa4acb075f2b48a566cc9c2983837c40eef079b",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/non-runtime/observations.json",
+          "sha256": "4e4d6c747c967ea054b3d0ab4ad6111435d46ddab3be09caced4eac88658cb6f",
+          "size_bytes": 6572
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.execution.json",
+          "sha256": "7b0e77ea1496d214255f5d233dc2f8b103f5a37197433d476f4df0e58855d278",
+          "size_bytes": 1767
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.execution.json",
+          "sha256": "5b98f960ad5c303b171d6fe6d93c2037bf79ed58bfdf3b81b18a7cee622cfb5d",
+          "size_bytes": 1764
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.otlp.json",
+          "sha256": "16e5d773c3d4274730b3a566ec3f0b5671ca90176535a1ca1630aa3bbcf87196",
+          "size_bytes": 4028311
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M01.yaml",
+          "sha256": "960a20e15bc1adb5cc067dc0c266cb6d2dd2eaf952f8429cf868b21694a2625f",
+          "size_bytes": 520
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M01.yaml",
+      "input_fingerprint": "293b193b6bb44fcd8dd8efb005110b3326d43e3ec1ed705edb77320672e3b643",
+      "mutation_id": "TS-M01",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M02.yaml",
+          "sha256": "5f33a6ad84fc180f1f7ed9803f91981ae8bd3f1d4f16c932fa6753ab5cec2446",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/non-runtime/observations.json",
+          "sha256": "236034aff02edbf0ca432abd438c066445ec6547a8443361b6addebd3b9402dd",
+          "size_bytes": 7152
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.execution.json",
+          "sha256": "ed2a5d84fc0a56642cb8daa29f9d8783f3b913151df1a8aece71915a4437224a",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.execution.json",
+          "sha256": "f23db6308d85736c4cd5d03d72b4a0e85030fa3e65e0ba13f8ad3114bc1d56bb",
+          "size_bytes": 1765
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.otlp.json",
+          "sha256": "8063621ae118b97810da4bc5f99fd56e821614a950b2cc6b63a0d16023e6850a",
+          "size_bytes": 3610573
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M02.yaml",
+          "sha256": "3fd6fc39ac9a22a4dd5600d4b44ed5c8d2a4d74fb1c25789b2d27723ecd8834b",
+          "size_bytes": 498
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M02.yaml",
+      "input_fingerprint": "4bf32ad9fcd559b1037902470afec7a765bba01efb4313cf9d2fb65594bbf856",
+      "mutation_id": "TS-M02",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M03.yaml",
+          "sha256": "a1ebf275e2321a8aab460a3f30353633fecfe695f40ed4a814d84b04fc370703",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/non-runtime/observations.json",
+          "sha256": "cbe60bb26839cf1a831ccf67ee65696d43e0c5abde0182ad37079dd1de37fc91",
+          "size_bytes": 7164
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.execution.json",
+          "sha256": "5d221be7bfe835dfbcf510eff0db0a7280599a5de7789446982976798acb09b7",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.execution.json",
+          "sha256": "e4576f23dfd1fe30158c02ae2c2cc89181454bd73875340de92c374f312b65d3",
+          "size_bytes": 1764
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.otlp.json",
+          "sha256": "0124bc1241db9f1e735ed040fc2776b45c8282c2940cc3288674cc87d06cd64b",
+          "size_bytes": 4326588
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M03.yaml",
+          "sha256": "ce8945fa4607316c368bb298dc8985ad10cc49b56ee39bb9fd0cbe6724f25f0e",
+          "size_bytes": 535
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M03.yaml",
+      "input_fingerprint": "5c5515148650be8d113704fa4416ce6a8f8bc3a93d0415196972aec23f1a72ae",
+      "mutation_id": "TS-M03",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M04.yaml",
+          "sha256": "c7c723ba2fb7ed396e32c786ea3f07558f8b395d7439a189e48dc025805d32c9",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/non-runtime/observations.json",
+          "sha256": "93e03e4e85dd8e322c6223b98276f8da57f805f580d3895c6c0b097893b40a14",
+          "size_bytes": 6572
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.execution.json",
+          "sha256": "063f805414b11422305e6a6e0de36ac1a70fa91dc984b2246953d118440ba67a",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.execution.json",
+          "sha256": "06f84d04c640568fdb963d1b9b661fceb3dca50928a86227701b0173c8d4753e",
+          "size_bytes": 1765
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.otlp.json",
+          "sha256": "e78432d60b42686c389c01ae8347dab612cde4e589202e391c7cec7cfe20a5fd",
+          "size_bytes": 4952122
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M04.yaml",
+          "sha256": "92e46eb6ef4d2da624cc5070ce5d3a020d3d8608a650ba89799489f38bf3f8b1",
+          "size_bytes": 547
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M04.yaml",
+      "input_fingerprint": "f43bfa0392dd931ceae2cca56fc48149e94d72f34e0225984d70ac84958a37a2",
+      "mutation_id": "TS-M04",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M05.yaml",
+          "sha256": "7d0f275cad52b64cba8ef6ad2d2f0e517db6ae3ee11721797af9585bd1e11295",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/non-runtime/observations.json",
+          "sha256": "54b6492770a71a0699160604f181d044d428c325b36754ae07b76a920fd2dd3f",
+          "size_bytes": 6572
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.execution.json",
+          "sha256": "c1330468e77cf3b57ae754782ab610966d0858e1f5c930fdc6e849938e22d6c5",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.execution.json",
+          "sha256": "9b9d937988f7154e2f7d5ddbe18db68c9f72dfaae8a735c9f197cdb3688de535",
+          "size_bytes": 1764
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.otlp.json",
+          "sha256": "22b2203303a0a5dc3aadf2fa7a9b2e2ca7d566324164c466092cc97c04f7c10a",
+          "size_bytes": 4445025
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M05.yaml",
+          "sha256": "e54f70a2c057e39230fa41766229e154dcf6a33c70c4827ddda79737c4b3fbf2",
+          "size_bytes": 580
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M05.yaml",
+      "input_fingerprint": "5bdb7a3d261a7f17ed0fca2c22f74c9d6ad1908ffc70deda1ddcbd7a7368e000",
+      "mutation_id": "TS-M05",
+      "system_id": "teastore"
+    }
+  ],
+  "git_commit": "bee64e17c9e186fe972cf0d0b2619240f8473b3e",
+  "implementation_fingerprint": "6603539adafc3bb178435c6775afc3334f1d8773840769de2710200a4ade3a88",
+  "suite_file": "cases/real/master-suite.yaml",
+  "suite_fingerprint": "d01b5b0df24359264a5031f6a8d93483f584c0890c6ede028b8964365a96bce2",
+  "suite_id": "architecture-drift-real-master"
+}

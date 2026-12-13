@@ -1,0 +1,16 @@
+system_id,case_id,mutation_id,evidence_mode,structural_tp,structural_fp,structural_fn,structural_precision,structural_recall,structural_f1,contract_tp,contract_fp,contract_fn,contract_tn,not_evaluable_positive,not_evaluable_negative,contract_precision,contract_recall,contract_f1,evaluability_rate,expected_violations,detected_violations
+teastore,teastore-real-TS-M01,TS-M01,NON_RUNTIME,0,2,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,TS-C001,
+teastore,teastore-real-TS-M01,TS-M01,RUNTIME,1,5,0,0.167,1.000,0.286,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C001,TS-C001
+teastore,teastore-real-TS-M01,TS-M01,FUSED,1,7,0,0.125,1.000,0.222,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C001,TS-C001
+teastore,teastore-real-TS-M02,TS-M02,NON_RUNTIME,1,2,0,0.333,1.000,0.500,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C002,TS-C002
+teastore,teastore-real-TS-M02,TS-M02,RUNTIME,0,5,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,TS-C002,
+teastore,teastore-real-TS-M02,TS-M02,FUSED,1,7,0,0.125,1.000,0.222,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C002,TS-C002
+teastore,teastore-real-TS-M03,TS-M03,NON_RUNTIME,1,2,0,0.333,1.000,0.500,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C003,TS-C003
+teastore,teastore-real-TS-M03,TS-M03,RUNTIME,1,5,0,0.167,1.000,0.286,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C003,TS-C003
+teastore,teastore-real-TS-M03,TS-M03,FUSED,1,7,0,0.125,1.000,0.222,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C003,TS-C003
+teastore,teastore-real-TS-M04,TS-M04,NON_RUNTIME,0,2,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,TS-C004,
+teastore,teastore-real-TS-M04,TS-M04,RUNTIME,0,5,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,TS-C004,
+teastore,teastore-real-TS-M04,TS-M04,FUSED,0,7,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,TS-C004,
+teastore,teastore-real-TS-M05,TS-M05,NON_RUNTIME,0,2,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,TS-C005,
+teastore,teastore-real-TS-M05,TS-M05,RUNTIME,1,5,0,0.167,1.000,0.286,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C005,TS-C005
+teastore,teastore-real-TS-M05,TS-M05,FUSED,1,7,0,0.125,1.000,0.222,1,0,0,4,0,0,1.000,1.000,1.000,1.000,TS-C005,TS-C005

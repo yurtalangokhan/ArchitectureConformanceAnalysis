@@ -1,0 +1,32 @@
+schema_version: '1.0'
+case_id: teastore-real-TS-M04
+system_id: teastore
+variant: TS-M04
+baseline_graph: graphs/baseline/teastore/baseline.yaml
+contract_document: contracts/teastore.yaml
+mutation_oracle: mutations/teastore/TS-M04.yaml
+components:
+- id: webui
+  type: SERVICE
+- id: auth
+  type: SERVICE
+- id: recommender
+  type: SERVICE
+- id: persistence
+  type: SERVICE
+- id: image
+  type: SERVICE
+- id: registry
+  type: REGISTRY
+- id: database
+  type: DATASTORE
+non_runtime:
+  observation_files:
+  - evidence/real/experiments/teastore/TS-M04/non-runtime/observations.json
+runtime:
+  otlp_files:
+  - evidence/real/experiments/teastore/TS-M04/runtime/baseline.otlp.json
+  - evidence/real/experiments/teastore/TS-M04/runtime/mutant.otlp.json
+provenance_files:
+- evidence/real/experiments/teastore/TS-M04/runtime/baseline.execution.json
+- evidence/real/experiments/teastore/TS-M04/runtime/mutant.execution.json

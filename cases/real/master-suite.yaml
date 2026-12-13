@@ -1,0 +1,19 @@
+schema_version: '1.0'
+suite_id: architecture-drift-real-master
+cases:
+- cases/real/astronomy-shop/AS-M01.yaml
+- cases/real/astronomy-shop/AS-M02.yaml
+- cases/real/astronomy-shop/AS-M03.yaml
+- cases/real/astronomy-shop/AS-M04.yaml
+- cases/real/astronomy-shop/AS-M05.yaml
+- cases/real/astronomy-shop/AS-M06.yaml
+- cases/real/eshop/ES-M01.yaml
+- cases/real/eshop/ES-M02.yaml
+- cases/real/eshop/ES-M03.yaml
+- cases/real/eshop/ES-M04.yaml
+- cases/real/eshop/ES-M05.yaml
+- cases/real/teastore/TS-M01.yaml
+- cases/real/teastore/TS-M02.yaml
+- cases/real/teastore/TS-M03.yaml
+- cases/real/teastore/TS-M04.yaml
+- cases/real/teastore/TS-M05.yaml

@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M01.yaml",
+          "sha256": "48dd0f4be9bcf240ecda863dbfa4acb075f2b48a566cc9c2983837c40eef079b",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/non-runtime/observations.json",
+          "sha256": "4e4d6c747c967ea054b3d0ab4ad6111435d46ddab3be09caced4eac88658cb6f",
+          "size_bytes": 6572
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.execution.json",
+          "sha256": "7b0e77ea1496d214255f5d233dc2f8b103f5a37197433d476f4df0e58855d278",
+          "size_bytes": 1767
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.execution.json",
+          "sha256": "5b98f960ad5c303b171d6fe6d93c2037bf79ed58bfdf3b81b18a7cee622cfb5d",
+          "size_bytes": 1764
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.otlp.json",
+          "sha256": "16e5d773c3d4274730b3a566ec3f0b5671ca90176535a1ca1630aa3bbcf87196",
+          "size_bytes": 4028311
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M01.yaml",
+          "sha256": "960a20e15bc1adb5cc067dc0c266cb6d2dd2eaf952f8429cf868b21694a2625f",
+          "size_bytes": 520
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M01.yaml",
+      "input_fingerprint": "293b193b6bb44fcd8dd8efb005110b3326d43e3ec1ed705edb77320672e3b643",
+      "mutation_id": "TS-M01",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M02.yaml",
+          "sha256": "5f33a6ad84fc180f1f7ed9803f91981ae8bd3f1d4f16c932fa6753ab5cec2446",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/non-runtime/observations.json",
+          "sha256": "236034aff02edbf0ca432abd438c066445ec6547a8443361b6addebd3b9402dd",
+          "size_bytes": 7152
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.execution.json",
+          "sha256": "ed2a5d84fc0a56642cb8daa29f9d8783f3b913151df1a8aece71915a4437224a",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.execution.json",
+          "sha256": "f23db6308d85736c4cd5d03d72b4a0e85030fa3e65e0ba13f8ad3114bc1d56bb",
+          "size_bytes": 1765
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.otlp.json",
+          "sha256": "8063621ae118b97810da4bc5f99fd56e821614a950b2cc6b63a0d16023e6850a",
+          "size_bytes": 3610573
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M02.yaml",
+          "sha256": "3fd6fc39ac9a22a4dd5600d4b44ed5c8d2a4d74fb1c25789b2d27723ecd8834b",
+          "size_bytes": 498
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M02.yaml",
+      "input_fingerprint": "4bf32ad9fcd559b1037902470afec7a765bba01efb4313cf9d2fb65594bbf856",
+      "mutation_id": "TS-M02",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M03.yaml",
+          "sha256": "a1ebf275e2321a8aab460a3f30353633fecfe695f40ed4a814d84b04fc370703",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/non-runtime/observations.json",
+          "sha256": "cbe60bb26839cf1a831ccf67ee65696d43e0c5abde0182ad37079dd1de37fc91",
+          "size_bytes": 7164
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.execution.json",
+          "sha256": "5d221be7bfe835dfbcf510eff0db0a7280599a5de7789446982976798acb09b7",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.execution.json",
+          "sha256": "e4576f23dfd1fe30158c02ae2c2cc89181454bd73875340de92c374f312b65d3",
+          "size_bytes": 1764
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.otlp.json",
+          "sha256": "0124bc1241db9f1e735ed040fc2776b45c8282c2940cc3288674cc87d06cd64b",
+          "size_bytes": 4326588
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M03.yaml",
+          "sha256": "ce8945fa4607316c368bb298dc8985ad10cc49b56ee39bb9fd0cbe6724f25f0e",
+          "size_bytes": 535
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M03.yaml",
+      "input_fingerprint": "5c5515148650be8d113704fa4416ce6a8f8bc3a93d0415196972aec23f1a72ae",
+      "mutation_id": "TS-M03",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M04.yaml",
+          "sha256": "c7c723ba2fb7ed396e32c786ea3f07558f8b395d7439a189e48dc025805d32c9",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/non-runtime/observations.json",
+          "sha256": "93e03e4e85dd8e322c6223b98276f8da57f805f580d3895c6c0b097893b40a14",
+          "size_bytes": 6572
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.execution.json",
+          "sha256": "063f805414b11422305e6a6e0de36ac1a70fa91dc984b2246953d118440ba67a",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.execution.json",
+          "sha256": "06f84d04c640568fdb963d1b9b661fceb3dca50928a86227701b0173c8d4753e",
+          "size_bytes": 1765
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.otlp.json",
+          "sha256": "e78432d60b42686c389c01ae8347dab612cde4e589202e391c7cec7cfe20a5fd",
+          "size_bytes": 4952122
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M04.yaml",
+          "sha256": "92e46eb6ef4d2da624cc5070ce5d3a020d3d8608a650ba89799489f38bf3f8b1",
+          "size_bytes": 547
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M04.yaml",
+      "input_fingerprint": "f43bfa0392dd931ceae2cca56fc48149e94d72f34e0225984d70ac84958a37a2",
+      "mutation_id": "TS-M04",
+      "system_id": "teastore"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/teastore/TS-M05.yaml",
+          "sha256": "7d0f275cad52b64cba8ef6ad2d2f0e517db6ae3ee11721797af9585bd1e11295",
+          "size_bytes": 907
+        },
+        {
+          "path": "contracts/teastore.yaml",
+          "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+          "size_bytes": 1524
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/non-runtime/observations.json",
+          "sha256": "54b6492770a71a0699160604f181d044d428c325b36754ae07b76a920fd2dd3f",
+          "size_bytes": 6572
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.execution.json",
+          "sha256": "c1330468e77cf3b57ae754782ab610966d0858e1f5c930fdc6e849938e22d6c5",
+          "size_bytes": 1833
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.otlp.json",
+          "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+          "size_bytes": 3479451
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.execution.json",
+          "sha256": "9b9d937988f7154e2f7d5ddbe18db68c9f72dfaae8a735c9f197cdb3688de535",
+          "size_bytes": 1764
+        },
+        {
+          "path": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.otlp.json",
+          "sha256": "22b2203303a0a5dc3aadf2fa7a9b2e2ca7d566324164c466092cc97c04f7c10a",
+          "size_bytes": 4445025
+        },
+        {
+          "path": "graphs/baseline/teastore/baseline.yaml",
+          "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+          "size_bytes": 772
+        },
+        {
+          "path": "mutations/teastore/TS-M05.yaml",
+          "sha256": "e54f70a2c057e39230fa41766229e154dcf6a33c70c4827ddda79737c4b3fbf2",
+          "size_bytes": 580
+        }
+      ],
+      "case_file": "cases/real/teastore/TS-M05.yaml",
+      "input_fingerprint": "5bdb7a3d261a7f17ed0fca2c22f74c9d6ad1908ffc70deda1ddcbd7a7368e000",
+      "mutation_id": "TS-M05",
+      "system_id": "teastore"
+    }
+  ],
+  "git_commit": "bee64e17c9e186fe972cf0d0b2619240f8473b3e",
+  "implementation_fingerprint": "6603539adafc3bb178435c6775afc3334f1d8773840769de2710200a4ade3a88",
+  "suite_file": "cases/real/teastore-suite.yaml",
+  "suite_fingerprint": "a22ad6fb6be147299d569a2324a127d36b25e201a2d751913543fb91241a5fca",
+  "suite_id": "architecture-drift-teastore-real"
+}
