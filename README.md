@@ -128,4 +128,4 @@ The [master suite regression test](tests/test_real_master_suite.py) checks the r
 
 ## License
 
-The project metadata declares the MIT license. [Package metadata](pyproject.toml)
+ArchitectureDrift is released under the MIT License. [License text](LICENSE)
