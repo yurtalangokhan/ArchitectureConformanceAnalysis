@@ -1,0 +1,807 @@
+[
+  {
+    "logId": 29,
+    "message": "Now listening on: http://localhost:55348",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "address": "http://localhost:55348"
+    },
+    "source": "Microsoft.Hosting.Lifetime",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=29"
+  },
+  {
+    "logId": 30,
+    "message": "Application started. Press Ctrl+C to shut down.",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {},
+    "source": "Microsoft.Hosting.Lifetime",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=30"
+  },
+  {
+    "logId": 31,
+    "message": "Hosting environment: Development",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EnvName": "Development"
+    },
+    "source": "Microsoft.Hosting.Lifetime",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=31"
+  },
+  {
+    "logId": 32,
+    "message": "Content root path: E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M04\\src\\Basket.API",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ContentRoot": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\eshop\\ES-M04\\src\\Basket.API"
+    },
+    "source": "Microsoft.Hosting.Lifetime",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=32"
+  },
+  {
+    "logId": 33,
+    "message": "Starting RabbitMQ connection on a background thread",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {},
+    "source": "eShop.EventBusRabbitMQ.RabbitMQEventBus",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=33"
+  },
+  {
+    "logId": 381,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Connecting (sync) on .NET 10.0.10 (StackExchange.Redis: v2.13.1.38939)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Framework": ".NET 10.0.10",
+      "Version": "2.13.1.38939",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=381"
+  },
+  {
+    "logId": 382,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046,password=[redacted],ssl=True",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Configuration": "localhost:55046,password=[redacted],ssl=True",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=382"
+  },
+  {
+    "logId": 383,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046/Interactive: Connecting...",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "BridgeName": "localhost:55046/Interactive",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=383"
+  },
+  {
+    "logId": 384,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: BeginConnectAsync",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=384"
+  },
+  {
+    "logId": 385,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Configuring TLS",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=385"
+  },
+  {
+    "logId": 386,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "1 unique nodes specified (with tiebreaker)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Count": "1",
+      "TieBreakerStatus": "with",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=386"
+  },
+  {
+    "logId": 387,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "TLS connection established successfully using protocol: Tls12",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "SslProtocol": "Tls12",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=387"
+  },
+  {
+    "logId": 388,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046/Interactive: Connected",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "BridgeName": "localhost:55046/Interactive",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=388"
+  },
+  {
+    "logId": 389,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: OnConnectedAsync init (State=Connecting)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionState": "Connecting",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=389"
+  },
+  {
+    "logId": 390,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Server handshake",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=390"
+  },
+  {
+    "logId": 391,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Authenticating (password)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=391"
+  },
+  {
+    "logId": 392,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Allowing 1 endpoint(s) 00:00:05 to respond...",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Count": "1",
+      "TimeSpan": "00:00:05",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=392"
+  },
+  {
+    "logId": 393,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Awaiting 1 available task completion(s) for 5000ms, IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=4,Free=32763,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=1011,Timers=7)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Message": "Awaiting 1 available task completion(s) for 5000ms, IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=4,Free=32763,Min=12,Max=32767), POOL: (Threads=6,QueuedItems=0,CompletedItems=1011,Timers=7)",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=393"
+  },
+  {
+    "logId": 394,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Setting client name: KOMANCHE(SE.Redis-v2.13.1.38939)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ClientName": "KOMANCHE(SE.Redis-v2.13.1.38939)",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=394"
+  },
+  {
+    "logId": 395,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Setting client lib/ver",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=395"
+  },
+  {
+    "logId": 396,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configuring...",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=396"
+  },
+  {
+    "logId": 459,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Requesting tie-break (Key=\"__Booksleeve_TieBreak\")...",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "TieBreakerKey": "__Booksleeve_TieBreak",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=459"
+  },
+  {
+    "logId": 460,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Sending critical tracer (handshake): ECHO",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "CommandAndKey": "ECHO",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=460"
+  },
+  {
+    "logId": 461,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Flushing outbound buffer",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=461"
+  },
+  {
+    "logId": 462,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: OnEstablishingAsync complete",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=462"
+  },
+  {
+    "logId": 463,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Starting read",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=463"
+  },
+  {
+    "logId": 464,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configured (CLIENT) connection-id: 6",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=464"
+  },
+  {
+    "logId": 465,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configured (CONFIG) read-only replica: True",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ReadOnlyReplica": "true",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=465"
+  },
+  {
+    "logId": 466,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configured (CONFIG) databases: 16",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "DatabaseCount": "16",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=466"
+  },
+  {
+    "logId": 467,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configured (INFO) role: primary",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "Role": "primary",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=467"
+  },
+  {
+    "logId": 468,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configured (INFO) version: 8.6.10",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "Version": "8.6.10",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=468"
+  },
+  {
+    "logId": 469,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Auto-configured (INFO) server-type: Standalone",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ServerType": "Standalone",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=469"
+  },
+  {
+    "logId": 470,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Response from localhost:55046/Interactive / GET __Booksleeve_TieBreak: (null)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "BridgeName": "localhost:55046/Interactive",
+      "CommandAndKey": "GET __Booksleeve_TieBreak",
+      "Result": "(null)",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=470"
+  },
+  {
+    "logId": 471,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Response from localhost:55046/Interactive / ECHO: BulkString: 16 bytes",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "BridgeName": "localhost:55046/Interactive",
+      "CommandAndKey": "ECHO",
+      "Result": "BulkString: 16 bytes",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=471"
+  },
+  {
+    "logId": 472,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: OnConnectedAsync completed (From command: ECHO)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "Result": "From command: ECHO",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=472"
+  },
+  {
+    "logId": 473,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "All 1 available tasks completed cleanly, IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=4,Free=32763,Min=12,Max=32767), POOL: (Threads=7,QueuedItems=0,CompletedItems=1040,Timers=7)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Message": "All 1 available tasks completed cleanly, IOCP: (Busy=0,Free=1000,Min=1,Max=1000), WORKER: (Busy=4,Free=32763,Min=12,Max=32767), POOL: (Threads=7,QueuedItems=0,CompletedItems=1040,Timers=7)",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=473"
+  },
+  {
+    "logId": 474,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Endpoint summary:",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=474"
+  },
+  {
+    "logId": 475,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "  localhost:55046: Endpoint is (Interactive: ConnectedEstablished, Subscription: ConnectedEstablished)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "InteractiveState": "ConnectedEstablished",
+      "SubscriptionState": "ConnectedEstablished",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=475"
+  },
+  {
+    "logId": 476,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Task summary:",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=476"
+  },
+  {
+    "logId": 477,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "  localhost:55046: Returned with success as Standalone primary (Source: From command: ECHO)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ServerType": "Standalone",
+      "Role": "primary",
+      "Source": "From command: ECHO",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=477"
+  },
+  {
+    "logId": 478,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Election summary:",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=478"
+  },
+  {
+    "logId": 479,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "  Election: localhost:55046 had no tiebreaker set",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "Server": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=479"
+  },
+  {
+    "logId": 480,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "  Election: Single primary detected: localhost:55046",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=480"
+  },
+  {
+    "logId": 481,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "localhost:55046: Clearing as RedundantPrimary",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "EndPoint": "localhost:55046",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=481"
+  },
+  {
+    "logId": 482,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Endpoint Summary:",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=482"
+  },
+  {
+    "logId": 483,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Server summary: localhost:55046: Standalone v8.6.10, primary; 16 databases; keep-alive: 00:01:00; int: ConnectedEstablished; sub: ConnectedEstablished, 1 active, counters: localhost:55046: int ops=14, qu=0, qs=0, qc=0, wr=0, socks=1; sub ops=7, qu=0, qs=0, qc=0, wr=0, subs=1, socks=1, profile: localhost:55046: Circular op-count snapshot; int: 0+14=14 (1,40 ops/s; spans 10s); sub: 0+7=7 (0,70 ops/s; spans 10s)",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ServerSummary": "localhost:55046: Standalone v8.6.10, primary; 16 databases; keep-alive: 00:01:00; int: ConnectedEstablished; sub: ConnectedEstablished, 1 active",
+      "ServerCounters": "localhost:55046: int ops=14, qu=0, qs=0, qc=0, wr=0, socks=1; sub ops=7, qu=0, qs=0, qc=0, wr=0, subs=1, socks=1",
+      "ServerProfile": "localhost:55046: Circular op-count snapshot; int: 0+14=14 (1,40 ops/s; spans 10s); sub: 0+7=7 (0,70 ops/s; spans 10s)",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=483"
+  },
+  {
+    "logId": 484,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Sync timeouts: 0; async timeouts: 0; fire and forget: 0; last heartbeat: -1s ago",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "SyncTimeouts": "0",
+      "AsyncTimeouts": "0",
+      "FireAndForgets": "0",
+      "LastHeartbeatSecondsAgo": "-1",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=484"
+  },
+  {
+    "logId": 485,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Starting heartbeat...",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=485"
+  },
+  {
+    "logId": 486,
+    "spanId": "5918fa3c52c6942e",
+    "traceId": "6c540b1950ba67f2675eb058413c8e54",
+    "message": "Total connect time: 234 ms",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ElapsedMs": "234",
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:00000003",
+      "RequestPath": "/BasketApi.Basket/GetBasket"
+    },
+    "source": "StackExchange.Redis.ConnectionMultiplexer",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=486"
+  },
+  {
+    "logId": 535,
+    "spanId": "71f9a1f5c6f2885f",
+    "traceId": "a5832fc2dee9062f4e8dce16ab7ab8c9",
+    "message": "Basket item persisted successfully.",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "ConnectionId": "0HNQM77442BP3",
+      "RequestId": "0HNQM77442BP3:0000000D",
+      "RequestPath": "/BasketApi.Basket/UpdateBasket"
+    },
+    "source": "eShop.Basket.API.Repositories.RedisBasketRepository",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=535"
+  },
+  {
+    "logId": 635,
+    "spanId": "5c815e0064f4fdd7",
+    "traceId": "6a0566e56a2cacc33299d459e7f1fc6f",
+    "message": "Handling integration event: f6ff1fc5-60b0-4260-9818-7e680760e787 - (OrderStartedIntegrationEvent { Id = f6ff1fc5-60b0-4260-9818-7e680760e787, CreationDate = 9.12.2026 21:17:14, UserId = 3937b359-026a-4e15-8716-7ad3c562bb33 })",
+    "severity": "Information",
+    "resourceName": "basket-api",
+    "attributes": {
+      "IntegrationEventId": "f6ff1fc5-60b0-4260-9818-7e680760e787",
+      "@IntegrationEvent": "OrderStartedIntegrationEvent { Id = f6ff1fc5-60b0-4260-9818-7e680760e787, CreationDate = 9.12.2026 21:17:14, UserId = 3937b359-026a-4e15-8716-7ad3c562bb33 }"
+    },
+    "source": "eShop.Basket.API.IntegrationEvents.EventHandling.OrderStartedIntegrationEventHandler",
+    "dashboardUrl": "https://localhost:19888/structuredlogs?logEntryId=635"
+  }
+]

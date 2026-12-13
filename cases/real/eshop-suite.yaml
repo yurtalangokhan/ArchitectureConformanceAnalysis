@@ -1,0 +1,10 @@
+schema_version: '1.0'
+suite_id: architecture-drift-eshop-real
+metadata:
+  purpose: Empirical eShop controlled mutation evaluation.
+cases:
+- cases/real/eshop/ES-M01.yaml
+- cases/real/eshop/ES-M02.yaml
+- cases/real/eshop/ES-M03.yaml
+- cases/real/eshop/ES-M04.yaml
+- cases/real/eshop/ES-M05.yaml

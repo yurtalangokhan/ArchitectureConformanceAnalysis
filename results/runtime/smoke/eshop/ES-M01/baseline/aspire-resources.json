@@ -1,0 +1,1137 @@
+{
+  "resources": [
+    {
+      "name": "azure-environment",
+      "displayName": "azure-environment",
+      "resourceType": "AzureEnvironmentResource",
+      "resourceTypeDisplayName": "AzureEnvironmentResource",
+      "state": "NotStarted",
+      "creationTimestamp": "2026-12-09T20:26:11.1254535+00:00",
+      "dashboardUrl": "https://localhost:19888/?resource=azure-environment",
+      "relationships": [],
+      "urls": [],
+      "volumes": [],
+      "properties": {},
+      "healthReports": {},
+      "commands": {
+        "change-azure-context": {
+          "displayName": "Change Azure context",
+          "description": "Updates the Azure tenant, subscription, resource group, or location for this AppHost and reprovisions all Azure resources.",
+          "state": "Enabled",
+          "sortOrder": 1,
+          "argumentInputs": [
+            {
+              "name": "tenantId",
+              "label": "Kirac\u0131 Kimli\u011fi",
+              "inputType": "Choice",
+              "required": true,
+              "placeholder": "Kirac\u0131 kimli\u011fi se\u00e7in",
+              "allowCustomChoice": true,
+              "disabled": true,
+              "dynamicLoading": {
+                "alwaysLoadOnStart": true
+              }
+            },
+            {
+              "name": "subscriptionId",
+              "label": "Abonelik Kimli\u011fi",
+              "inputType": "Choice",
+              "required": true,
+              "placeholder": "Abonelik kimli\u011fi se\u00e7in",
+              "allowCustomChoice": true,
+              "disabled": true,
+              "dynamicLoading": {
+                "alwaysLoadOnStart": true,
+                "dependsOnInputs": [
+                  "tenantId"
+                ]
+              }
+            },
+            {
+              "name": "resourceGroup",
+              "label": "Kaynak grubu",
+              "inputType": "Choice",
+              "required": true,
+              "placeholder": "Kaynak grubunu se\u00e7in veya girin",
+              "allowCustomChoice": true,
+              "disabled": true,
+              "dynamicLoading": {
+                "alwaysLoadOnStart": true,
+                "dependsOnInputs": [
+                  "subscriptionId"
+                ]
+              }
+            },
+            {
+              "name": "location",
+              "label": "Konum",
+              "inputType": "Choice",
+              "required": true,
+              "placeholder": "Konum se\u00e7in",
+              "allowCustomChoice": true,
+              "disabled": true,
+              "dynamicLoading": {
+                "alwaysLoadOnStart": true,
+                "dependsOnInputs": [
+                  "subscriptionId",
+                  "resourceGroup"
+                ]
+              }
+            }
+          ]
+        },
+        "delete-azure-resources": {
+          "displayName": "Delete Azure resources",
+          "description": "Deletes the current Azure resource group for this AppHost, clears cached deployment state, and leaves the Azure context intact for reprovisioning.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "reprovision-all": {
+          "displayName": "Reprovision all",
+          "description": "Clears the cached Azure deployment state for this AppHost and provisions all Azure resources again using the current Azure context.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "reset-provisioning-state": {
+          "displayName": "Reset provisioning state",
+          "description": "Clears the cached Azure context and deployment state for this AppHost. This does not delete live Azure resources and may leave them orphaned.",
+          "state": "Enabled",
+          "sortOrder": 0
+        }
+      }
+    },
+    {
+      "name": "basket-api-shygafcw",
+      "displayName": "basket-api",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:16+00:00",
+      "startTimestamp": "2026-12-09T20:26:16.625+00:00",
+      "source": "Basket.API.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=basket-api-shygafcw",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "redis-dmgreeyu"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "identity-api-ahmjzatv"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5221"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 25696,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Basket.API",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Basket.API\\Basket.API.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "catalog-api-ffywtcwg",
+      "displayName": "catalog-api",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:16+00:00",
+      "startTimestamp": "2026-12-09T20:26:16.622+00:00",
+      "source": "Catalog.API.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=catalog-api-ffywtcwg",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "catalogdb"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5222"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 26420,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Catalog.API",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Catalog.API\\Catalog.API.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "catalogdb",
+      "displayName": "catalogdb",
+      "resourceType": "PostgresDatabaseResource",
+      "resourceTypeDisplayName": "PostgresDatabaseResource",
+      "state": "Running",
+      "startTimestamp": "2026-12-09T20:23:57.368036+00:00",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=catalogdb",
+      "relationships": [
+        {
+          "type": "Parent",
+          "resourceName": "postgres-fc549700"
+        }
+      ],
+      "urls": [],
+      "volumes": [],
+      "properties": {
+        "resource.connectionString": null,
+        "resource.parentName": "postgres-fc549700"
+      },
+      "healthReports": {
+        "catalogdb_check": {
+          "status": "Healthy"
+        },
+        "postgres_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {}
+    },
+    {
+      "name": "eventbus-fc549700",
+      "displayName": "eventbus",
+      "resourceType": "Container",
+      "resourceTypeDisplayName": "Container",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:13+00:00",
+      "startTimestamp": "2026-12-09T20:20:04.12418+00:00",
+      "source": "docker.io/library/rabbitmq:4.3",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=eventbus-fc549700",
+      "relationships": [],
+      "urls": [
+        {
+          "name": "tcp",
+          "url": "tcp://localhost:12223"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "container.args": null,
+        "container.command": null,
+        "container.id": "d4559ddd9cd161141f8b5a3495b70a405360a4e3314ff27484dc1dbe1080ffc5",
+        "container.image": "docker.io/library/rabbitmq:4.3",
+        "container.lifetime": "Persistent",
+        "container.ports": [
+          5672
+        ],
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": [],
+        "resource.connectionString": null
+      },
+      "healthReports": {
+        "eventbus_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "identity-api-ahmjzatv",
+      "displayName": "identity-api",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:13+00:00",
+      "startTimestamp": "2026-12-09T20:26:13.86+00:00",
+      "source": "Identity.API.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=identity-api-ahmjzatv",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "identitydb"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "basket-api-shygafcw"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "ordering-api-ztxqusav"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "webhooks-api-yjcgpsfw"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "webhooksclient-fwgnzdgf"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "webapp-cjuuyztd"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5223"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 15628,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Identity.API",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Identity.API\\Identity.API.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {
+        "identity-api_http_/health_200_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "identitydb",
+      "displayName": "identitydb",
+      "resourceType": "PostgresDatabaseResource",
+      "resourceTypeDisplayName": "PostgresDatabaseResource",
+      "state": "Running",
+      "startTimestamp": "2026-12-09T20:23:57.368036+00:00",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=identitydb",
+      "relationships": [
+        {
+          "type": "Parent",
+          "resourceName": "postgres-fc549700"
+        }
+      ],
+      "urls": [],
+      "volumes": [],
+      "properties": {
+        "resource.connectionString": null,
+        "resource.parentName": "postgres-fc549700"
+      },
+      "healthReports": {
+        "identitydb_check": {
+          "status": "Healthy"
+        },
+        "postgres_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {}
+    },
+    {
+      "name": "mobile-bff-tjmcmwap",
+      "displayName": "mobile-bff",
+      "resourceType": "Container",
+      "resourceTypeDisplayName": "Container",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:41+00:00",
+      "startTimestamp": "2026-12-09T20:26:57.194922+00:00",
+      "source": "mcr.microsoft.com/dotnet/nightly/yarp:2.3-preview",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=mobile-bff-tjmcmwap",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "catalog-api-ffywtcwg"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "ordering-api-ztxqusav"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "identity-api-ahmjzatv"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "mobile-bff-tjmcmwap"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "mobile-bff-tjmcmwap"
+        }
+      ],
+      "urls": [
+        {
+          "name": "https",
+          "url": "https://localhost:64767"
+        },
+        {
+          "name": "http",
+          "url": "http://localhost:64770"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "container.args": null,
+        "container.command": "dotnet",
+        "container.id": "f4c91f5d7fade2d90f964e5883a7a7babeb47ef845edf025256c6f716cdb7043",
+        "container.image": "mcr.microsoft.com/dotnet/nightly/yarp:2.3-preview",
+        "container.lifetime": "Session",
+        "container.ports": [
+          5001,
+          5000
+        ],
+        "resource.appArgs": [
+          "dotnet"
+        ],
+        "resource.appArgsSensitivity": [
+          0
+        ]
+      },
+      "healthReports": {},
+      "commands": {
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "order-processor-fvfeqjmb",
+      "displayName": "order-processor",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:27:22+00:00",
+      "startTimestamp": "2026-12-09T20:27:22.859+00:00",
+      "source": "OrderProcessor.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=order-processor-fvfeqjmb",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "orderingdb"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "ordering-api-ztxqusav"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:16888"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 15992,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\OrderProcessor",
+        "project.launchProfile": "OrderProcessor",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\OrderProcessor\\OrderProcessor.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "ordering-api-ztxqusav",
+      "displayName": "ordering-api",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:16+00:00",
+      "startTimestamp": "2026-12-09T20:26:17.09+00:00",
+      "source": "Ordering.API.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=ordering-api-ztxqusav",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "orderingdb"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "orderingdb"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "identity-api-ahmjzatv"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5224"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 20280,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Ordering.API",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Ordering.API\\Ordering.API.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {
+        "ordering-api_http_/health_200_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "orderingdb",
+      "displayName": "orderingdb",
+      "resourceType": "PostgresDatabaseResource",
+      "resourceTypeDisplayName": "PostgresDatabaseResource",
+      "state": "Running",
+      "startTimestamp": "2026-12-09T20:23:57.368036+00:00",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=orderingdb",
+      "relationships": [
+        {
+          "type": "Parent",
+          "resourceName": "postgres-fc549700"
+        }
+      ],
+      "urls": [],
+      "volumes": [],
+      "properties": {
+        "resource.connectionString": null,
+        "resource.parentName": "postgres-fc549700"
+      },
+      "healthReports": {
+        "orderingdb_check": {
+          "status": "Healthy"
+        },
+        "postgres_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {}
+    },
+    {
+      "name": "payment-processor-pywkupne",
+      "displayName": "payment-processor",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:16+00:00",
+      "startTimestamp": "2026-12-09T20:26:16.621+00:00",
+      "source": "PaymentProcessor.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=payment-processor-pywkupne",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5226"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 9780,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\PaymentProcessor",
+        "project.launchProfile": "PaymentProcessor",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\PaymentProcessor\\PaymentProcessor.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "postgres-fc549700",
+      "displayName": "postgres",
+      "resourceType": "Container",
+      "resourceTypeDisplayName": "Container",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:13+00:00",
+      "startTimestamp": "2026-12-09T20:23:57.368036+00:00",
+      "source": "docker.io/ankane/pgvector:latest",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=postgres-fc549700",
+      "relationships": [],
+      "urls": [
+        {
+          "name": "tcp",
+          "url": "tcp://localhost:12224"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "container.args": null,
+        "container.command": null,
+        "container.id": "b64b7a9df1f4cdc8c5f7386cece0eee4547705247756544a1d7ee9471174b630",
+        "container.image": "docker.io/ankane/pgvector:latest",
+        "container.lifetime": "Persistent",
+        "container.ports": [
+          5432
+        ],
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": [],
+        "resource.connectionString": null
+      },
+      "healthReports": {
+        "postgres_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "redis-dmgreeyu",
+      "displayName": "redis",
+      "resourceType": "Container",
+      "resourceTypeDisplayName": "Container",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:13+00:00",
+      "startTimestamp": "2026-12-09T20:26:35.392648+00:00",
+      "source": "docker.io/library/redis:8.6",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=redis-dmgreeyu",
+      "relationships": [
+        {
+          "type": "Parent",
+          "resourceName": "basket-api-shygafcw"
+        }
+      ],
+      "urls": [
+        {
+          "name": "secondary",
+          "url": "tcp://localhost:64768"
+        },
+        {
+          "name": "tcp",
+          "url": "rediss://localhost:64769"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "container.args": null,
+        "container.command": "/bin/sh",
+        "container.id": "2fbc837c8c8a0076cd566b92437a106ee16bf1d04d1550b1ecec4192a0cda1aa",
+        "container.image": "docker.io/library/redis:8.6",
+        "container.lifetime": "Session",
+        "container.ports": [
+          6380,
+          6379
+        ],
+        "resource.appArgs": [
+          "redis-server",
+          "--requirepass",
+          "$REDIS_PASSWORD",
+          "--tls-port",
+          "6379",
+          "--port",
+          "6380",
+          "--tls-ca-cert-file",
+          "/usr/lib/ssl/aspire/cert.pem",
+          "--tls-cert-file",
+          "/usr/lib/ssl/aspire/private/9C701FED2E40C60CBD9A5C6ADAAD34A949A5FDB2.crt",
+          "--tls-key-file",
+          "/usr/lib/ssl/aspire/private/9C701FED2E40C60CBD9A5C6ADAAD34A949A5FDB2.key",
+          "--tls-auth-clients",
+          "no"
+        ],
+        "resource.appArgsSensitivity": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "resource.connectionString": null,
+        "resource.parentName": "basket-api-shygafcw"
+      },
+      "healthReports": {
+        "redis_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "webapp-cjuuyztd",
+      "displayName": "webapp",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:27:19+00:00",
+      "startTimestamp": "2026-12-09T20:27:19.567+00:00",
+      "source": "WebApp.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=webapp-cjuuyztd",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "basket-api-shygafcw"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "catalog-api-ffywtcwg"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "ordering-api-ztxqusav"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "identity-api-ahmjzatv"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "identity-api-ahmjzatv"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "webapp-cjuuyztd"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "displayName": "Online Store (http)",
+          "url": "http://localhost:5045"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 17012,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\WebApp",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\WebApp\\WebApp.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "webhooks-api-yjcgpsfw",
+      "displayName": "webhooks-api",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:16+00:00",
+      "startTimestamp": "2026-12-09T20:26:16.625+00:00",
+      "source": "Webhooks.API.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=webhooks-api-yjcgpsfw",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "WaitFor",
+          "resourceName": "eventbus-fc549700"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "webhooksdb"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "identity-api-ahmjzatv"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5227"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 25368,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Webhooks.API",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\Webhooks.API\\Webhooks.API.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "webhooksclient-fwgnzdgf",
+      "displayName": "webhooksclient",
+      "resourceType": "Project",
+      "resourceTypeDisplayName": "Project",
+      "state": "Running",
+      "creationTimestamp": "2026-12-09T20:26:13+00:00",
+      "startTimestamp": "2026-12-09T20:26:13.863+00:00",
+      "source": "WebhookClient.csproj",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=webhooksclient-fwgnzdgf",
+      "relationships": [
+        {
+          "type": "Reference",
+          "resourceName": "webhooks-api-yjcgpsfw"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "identity-api-ahmjzatv"
+        },
+        {
+          "type": "Reference",
+          "resourceName": "webhooksclient-fwgnzdgf"
+        }
+      ],
+      "urls": [
+        {
+          "name": "http",
+          "url": "http://localhost:5062"
+        }
+      ],
+      "volumes": [],
+      "properties": {
+        "executable.args": null,
+        "executable.path": "dotnet",
+        "executable.pid": 24940,
+        "executable.workDir": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\WebhookClient",
+        "project.launchProfile": "http",
+        "project.path": "E:\\Repositories\\PythonProjects\\ArchitectureDrift\\subjects\\eshop\\src\\WebhookClient\\WebhookClient.csproj",
+        "resource.appArgs": [],
+        "resource.appArgsSensitivity": []
+      },
+      "healthReports": {},
+      "commands": {
+        "rebuild": {
+          "displayName": "Rebuild",
+          "description": "Stop the resource, rebuild the project from source, and restart. Use this to apply source code changes.",
+          "state": "Enabled",
+          "sortOrder": 3
+        },
+        "restart": {
+          "displayName": "Yeniden ba\u015flat",
+          "description": "Kayna\u011f\u0131 yeniden ba\u015flat. Kaynak kodu yeniden derlenmez.",
+          "state": "Enabled",
+          "sortOrder": 2
+        },
+        "stop": {
+          "displayName": "Durdur",
+          "description": "Kayna\u011f\u0131 durdur",
+          "state": "Enabled",
+          "sortOrder": 1
+        }
+      }
+    },
+    {
+      "name": "webhooksdb",
+      "displayName": "webhooksdb",
+      "resourceType": "PostgresDatabaseResource",
+      "resourceTypeDisplayName": "PostgresDatabaseResource",
+      "state": "Running",
+      "startTimestamp": "2026-12-09T20:23:57.368036+00:00",
+      "healthStatus": "Healthy",
+      "dashboardUrl": "https://localhost:19888/?resource=webhooksdb",
+      "relationships": [
+        {
+          "type": "Parent",
+          "resourceName": "postgres-fc549700"
+        }
+      ],
+      "urls": [],
+      "volumes": [],
+      "properties": {
+        "resource.connectionString": null,
+        "resource.parentName": "postgres-fc549700"
+      },
+      "healthReports": {
+        "postgres_check": {
+          "status": "Healthy"
+        },
+        "webhooksdb_check": {
+          "status": "Healthy"
+        }
+      },
+      "commands": {}
+    }
+  ]
+}

@@ -60,6 +60,26 @@ EXPECTED_PUBLIC_API = {
     "NormalizedObservation",
     "NormalizedRelationObservation",
     "ObservationKind",
+    # Mutation implementations
+    "MutationImplementation",
+    "MutationImplementationError",
+    "MutationImplementationLoadError",
+    "MutationImplementationManifest",
+    "load_mutation_implementation_manifest",
+    # Non-runtime evidence profiles and source-static resolution
+    "AspireEvidenceProfile",
+    "ComposeEvidenceProfile",
+    "EndpointBinding",
+    "NonRuntimeEvidenceProfile",
+    "ResolvedStaticInteraction",
+    "SourcePathRule",
+    "SourceStaticFinding",
+    "StaticEvidenceProfile",
+    "StaticResolution",
+    "StaticResolutionSet",
+    "StaticResolutionStatus",
+    "StaticSourceRoot",
+    "StaticTargetResolutionBasis",
 }
 
 

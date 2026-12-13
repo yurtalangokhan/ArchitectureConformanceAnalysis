@@ -382,7 +382,7 @@ def run_checkout(
                 },
             )
 
-            checkout = dict(CHECKOUT_PERSON)
+            checkout: dict[str, object] = dict(CHECKOUT_PERSON)
 
             checkout["userId"] = user_id
 
@@ -747,7 +747,7 @@ def main() -> int:
                 check=False,
             )
 
-            diagnostic_services = (
+            diagnostic_services: tuple[str, ...] = (
                 "frontend",
                 "checkout",
                 "payment",

@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M02.yaml",
+          "sha256": "2202a7b739582bb429a6f637312cc62c788b400fdbdc136fd17a22d968c39658",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/non-runtime/observations.json",
+          "sha256": "8093c3959616e78392a78c0b2e21aea3d9a4a351de2d10623f99989d81fc8292",
+          "size_bytes": 9182
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.execution.json",
+          "sha256": "d236d889ec1dbc331f3571fa39bada5325ab00fc218e319969c652457b7c8a62",
+          "size_bytes": 1157
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.otlp.json",
+          "sha256": "e606221aaefec68fb57ec67489181aeaea684cad1c087454c99d27ca730c496f",
+          "size_bytes": 1195243
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.execution.json",
+          "sha256": "823d8797b2ad975fb0d2bdccddcf44175850b65e45ce6fd5bc12fa427ca42cf5",
+          "size_bytes": 1179
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.otlp.json",
+          "sha256": "afd9f0c92b1f90cb7e5b9c30b12fde8d96d7d7c431ebacba80dbd0b575d99a77",
+          "size_bytes": 1094771
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M02.yaml",
+          "sha256": "9f2bea57eb1b6e6494276e76e5ba46e786201a1d2362614bc3aa865781926161",
+          "size_bytes": 510
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M02.yaml",
+      "input_fingerprint": "ed8563fdcf7609276d09fca00c90c55b13d071bd4e63b96a3fb692564c49d9bc",
+      "mutation_id": "ES-M02",
+      "system_id": "eshop"
+    }
+  ],
+  "git_commit": "7c3699799085af305c8b36caa78531b7cd52a20a",
+  "implementation_fingerprint": "6603539adafc3bb178435c6775afc3334f1d8773840769de2710200a4ade3a88",
+  "suite_file": "cases/real/eshop-es-m02-suite.yaml",
+  "suite_fingerprint": "b8a82dd0de7c379fac1f9dcee661eb855e5808e24a03f420de018accfb94c3f3",
+  "suite_id": "architecture-drift-eshop-real-es-m02"
+}

@@ -1,0 +1,6 @@
+schema_version: '1.0'
+suite_id: architecture-drift-eshop-real-es-m02
+metadata:
+  purpose: Empirical eShop ES-M02 baseline and mutant acceptance.
+cases:
+- cases/real/eshop/ES-M02.yaml

@@ -30,6 +30,7 @@ def main() -> int:
     root = args.project_root.resolve()
 
     renderer = DockerComposeRenderer()
+    compose_files: tuple[Path, ...]
 
     if args.subject == "astronomy-shop":
         subject_root = (

@@ -1,3 +1,5 @@
+# Keep embedded upstream source lines intact for exact mutation matching.
+# ruff: noqa: E501
 from __future__ import annotations
 
 import sys

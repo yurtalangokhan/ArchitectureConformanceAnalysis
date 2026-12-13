@@ -1,0 +1,274 @@
+{
+  "cases": [
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M01.yaml",
+          "sha256": "230a7ed368390d9584181f18d07a6690028e08671a8aaa157e26d077570a9cbc",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/non-runtime/observations.json",
+          "sha256": "aa1aaf95c8a0ac2797f3f5f5e79b2ede74e1bf237ac7ac3833d02808b6be2401",
+          "size_bytes": 8655
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.execution.json",
+          "sha256": "729d83ebd2170c9f193931b1ff3a035a6caf5b7a0c323fbbbde4a6f23f1234e3",
+          "size_bytes": 1191
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.otlp.json",
+          "sha256": "17fb0241f4f758d0a8251fd6f614122423be3bcb8b88e2ad85671920624cdde7",
+          "size_bytes": 207794
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.execution.json",
+          "sha256": "8c8cbae0cf77b56ba9f8de20d9fce48a6853c5638d5c352e61e712d68c6ff464",
+          "size_bytes": 1149
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+          "sha256": "7147660ea4580f1924b6de5f2e2d30bff2cf1103f3e25fb27f9c400638a83c64",
+          "size_bytes": 244923
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M01.yaml",
+          "sha256": "e07f323c641006b11f0f50d4b65d824ab789c0b13b59d4ca1af9f1f8c011484b",
+          "size_bytes": 515
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M01.yaml",
+      "input_fingerprint": "f33c166e4206771ecae1e88b6c60bb05aa4aff6628296b73975c5937247fa841",
+      "mutation_id": "ES-M01",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M02.yaml",
+          "sha256": "2202a7b739582bb429a6f637312cc62c788b400fdbdc136fd17a22d968c39658",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/non-runtime/observations.json",
+          "sha256": "8093c3959616e78392a78c0b2e21aea3d9a4a351de2d10623f99989d81fc8292",
+          "size_bytes": 9182
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.execution.json",
+          "sha256": "d236d889ec1dbc331f3571fa39bada5325ab00fc218e319969c652457b7c8a62",
+          "size_bytes": 1157
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.otlp.json",
+          "sha256": "e606221aaefec68fb57ec67489181aeaea684cad1c087454c99d27ca730c496f",
+          "size_bytes": 1195243
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.execution.json",
+          "sha256": "823d8797b2ad975fb0d2bdccddcf44175850b65e45ce6fd5bc12fa427ca42cf5",
+          "size_bytes": 1179
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.otlp.json",
+          "sha256": "afd9f0c92b1f90cb7e5b9c30b12fde8d96d7d7c431ebacba80dbd0b575d99a77",
+          "size_bytes": 1094771
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M02.yaml",
+          "sha256": "9f2bea57eb1b6e6494276e76e5ba46e786201a1d2362614bc3aa865781926161",
+          "size_bytes": 510
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M02.yaml",
+      "input_fingerprint": "ed8563fdcf7609276d09fca00c90c55b13d071bd4e63b96a3fb692564c49d9bc",
+      "mutation_id": "ES-M02",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M03.yaml",
+          "sha256": "107baab971069e361e6bce5d977b4b66f1bba7f92eaf19047f00195c5273239f",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/non-runtime/observations.json",
+          "sha256": "a8b2c2c3811a089246a8a9ce30c89112de3361beeaf06c18fd056ac7311b69eb",
+          "size_bytes": 9187
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.execution.json",
+          "sha256": "c954781d0c6f9723a00db3ef81448486baa10b8138da4041f7a32c6f53769821",
+          "size_bytes": 1185
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.otlp.json",
+          "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+          "size_bytes": 1234731
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.execution.json",
+          "sha256": "e046d1160c43e33967235cc048fb329c32adc2e28fa3e4c486ae8dffe115716f",
+          "size_bytes": 1182
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.otlp.json",
+          "sha256": "7d8ffa1ffbee9cafe40aee4d22ac8d247f5782fb0fe4fcacd32de40aa9689420",
+          "size_bytes": 1248719
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M03.yaml",
+          "sha256": "cf11036e1ca4ec5fe5f0192f514f263b818fd2c5f4a8452c033b7c52b7d3d2ac",
+          "size_bytes": 539
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M03.yaml",
+      "input_fingerprint": "4de8be8d1fb42092fb968c037059d348c3422f6a0d767d8a09c160cd5e1a9858",
+      "mutation_id": "ES-M03",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M04.yaml",
+          "sha256": "a5c78af547f11853785b17d1eb97a094eff238182f67816cf63a60c97ee5c15f",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/non-runtime/observations.json",
+          "sha256": "e0d6f11f2f90f109e9a05ac379a243b018c392f414f178b8b6526119a175aef6",
+          "size_bytes": 8655
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.execution.json",
+          "sha256": "081bfb15875ffb41eb421ab98afb936843d0d4882f85f542452c775feb3728e9",
+          "size_bytes": 1226
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.otlp.json",
+          "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+          "size_bytes": 1234731
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.execution.json",
+          "sha256": "d0fee4525a1bea8ca33ef357c7eca63a64d8a07ea2342bc06c276f7002b85704",
+          "size_bytes": 1183
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.otlp.json",
+          "sha256": "20bbcfa1f6daa3e3c5df6aabda558d8b2037529bf4b98274c0050ab681dd146f",
+          "size_bytes": 1249972
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M04.yaml",
+          "sha256": "3c30ada93a239cfebac4c37d9993c86e1c044dbe454f9a88c759fda04f4259d2",
+          "size_bytes": 563
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M04.yaml",
+      "input_fingerprint": "96c91f728dd9819eba74b009deca256cfb606af2efbb7b7edd8327a0a8f039aa",
+      "mutation_id": "ES-M04",
+      "system_id": "eshop"
+    },
+    {
+      "artifacts": [
+        {
+          "path": "cases/real/eshop/ES-M05.yaml",
+          "sha256": "7560f24340402d5265a9ec53cba171fc55a9409a9583067e9265759d1edd0193",
+          "size_bytes": 1070
+        },
+        {
+          "path": "contracts/eshop.yaml",
+          "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+          "size_bytes": 1652
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/non-runtime/observations.json",
+          "sha256": "9ec8676e8cc21aabe0953584ca873189042b2002f77b1625954143b33820eb56",
+          "size_bytes": 8655
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.execution.json",
+          "sha256": "3fdecd6e9698c28d6a22d1c4a333a30ccdb2ca255e4e22f6981d361c2ebbb5dc",
+          "size_bytes": 1226
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.otlp.json",
+          "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+          "size_bytes": 1234731
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.execution.json",
+          "sha256": "accb858c8dad7671c2dc7c0ae8d54ed3514903f0410601b3a8990049dbc7dde7",
+          "size_bytes": 1196
+        },
+        {
+          "path": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.otlp.json",
+          "sha256": "99d44c556eaa6dbb68f34ab7a47f4a143173f114e23438a32266c818bc6e9695",
+          "size_bytes": 1228502
+        },
+        {
+          "path": "graphs/baseline/eshop/baseline.yaml",
+          "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+          "size_bytes": 909
+        },
+        {
+          "path": "mutations/eshop/ES-M05.yaml",
+          "sha256": "ac752dd1ca2673d7ac81d3051eaca7ec8f6cd22ae94365ade76b9a7c796d8aad",
+          "size_bytes": 631
+        }
+      ],
+      "case_file": "cases/real/eshop/ES-M05.yaml",
+      "input_fingerprint": "3f2875e1c8069fe43d54508a0f7d320f95ab379a6131ce139b37d99e6408af7d",
+      "mutation_id": "ES-M05",
+      "system_id": "eshop"
+    }
+  ],
+  "git_commit": "7c3699799085af305c8b36caa78531b7cd52a20a",
+  "implementation_fingerprint": "6603539adafc3bb178435c6775afc3334f1d8773840769de2710200a4ade3a88",
+  "suite_file": "cases/real/eshop-suite.yaml",
+  "suite_fingerprint": "d394ef586b81a1e0829ae9528f57b8c0186239795a6d5e37732cdef9fedc9051",
+  "suite_id": "architecture-drift-eshop-real"
+}

@@ -26,6 +26,7 @@ from archdrift.analysis.static_resolution import (
 from archdrift.model import (
     ArchitectureGraph,
     NodeType,
+    RelationIdentity,
     SourcePathRule,
 )
 
@@ -70,7 +71,7 @@ def percentage(
 
 
 def relation_document(
-    relation: tuple,
+    relation: RelationIdentity,
 ) -> list[str]:
     source, relation_type, target = relation
 

@@ -4,8 +4,8 @@ PROJECT_ROOT = Path(__file__).resolve().parents[1]
 
 
 def test_astronomy_shop_semgrep_rules_exist() -> None:
-    rules = PROJECT_ROOT / "rules" / "semgrep" / "astronomy-shop.yaml"
-
-    assert rules.is_file()
+    packs = PROJECT_ROOT / "rules" / "semgrep" / "packs"
+    for filename in ("go-grpc.yaml", "python-grpc.yaml", "typescript-network.yaml"):
+        assert (packs / filename).is_file()
 
 

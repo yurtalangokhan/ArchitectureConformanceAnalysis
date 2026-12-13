@@ -1,0 +1,27 @@
+{
+  "system_id": "eshop",
+  "mutation_id": "ES-M02",
+  "variant": "baseline",
+  "baseline_commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+  "patch_sha256": "060bca93034ce94db4a750b87eca40e06732e25179ba2b25d2752d7d7407168e",
+  "versions": {
+    "aspire": "17.0.1+81f56a6b6c58135826723e0e84426b2c42efcfe6",
+    "dotnet": "10.0.302",
+    "node": "v26.13.1",
+    "playwright": "Version 1.62.1"
+  },
+  "workload": {
+    "login": "alice",
+    "scenario": "CartTest.spec.ts",
+    "passed": true
+  },
+  "runtime_relation_detected": false,
+  "artifacts_sha256": {
+    "aspire-start.json": "e64a9a4c6eca65c15d67d677f9bf3f5b153751907cd5062d3252f7090c5b0c21",
+    "aspire-resources.json": "aa31c2227807d0fa7886842ac6ef298812093ee4797a40e5b27426c394e8106e",
+    "aspire-traces.json": "5611d96d38d9dd769f0e38b3b7bcfb7261d55838ae0b91d65e8afc0081292bf9",
+    "aspire-spans.json": "81e1803e93c5a3f72e8187ccc5accd7fb3d8273fd3c6c4d62f5f44112360d4b6",
+    "basket-api-logs.json": "688d888e7b24192c081789508862c09bbe06edaf678d0209bc280f2547091380",
+    "traces.otlp.json": "e606221aaefec68fb57ec67489181aeaea684cad1c087454c99d27ca730c496f"
+  }
+}

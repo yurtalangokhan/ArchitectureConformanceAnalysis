@@ -1,0 +1,251 @@
+{
+  "schema_version": "1.0",
+  "system_id": "teastore",
+  "variant": "TS-M04",
+  "observations": [
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.auth",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "db",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.db",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.image",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.persistence",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.recommender",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.registry",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.webui",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.auth.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.image.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.persistence.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "db",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.persistence.environment.DB_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.recommender.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+          "locator": "services.webui.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    }
+  ]
+}

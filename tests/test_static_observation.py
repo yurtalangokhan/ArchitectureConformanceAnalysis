@@ -48,6 +48,7 @@ def test_static_interaction_becomes_normalized_relation_observation() -> None:
 
     assert evidence.artifact == ("src/frontend/gateways/" "rpc/Currency.gateway.ts")
 
+    assert evidence.locator is not None
     assert "CURRENCY_ADDR" in evidence.locator
 
     assert (

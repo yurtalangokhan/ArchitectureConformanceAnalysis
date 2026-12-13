@@ -1,0 +1,6 @@
+schema_version: '1.0'
+suite_id: architecture-drift-eshop-real-es-m04
+metadata:
+  purpose: Empirical eShop ES-M04 baseline and mutant acceptance.
+cases:
+- cases/real/eshop/ES-M04.yaml

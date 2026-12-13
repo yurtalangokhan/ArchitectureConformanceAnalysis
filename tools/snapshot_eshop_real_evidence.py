@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import json
 from pathlib import Path
 
 from archdrift.experiments.evidence_snapshot import (
@@ -25,24 +26,10 @@ from archdrift.model.mutation_implementation import (
     load_mutation_implementation_manifest,
 )
 
-SYSTEM_ID = "eshop"
-
-MUTATIONS = (
-    "ES-M01",
-    "ES-M02",
-    "ES-M03",
-    "ES-M04",
-    "ES-M05",
-)
+MUTATION_PREFIXES = {"eshop": "ES", "teastore": "TS"}
 
 
-EXPECTED_NON_RUNTIME = {
-    "ES-M01": False,
-    "ES-M02": True,
-    "ES-M03": True,
-    "ES-M04": False,
-    "ES-M05": False,
-}
+EXPECTED_NON_RUNTIME = (False, True, True, False, False)
 
 
 def parse_args() -> argparse.Namespace:
@@ -52,6 +39,7 @@ def parse_args() -> argparse.Namespace:
             "real non-runtime evidence."
         ),
     )
+    parser.add_argument("--subject", choices=MUTATION_PREFIXES, default="eshop")
 
     parser.add_argument(
         "--project-root",
@@ -84,6 +72,7 @@ def ensure_workspace(
     *,
     root: Path,
     manager: MutationWorkspaceManager,
+    system_id: str,
     mutation_id: str,
     replace: bool,
 ) -> Path:
@@ -91,7 +80,7 @@ def ensure_workspace(
         root
         / "workspaces"
         / "mutants"
-        / SYSTEM_ID
+        / system_id
         / mutation_id
     )
 
@@ -115,6 +104,11 @@ def ensure_workspace(
         mutation_id=mutation_id,
         replace=workspace.exists(),
     )
+    record_path = root / "workspaces" / "records" / system_id / f"{mutation_id}.json"
+    record_path.parent.mkdir(parents=True, exist_ok=True)
+    record_path.write_text(
+        json.dumps(record.model_dump(mode="json"), indent=2) + "\n", encoding="utf-8"
+    )
 
     prepared = Path(
         record.workspace
@@ -133,6 +127,7 @@ def main() -> int:
     args = parse_args()
 
     root = args.project_root.resolve()
+    system_id = args.subject
 
     subject_lock = load_subject_lock(
         root
@@ -161,16 +156,18 @@ def main() -> int:
             root
             / "cases"
             / "real-evidence.yaml",
-            subject_id=SYSTEM_ID,
+            subject_id=system_id,
         )
     )
 
     runner = NonRuntimeEvidenceRunner()
 
-    for mutation_id in MUTATIONS:
+    for index, expected in enumerate(EXPECTED_NON_RUNTIME, start=1):
+        mutation_id = f"{MUTATION_PREFIXES[system_id]}-M{index:02}"
         workspace = ensure_workspace(
             root=root,
             manager=manager,
+            system_id=system_id,
             mutation_id=mutation_id,
             replace=args.replace_workspaces,
         )
@@ -180,7 +177,7 @@ def main() -> int:
             / "evidence"
             / "real"
             / "experiments"
-            / SYSTEM_ID
+            / system_id
             / mutation_id
             / "non-runtime"
         )
@@ -247,17 +244,10 @@ def main() -> int:
             *result.source_static_observations,
         )
 
-        write_observation_snapshot(
-            path=snapshot_file,
-            system_id=SYSTEM_ID,
-            variant=mutation_id,
-            observations=observations,
-        )
-
         oracle = load_mutation_oracle(
             root
             / "mutations"
-            / SYSTEM_ID
+            / system_id
             / f"{mutation_id}.yaml"
         )
 
@@ -281,11 +271,6 @@ def main() -> int:
             & observed_relations
         )
 
-        expected = (
-            EXPECTED_NON_RUNTIME[
-                mutation_id
-            ]
-        )
 
         deployment_count = len(
             result
@@ -326,12 +311,17 @@ def main() -> int:
 
         if detected is not expected:
             raise RuntimeError(
-                "eShop non-runtime acceptance "
+                f"{system_id} non-runtime acceptance "
                 "criterion failed: "
                 f"{mutation_id}; "
                 f"expected={expected}; "
                 f"observed={detected}"
             )
+
+        write_observation_snapshot(
+            path=snapshot_file, system_id=system_id,
+            variant=mutation_id, observations=observations,
+        )
 
         print(
             "[OK] "
@@ -341,7 +331,7 @@ def main() -> int:
 
     print()
     print(
-        "[OK] eShop real non-runtime "
+        f"[OK] {system_id} real non-runtime "
         "evidence acquisition completed."
     )
 

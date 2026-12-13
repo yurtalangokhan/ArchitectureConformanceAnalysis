@@ -3,6 +3,7 @@ from pathlib import Path
 import pytest
 
 from archdrift.experiments import (
+    ExperimentSuiteResult,
     run_suite,
 )
 
@@ -12,7 +13,7 @@ PROJECT_ROOT = (
 
 
 @pytest.fixture(scope="module")
-def suite_result():
+def suite_result() -> ExperimentSuiteResult:
     return run_suite(
         project_root=PROJECT_ROOT,
         suite_file="cases/suite.yaml",
@@ -20,7 +21,7 @@ def suite_result():
 
 
 def test_suite_contains_all_mutations(
-    suite_result,
+    suite_result: ExperimentSuiteResult,
 ) -> None:
     assert len(
         suite_result.cases
@@ -37,7 +38,7 @@ def test_suite_contains_all_mutations(
 
 
 def test_suite_system_case_counts(
-    suite_result,
+    suite_result: ExperimentSuiteResult,
 ) -> None:
     counts = {
         aggregate.scope_id: (
@@ -56,7 +57,7 @@ def test_suite_system_case_counts(
 
 
 def test_suite_expected_detection_counts(
-    suite_result,
+    suite_result: ExperimentSuiteResult,
 ) -> None:
     overall = (
         suite_result.overall
@@ -82,7 +83,7 @@ def test_suite_expected_detection_counts(
 
 
 def test_fused_recall_exceeds_individual_channels(
-    suite_result,
+    suite_result: ExperimentSuiteResult,
 ) -> None:
     overall = (
         suite_result.overall
@@ -121,12 +122,15 @@ def test_fused_recall_exceeds_individual_channels(
         13 / 16
     )
 
+    assert fused_recall is not None
+    assert runtime_recall is not None
+    assert non_runtime_recall is not None
     assert fused_recall > runtime_recall
     assert fused_recall > non_runtime_recall
 
 
 def test_suite_has_no_contract_false_positives(
-    suite_result,
+    suite_result: ExperimentSuiteResult,
 ) -> None:
     overall = (
         suite_result.overall
@@ -158,7 +162,7 @@ def test_suite_has_no_contract_false_positives(
 
 
 def test_suite_fingerprint_is_present(
-    suite_result,
+    suite_result: ExperimentSuiteResult,
 ) -> None:
     assert len(
         suite_result.suite_fingerprint

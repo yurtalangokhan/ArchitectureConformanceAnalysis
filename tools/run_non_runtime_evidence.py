@@ -4,6 +4,10 @@ import argparse
 import json
 from pathlib import Path
 
+from archdrift.analysis.non_runtime import (
+    NonRuntimeEvidenceView,
+    analyze_non_runtime_complementarity,
+)
 from archdrift.experiments.non_runtime import (
     NonRuntimeEvidenceRunner,
 )
@@ -11,13 +15,9 @@ from archdrift.experiments.static_profile import (
     load_non_runtime_evidence_profile,
 )
 
-from archdrift.analysis.non_runtime import (
-    analyze_non_runtime_complementarity,
-)
-
 
 def _graph_summary(
-    view,
+    view: NonRuntimeEvidenceView,
 ) -> dict[str, object]:
     graph = view.reconstruction.graph
 
