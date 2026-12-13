@@ -1,4 +1,0 @@
-system_id,case_id,mutation_id,evidence_mode,structural_tp,structural_fp,structural_fn,structural_precision,structural_recall,structural_f1,contract_tp,contract_fp,contract_fn,contract_tn,not_evaluable_positive,not_evaluable_negative,contract_precision,contract_recall,contract_f1,evaluability_rate,expected_violations,detected_violations
-eshop,eshop-real-ES-M04,ES-M04,NON_RUNTIME,0,0,1,N/A,0.000,N/A,0,0,1,4,0,0,N/A,0.000,N/A,1.000,ES-C004,
-eshop,eshop-real-ES-M04,ES-M04,RUNTIME,0,3,1,0.000,0.000,0.000,0,0,1,3,0,1,N/A,0.000,N/A,0.800,ES-C004,
-eshop,eshop-real-ES-M04,ES-M04,FUSED,0,3,1,0.000,0.000,0.000,0,0,1,4,0,0,N/A,0.000,N/A,1.000,ES-C004,

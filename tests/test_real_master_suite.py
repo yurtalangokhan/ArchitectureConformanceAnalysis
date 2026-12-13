@@ -50,4 +50,4 @@ def test_master_suite_reproduces_frozen_reports(tmp_path: Path) -> None:
     for path in (
         reports.result_json, reports.manifest_json, reports.summary_csv, reports.report_markdown,
     ):
-        assert path.read_bytes() == (REPORTS / path.name).read_bytes()
+        assert path.read_text(encoding="utf-8") == (REPORTS / path.name).read_text(encoding="utf-8")

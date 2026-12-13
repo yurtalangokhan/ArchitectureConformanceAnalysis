@@ -1,0 +1,17 @@
+# Preserve the byte-level fingerprints of the published experiment inputs.
+/src/archdrift/**/*.py text eol=crlf
+/pyproject.toml text eol=crlf
+/cases/real/astronomy-shop/*.yaml text eol=crlf
+/cases/real/astronomy-suite.yaml text eol=crlf
+/cases/real/eshop*.yaml text eol=lf
+/cases/real/eshop/*.yaml text eol=lf
+/cases/real/teastore-suite.yaml text eol=lf
+/cases/real/teastore/*.yaml text eol=lf
+/cases/real/master-suite.yaml text eol=lf
+/contracts/*.yaml text eol=crlf
+/graphs/baseline/**/*.yaml text eol=crlf
+/mutations/*/*.yaml text eol=crlf
+/evidence/real/** text eol=crlf
+/mutations/patches/** -text
+/mutations/patches/teastore/TS-M03.patch whitespace=cr-at-eol,-blank-at-eol,-space-before-tab
+/mutations/patches/teastore/TS-M05.patch whitespace=cr-at-eol,-blank-at-eol,-space-before-tab
