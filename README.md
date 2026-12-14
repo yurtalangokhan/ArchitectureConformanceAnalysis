@@ -4,6 +4,17 @@ ArchitectureDrift is a Python research prototype for **multi-evidence architectu
 
 The [JSS Phase 1 report](results/jss/phase1-v1/empirical-validity-report.md) reanalyses the original 16 mutations in Astronomy Shop, eShop and TeaStore. Fused evidence shows 13 newly observed oracle matches. Six have a confirmed new declaration within the acquisition profile. The remaining seven depend on observations from finite runtime traces. The [historical ICSA results](results/real-experiments/master/) retain their original pooled evidence and metrics.
 
+## JSS Phase 2
+
+The [offline comparison](results/jss/phase2-v1/comparison.md) evaluates Naive Union and evidence-completeness-aware conformance (ECAC) on the same 16 frozen pairs. The [decision rules and metrics](docs/research/evidence-completeness.md) explain when missing evidence leaves a claim unknown and which historical labels can be scored.
+
+Run the comparison from the repository root with the existing Python environment.
+
+```powershell
+.\.venv\Scripts\python.exe tools/run_jss_phase2.py
+Get-Content results/jss/phase2-v1/comparison.md -Encoding utf8
+```
+
 ## JSS Phase 1
 
 From the repository root, use Python 3.12+ with the project installed. These PowerShell commands read the [explicit evidence roles](cases/jss/phase1-v1.yaml), [recovered baseline snapshots](evidence/jss/phase1-v1/) and frozen captures. They run no subjects and require no upstream checkout.

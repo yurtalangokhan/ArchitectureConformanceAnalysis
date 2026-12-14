@@ -1,15 +1,62 @@
 from __future__ import annotations
 
+from typing import Self
+
 from pydantic import (
     BaseModel,
     ConfigDict,
     Field,
+    model_validator,
 )
 
+from archdrift.model.evidence import EvidenceRecord
 from archdrift.model.graph import (
     ArchitectureGraph,
+    GraphMetadata,
+    GraphRole,
+    ReconstructionMode,
     RelationIdentity,
+    RelationType,
 )
+
+
+class CompleteSlice(BaseModel):
+    """An independently justified, exhaustive inventory for one family and scope.
+
+    None on ONE endpoint explicitly quantifies over all endpoints in that direction.
+    The inventory checks reconstruction, it never creates observed relations.
+    """
+
+    model_config = ConfigDict(extra="forbid", frozen=True, str_strip_whitespace=True)
+
+    graph: GraphMetadata
+    scope_id: str = Field(min_length=1)
+    source: str | None = Field(min_length=1)
+    relation: RelationType
+    target: str | None = Field(min_length=1)
+    inventory: tuple[RelationIdentity, ...]
+    justification: str = Field(min_length=1)
+    proof: EvidenceRecord
+
+    def covers(self, source: str | None, relation: RelationType, target: str | None) -> bool:
+        return (
+            self.relation == relation
+            and (self.source is None or self.source == source)
+            and (self.target is None or self.target == target)
+        )
+
+    @model_validator(mode="after")
+    def validate_slice(self) -> Self:
+        if self.graph.role is not GraphRole.OBSERVED or not self.proof.locator:
+            raise ValueError("Completeness requires an observed view and a located proof")
+        mode = self.graph.reconstruction_mode
+        if mode != ReconstructionMode.FUSED and mode != self.proof.channel.value:
+            raise ValueError("Proof channel is outside this reconstruction")
+        if self.source is None and self.target is None:
+            raise ValueError("At least one component must be fixed")
+        if any(not self.covers(*edge) for edge in self.inventory):
+            raise ValueError("Inventory entry outside the certified slice")
+        return self
 
 
 class BaselineCoverageMetrics(BaseModel):

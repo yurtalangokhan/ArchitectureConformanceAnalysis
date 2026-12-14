@@ -1,6 +1,7 @@
 from __future__ import annotations
 
-from collections.abc import Set
+from collections import Counter
+from collections.abc import Mapping, Sequence, Set
 
 from pydantic import (
     BaseModel,
@@ -13,6 +14,7 @@ from archdrift.analysis.conformance import (
     ConformanceReport,
     ConformanceStatus,
 )
+from archdrift.analysis.ecac import Assessment, Verdict
 from archdrift.analysis.fusion import (
     EvidenceGraphViews,
 )
@@ -20,6 +22,7 @@ from archdrift.analysis.graph_delta import (
     GraphDelta,
     compute_graph_delta,
 )
+from archdrift.model.evidence import EvidenceRecord
 from archdrift.model.graph import (
     ArchitectureGraph,
     RelationIdentity,
@@ -450,6 +453,64 @@ class ContractViolationMetrics(BaseModel):
             self.evaluable_contracts,
             self.total_contracts,
         )
+
+
+def decision_metrics(
+    rows: Sequence[tuple[bool, Assessment]], evidence: Mapping[str, EvidenceRecord]
+) -> dict[str, int | float | None]:
+    """Score a homogeneous labelled task. True labels denote expected violations."""
+    if len({decision.policy.intent for _, decision in rows}) > 1:
+        raise MetricsConsistencyError("Cannot pool different assessment intents")
+    counts = Counter((positive, decision.verdict) for positive, decision in rows)
+    incorrect_sat = counts[True, Verdict.SATISFIED]
+    unknown_positive = counts[True, Verdict.UNKNOWN]
+    unknown_negative = counts[False, Verdict.UNKNOWN]
+    metrics = ContractViolationMetrics(
+        true_positive=counts[True, Verdict.VIOLATED],
+        false_positive=counts[False, Verdict.VIOLATED],
+        false_negative=incorrect_sat + unknown_positive,
+        true_negative=counts[False, Verdict.SATISFIED],
+        not_evaluable_positive=unknown_positive,
+        not_evaluable_negative=unknown_negative,
+    )
+    positives = metrics.true_positive + metrics.false_negative
+    total = metrics.total_contracts
+    definitive = metrics.evaluable_contracts
+    correct = metrics.true_positive + metrics.true_negative
+    traced = sum(
+        1
+        for _, d in rows
+        if d.verdict != Verdict.UNKNOWN
+        and d.support
+        and all(
+            ref in evidence and evidence[ref].locator and evidence[ref].fingerprint() == ref
+            for ref in d.support
+        )
+    )
+    return {
+        "total": total,
+        "expected_violations": positives,
+        "expected_satisfactions": total - positives,
+        "definitive": definitive,
+        "unknown_positive": unknown_positive,
+        "unknown_negative": unknown_negative,
+        "true_positive": metrics.true_positive,
+        "true_negative": metrics.true_negative,
+        "false_positive": metrics.false_positive,
+        "false_negative": metrics.false_negative,
+        "incorrect_satisfactions": incorrect_sat,
+        "precision": metrics.precision,
+        "recall": metrics.recall,
+        "f1": metrics.f1,
+        "decision_coverage": metrics.evaluability_rate,
+        "unknown_rate": _ratio(total - definitive, total),
+        "incorrect_satisfaction_rate": _ratio(incorrect_sat, positives),
+        "incorrect_violation_rate": _ratio(metrics.false_positive, total - positives),
+        "conditional_accuracy": _ratio(correct, definitive),
+        "overall_effectiveness": _ratio(correct, total),
+        "traceable_decisions": traced,
+        "provenance_completeness": _ratio(traced, definitive),
+    }
 
 
 def evaluate_contract_violation_detection(
