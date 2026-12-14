@@ -1,0 +1,1590 @@
+{
+  "artifacts": [
+    {
+      "path": "cases/jss/phase1-v1.yaml",
+      "sha256": "8799580478df55cf68438c66e2efab6ae106d49ee91164a56847876fe6596430",
+      "size_bytes": 9016
+    },
+    {
+      "path": "cases/jss/reference-review.yaml",
+      "sha256": "29277945398e00d6583b0f955aaf89e264e6a7b97c677ac8b15138d0620e609c",
+      "size_bytes": 1272
+    },
+    {
+      "path": "cases/real-evidence.yaml",
+      "sha256": "e637f661d323e6da32f265d1855b96051aab468a1118513df4f72d85f5bb2e3d",
+      "size_bytes": 3100
+    },
+    {
+      "path": "cases/real/astronomy-shop/AS-M01.yaml",
+      "sha256": "4517d991df240349300b5a5099c8c778b89402efca6228fa0ac376b3c8d83e53",
+      "size_bytes": 1157
+    },
+    {
+      "path": "cases/real/astronomy-shop/AS-M02.yaml",
+      "sha256": "cf9e3701d4c797dce7e7f407e2543bfafb16e85d45c81b3d7b6da12aef2b8225",
+      "size_bytes": 1157
+    },
+    {
+      "path": "cases/real/astronomy-shop/AS-M03.yaml",
+      "sha256": "6ae9fe1d37d83b1e0ce54450339f9e008c59af87672e72907944838548f38d94",
+      "size_bytes": 1157
+    },
+    {
+      "path": "cases/real/astronomy-shop/AS-M04.yaml",
+      "sha256": "2f32bcd5f3fc26fea1a5cc860ba3f76443eb131b6d69ec8c53808baa47ba753f",
+      "size_bytes": 1157
+    },
+    {
+      "path": "cases/real/astronomy-shop/AS-M05.yaml",
+      "sha256": "b51512438bf7e58f0c172774a6ad6dafb76dc289deb6a9489104514e4a3cfa1d",
+      "size_bytes": 1157
+    },
+    {
+      "path": "cases/real/astronomy-shop/AS-M06.yaml",
+      "sha256": "f09438f832348522ab1dfdf2cd4181474c8f9443f867fbaac39155f9d8455933",
+      "size_bytes": 1157
+    },
+    {
+      "path": "cases/real/eshop/ES-M01.yaml",
+      "sha256": "230a7ed368390d9584181f18d07a6690028e08671a8aaa157e26d077570a9cbc",
+      "size_bytes": 1070
+    },
+    {
+      "path": "cases/real/eshop/ES-M02.yaml",
+      "sha256": "2202a7b739582bb429a6f637312cc62c788b400fdbdc136fd17a22d968c39658",
+      "size_bytes": 1070
+    },
+    {
+      "path": "cases/real/eshop/ES-M03.yaml",
+      "sha256": "107baab971069e361e6bce5d977b4b66f1bba7f92eaf19047f00195c5273239f",
+      "size_bytes": 1070
+    },
+    {
+      "path": "cases/real/eshop/ES-M04.yaml",
+      "sha256": "a5c78af547f11853785b17d1eb97a094eff238182f67816cf63a60c97ee5c15f",
+      "size_bytes": 1070
+    },
+    {
+      "path": "cases/real/eshop/ES-M05.yaml",
+      "sha256": "7560f24340402d5265a9ec53cba171fc55a9409a9583067e9265759d1edd0193",
+      "size_bytes": 1070
+    },
+    {
+      "path": "cases/real/teastore/TS-M01.yaml",
+      "sha256": "48dd0f4be9bcf240ecda863dbfa4acb075f2b48a566cc9c2983837c40eef079b",
+      "size_bytes": 907
+    },
+    {
+      "path": "cases/real/teastore/TS-M02.yaml",
+      "sha256": "5f33a6ad84fc180f1f7ed9803f91981ae8bd3f1d4f16c932fa6753ab5cec2446",
+      "size_bytes": 907
+    },
+    {
+      "path": "cases/real/teastore/TS-M03.yaml",
+      "sha256": "a1ebf275e2321a8aab460a3f30353633fecfe695f40ed4a814d84b04fc370703",
+      "size_bytes": 907
+    },
+    {
+      "path": "cases/real/teastore/TS-M04.yaml",
+      "sha256": "c7c723ba2fb7ed396e32c786ea3f07558f8b395d7439a189e48dc025805d32c9",
+      "size_bytes": 907
+    },
+    {
+      "path": "cases/real/teastore/TS-M05.yaml",
+      "sha256": "7d0f275cad52b64cba8ef6ad2d2f0e517db6ae3ee11721797af9585bd1e11295",
+      "size_bytes": 907
+    },
+    {
+      "path": "cases/subjects.lock.yaml",
+      "sha256": "6bc728d11b4b553b480eb9e9bde1acdbb41094fe1971914f06349ecb4a8369a4",
+      "size_bytes": 498
+    },
+    {
+      "path": "contracts/astronomy-shop.yaml",
+      "sha256": "fc27ded95e721d56ee6e8d57bb07a515cf109478c92f0060a24e4d8cb63a1800",
+      "size_bytes": 1986
+    },
+    {
+      "path": "contracts/eshop.yaml",
+      "sha256": "875480eee2c874064919183fbb27c0294b862cff9d995aad67137102837fa254",
+      "size_bytes": 1652
+    },
+    {
+      "path": "contracts/teastore.yaml",
+      "sha256": "c9e90fa0f54ebef3b4344cb01e217fc21b5546859dab17cbe7dd2bb1068dee36",
+      "size_bytes": 1524
+    },
+    {
+      "path": "evidence/jss/phase1-v1/astronomy-shop/acquisition.json",
+      "sha256": "e1409d080701d6ced65cdd0faa943a93353570bcf857604579138faf84868e50",
+      "size_bytes": 2912
+    },
+    {
+      "path": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+      "sha256": "1d2243e6b8e875fec28a276c865e7132c03a0b42421e83df54246fb740e98f84",
+      "size_bytes": 46379
+    },
+    {
+      "path": "evidence/jss/phase1-v1/eshop/acquisition.json",
+      "sha256": "6db482454b3857c0a935b1f9f148db9f9f4913693675ce924a76921027910edc",
+      "size_bytes": 1946
+    },
+    {
+      "path": "evidence/jss/phase1-v1/eshop/observations.json",
+      "sha256": "98cfcca17cf2d5b63b112a9f5a5ad8631bf7bbc0cd346c06189057a9c445322f",
+      "size_bytes": 8304
+    },
+    {
+      "path": "evidence/jss/phase1-v1/teastore/acquisition.json",
+      "sha256": "61258477bef5de333440c84f8feb8477a56d124e8d7d91d7d562b56f4e96bd19",
+      "size_bytes": 1314
+    },
+    {
+      "path": "evidence/jss/phase1-v1/teastore/observations.json",
+      "sha256": "1e421861a0ebd6b60685e994c925993a0675f1427bd1edfe8e4fd0e14febc791",
+      "size_bytes": 6076
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/compose.resolved.json",
+      "sha256": "88b650239df8c262843b7038fffce25a89efd872e0f9a7bbbf798570f82d4534",
+      "size_bytes": 51905
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/observations.json",
+      "sha256": "25545b5203c05c39301cbd604cb0e6dfaedd8143ffca7e2daa7651a0b0558dd6",
+      "size_bytes": 49721
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/source-static/raw/checkout/go-grpc.json",
+      "sha256": "178d05065e2570990f613f620f3e33de37b5b593f7686b642757fd008c8f2c26",
+      "size_bytes": 2862
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/source-static/raw/frontend/typescript-network.json",
+      "sha256": "09c6fac06635191068c67355ce80cc53bd421916bdfb70b7aefb8c00db263c48",
+      "size_bytes": 9706
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/source-static/raw/recommendation/python-grpc.json",
+      "sha256": "c2d31d52a57dec172be58167c71063936d6f0ba0ed6fbbc79d4a62561ddc98f2",
+      "size_bytes": 2688
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/baseline.execution.json",
+      "sha256": "c50f811df148b477a0916238abe70bf5d316b8fe520e5433dc0173ba7eec7c2c",
+      "size_bytes": 429
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/baseline.otlp.json",
+      "sha256": "ebc4f91ff98e55fba8d88bdfe0ba4808160162d8cc6dde27b2666e7d25b2b293",
+      "size_bytes": 1365769
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.execution.json",
+      "sha256": "efa9caf50a86fb3f22a8949f68437df61207f14dcd6d1f95038591253909925d",
+      "size_bytes": 564
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.otlp.json",
+      "sha256": "93580a36967f45fb1f89d78cc40031af1dc8b651793b046ff49a2143ff51ef4b",
+      "size_bytes": 721408
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/compose.resolved.json",
+      "sha256": "f11f51487ea576565c15fdb44630dca46cff6e974429573873989542604156b2",
+      "size_bytes": 51956
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/observations.json",
+      "sha256": "256702a8b2276e96aec93a942bf9780341ed93326e8e95253c6840b71444b653",
+      "size_bytes": 50321
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/source-static/raw/checkout/go-grpc.json",
+      "sha256": "aa9e5b0b9ce0302f246ff5333456a1ada50f9af2395a2f1320f7f77c6f1299f4",
+      "size_bytes": 2882
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/source-static/raw/frontend/typescript-network.json",
+      "sha256": "8df59e9b831e5d8c35752f11a1a224743c991390eef682df0515515cd0368ae2",
+      "size_bytes": 9707
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/source-static/raw/recommendation/python-grpc.json",
+      "sha256": "1b5e3396782b1fed5597b3ef85f5bd72dbf851386d08693d99cd2ddab4aed484",
+      "size_bytes": 2689
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.execution.json",
+      "sha256": "2a36bab0f0ccff1201db936426697ef860e07b0fe775ba44faa7c1a3eb77af7d",
+      "size_bytes": 429
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.otlp.json",
+      "sha256": "5bdd9a10097ed452bc37a635f701e7ec01db8ab36e04a188e12b5252f592a5cd",
+      "size_bytes": 759943
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.execution.json",
+      "sha256": "e8356daf452065bfd90601531cf1050e3ae00b71e4acbec7388ec112a7a56c6d",
+      "size_bytes": 564
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.otlp.json",
+      "sha256": "ae53a934878e0d6206836af39c25af722aff8c26a6a8364bbe1d75338e22950c",
+      "size_bytes": 657902
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/compose.resolved.json",
+      "sha256": "cdde05385c9aba2f84208b14a1c117895cd46d61c14dd8c1b6c191e23e283492",
+      "size_bytes": 51947
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/observations.json",
+      "sha256": "e8b2c1ca8c3f93f451500c42320f441f4c09c95dc99eccb8e90edf216b1657f9",
+      "size_bytes": 50929
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/source-static/raw/checkout/go-grpc.json",
+      "sha256": "6b1b16f9a38fb8cce9fcad18f773332a9146fb2571b300403b1a0d11f79792e8",
+      "size_bytes": 2866
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/source-static/raw/frontend/typescript-network.json",
+      "sha256": "538eaff1c97bd19278502668d6a470a58cc2302d1e8672d099107e4316883662",
+      "size_bytes": 10735
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/source-static/raw/recommendation/python-grpc.json",
+      "sha256": "83ae6de11c179057ae1d2094349cd809894394395f8b1daf5482e617f2046ea7",
+      "size_bytes": 2709
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.execution.json",
+      "sha256": "3123095672bb39767009d10802b2ef047d4df1cf1efedc2fbffa06808fafd9cf",
+      "size_bytes": 429
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.otlp.json",
+      "sha256": "21d8648f9ef9f346f1c9985cfc2429edafe498a31911b56b6b6d57cb4f230476",
+      "size_bytes": 1053644
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.execution.json",
+      "sha256": "7922db939ce20e0767a0f59958b410c2500bd58f27fd637a92158bdcd9285d14",
+      "size_bytes": 564
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json",
+      "sha256": "f39d3387258279f8eeb227ac2f317a58d62ad6d2da36cd76d20c3555944ba055",
+      "size_bytes": 1200821
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/compose.resolved.json",
+      "sha256": "dc8944eea8db7ee9e11d8e67718e8e4ec8400c152452dfc15597a23d69a7ab87",
+      "size_bytes": 51905
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/observations.json",
+      "sha256": "e008356b6af7fcbf242a146c9006333abd9b0fa1b4e3ecb7329a3097353e0491",
+      "size_bytes": 49721
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/source-static/raw/checkout/go-grpc.json",
+      "sha256": "4ad6eda596ac6e36404fedbe1e4dfdcd8b28dbfa0e6c9640e64cbc6de07d5a4c",
+      "size_bytes": 2866
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/source-static/raw/frontend/typescript-network.json",
+      "sha256": "056fb50f3220302a110ebeb14ae0dd0cac68159f9e47d3b4f4acb010ceec973e",
+      "size_bytes": 9727
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/source-static/raw/recommendation/python-grpc.json",
+      "sha256": "56b3e67a375cc85ef8b690e76760ace87de48dccf021df88ae4dc31ea4a8b891",
+      "size_bytes": 2689
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/baseline.execution.json",
+      "sha256": "50b874c1db673e51c5322282470462fc4bd463297371293458263477b13ec0d8",
+      "size_bytes": 429
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/baseline.otlp.json",
+      "sha256": "914a1faf50a9ed1514fed8e7e6d30afd01d05db80dffa97c6c6526cb1d26ba0d",
+      "size_bytes": 545955
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/mutant.execution.json",
+      "sha256": "e36d5b6083b6d558df67979c29b89ec750db2e48fd1ef4d29a1d32c4f97d0b71",
+      "size_bytes": 564
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/mutant.otlp.json",
+      "sha256": "8242b012372c4319015d4130ed8ad2d764c3cd522600a36df1540517e1519f91",
+      "size_bytes": 651673
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/compose.resolved.json",
+      "sha256": "4e32c14cb66905e9b976504afb8ac945359d3291f27c45f8f82ab01d6a165b7d",
+      "size_bytes": 51905
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/observations.json",
+      "sha256": "c06aa173af3c2c1cf22b340fc6824a3dbb551680c3e3af9cf4024ea0c84a5c44",
+      "size_bytes": 49721
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/source-static/raw/checkout/go-grpc.json",
+      "sha256": "ff77b177df7a2d54d7295939896d37f761d3616a8131bf5d9004e6f1029dfea7",
+      "size_bytes": 2865
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/source-static/raw/frontend/typescript-network.json",
+      "sha256": "0ab1ab5dd59916433c1347a0e02c3be5bd585cc86453a0ee1e9b3d58b7f4cc4c",
+      "size_bytes": 9708
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/source-static/raw/recommendation/python-grpc.json",
+      "sha256": "d94769b85f73995e8557995b65fddd4afa4a4dd72ceb6a2ac2e0028155eafa92",
+      "size_bytes": 2690
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/baseline.execution.json",
+      "sha256": "bfced7280f8ba677cbd205a1c4c7270b6d599f243ffc278cdf846524af323443",
+      "size_bytes": 429
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/baseline.otlp.json",
+      "sha256": "a86ec5f5998fc75f618bc33adbb47873b2aa867311f05222c8f2abc6b6c261d9",
+      "size_bytes": 1714275
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.execution.json",
+      "sha256": "7510998f7d8ce865e42e51403cf68ffc1681d51fc00a38f6c85096202313c1be",
+      "size_bytes": 564
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.otlp.json",
+      "sha256": "f90a22d81d5ed226e41271ecef2b3737858bd55a67cafc1153b492ac0c81f2d7",
+      "size_bytes": 846099
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/compose.resolved.json",
+      "sha256": "c73937ca155c64e382e023f7be8682237c7960886653cb1c751473a39e575c4f",
+      "size_bytes": 51905
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/observations.json",
+      "sha256": "36143cda57ac7932810d4a0750a2867e5fcaa9f16ab3d76994e2dcc267e5f31c",
+      "size_bytes": 49721
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/source-static/raw/checkout/go-grpc.json",
+      "sha256": "43f8448309461d98fa39c69152ac117ceadba17884a19991740dcc664945b5f2",
+      "size_bytes": 2866
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/source-static/raw/frontend/typescript-network.json",
+      "sha256": "3b5e2f99780014f167cc139b5461f572ba6c2be1aa504e7eb8a7a74d389fdb68",
+      "size_bytes": 9708
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/source-static/raw/recommendation/python-grpc.json",
+      "sha256": "da185fc1caaea0873eddd2f76c0624fb69fab454d931c3e92cdfc80f9f5e0099",
+      "size_bytes": 2706
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/baseline.execution.json",
+      "sha256": "83432437d9b40ea73b7d9c3d1d55400a95c2e2c9a6a8a32b6dd42a6f61ce2685",
+      "size_bytes": 429
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/baseline.otlp.json",
+      "sha256": "05e56499c56de895806e5a4a1893edbf824f86fa87c4a17a568e22fbfd7f97fc",
+      "size_bytes": 442621
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.execution.json",
+      "sha256": "a993eafc83a7011d46a29a86a875d96897ec55c5cb94b4606ac2f38bce3832c6",
+      "size_bytes": 564
+    },
+    {
+      "path": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.otlp.json",
+      "sha256": "c341baa71bfed5aae5abad4a3abab0fabd05a0c674f327ff0d2b96cdfbe73fcb",
+      "size_bytes": 762175
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/non-runtime/observations.json",
+      "sha256": "aa1aaf95c8a0ac2797f3f5f5e79b2ede74e1bf237ac7ac3833d02808b6be2401",
+      "size_bytes": 8655
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/non-runtime/source-static/raw/webapp/dotnet-http.json",
+      "sha256": "a572e82724e9412868fed1b7abccd1da11dc2b8061d4934a6fcd40b9914fd2de",
+      "size_bytes": 8420
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/non-runtime/source-static/raw/webhooksclient/dotnet-http.json",
+      "sha256": "79c2ed83f20222fc724fab629e599109293e564823d488d7acb8a2bd1f36b47c",
+      "size_bytes": 4816
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.execution.json",
+      "sha256": "729d83ebd2170c9f193931b1ff3a035a6caf5b7a0c323fbbbde4a6f23f1234e3",
+      "size_bytes": 1191
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.otlp.json",
+      "sha256": "17fb0241f4f758d0a8251fd6f614122423be3bcb8b88e2ad85671920624cdde7",
+      "size_bytes": 207794
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.execution.json",
+      "sha256": "8c8cbae0cf77b56ba9f8de20d9fce48a6853c5638d5c352e61e712d68c6ff464",
+      "size_bytes": 1149
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+      "sha256": "7147660ea4580f1924b6de5f2e2d30bff2cf1103f3e25fb27f9c400638a83c64",
+      "size_bytes": 244923
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/non-runtime/observations.json",
+      "sha256": "8093c3959616e78392a78c0b2e21aea3d9a4a351de2d10623f99989d81fc8292",
+      "size_bytes": 9182
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/non-runtime/source-static/raw/webapp/dotnet-http.json",
+      "sha256": "b87f6aea251bceac4cf77fe0f6dece0489d119eb5045ecf8d8a10430eb3cf70d",
+      "size_bytes": 8426
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/non-runtime/source-static/raw/webhooksclient/dotnet-http.json",
+      "sha256": "3079770727700bc9aaac336b425ea173e58c76f8b29c1319293f43d2fbefda7a",
+      "size_bytes": 4818
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.execution.json",
+      "sha256": "d236d889ec1dbc331f3571fa39bada5325ab00fc218e319969c652457b7c8a62",
+      "size_bytes": 1157
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.otlp.json",
+      "sha256": "e606221aaefec68fb57ec67489181aeaea684cad1c087454c99d27ca730c496f",
+      "size_bytes": 1195243
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.execution.json",
+      "sha256": "823d8797b2ad975fb0d2bdccddcf44175850b65e45ce6fd5bc12fa427ca42cf5",
+      "size_bytes": 1179
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.otlp.json",
+      "sha256": "afd9f0c92b1f90cb7e5b9c30b12fde8d96d7d7c431ebacba80dbd0b575d99a77",
+      "size_bytes": 1094771
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/non-runtime/observations.json",
+      "sha256": "a8b2c2c3811a089246a8a9ce30c89112de3361beeaf06c18fd056ac7311b69eb",
+      "size_bytes": 9187
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/non-runtime/source-static/raw/webapp/dotnet-http.json",
+      "sha256": "bf03d9ffdf1c6148fa74183fa63f237f098896bf7c2185d9f1367ecf07bf286e",
+      "size_bytes": 8427
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/non-runtime/source-static/raw/webhooksclient/dotnet-http.json",
+      "sha256": "e4193727d496334b8cd6248548857735f52fdde02f6629e04f0ce5cf51f6655b",
+      "size_bytes": 4817
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.execution.json",
+      "sha256": "c954781d0c6f9723a00db3ef81448486baa10b8138da4041f7a32c6f53769821",
+      "size_bytes": 1185
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.otlp.json",
+      "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+      "size_bytes": 1234731
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.execution.json",
+      "sha256": "e046d1160c43e33967235cc048fb329c32adc2e28fa3e4c486ae8dffe115716f",
+      "size_bytes": 1182
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.otlp.json",
+      "sha256": "7d8ffa1ffbee9cafe40aee4d22ac8d247f5782fb0fe4fcacd32de40aa9689420",
+      "size_bytes": 1248719
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/non-runtime/observations.json",
+      "sha256": "e0d6f11f2f90f109e9a05ac379a243b018c392f414f178b8b6526119a175aef6",
+      "size_bytes": 8655
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/non-runtime/source-static/raw/webapp/dotnet-http.json",
+      "sha256": "f30bb750d0ed65fbf3c7ba7d73586a64cd070d96c00d3ee0817af8bbf0df65b2",
+      "size_bytes": 8426
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/non-runtime/source-static/raw/webhooksclient/dotnet-http.json",
+      "sha256": "eea5b7170bd450a950c254e599f4b25e4af2397d744d4098ab4f4a5a4a0c9dc6",
+      "size_bytes": 4817
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.execution.json",
+      "sha256": "081bfb15875ffb41eb421ab98afb936843d0d4882f85f542452c775feb3728e9",
+      "size_bytes": 1226
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.otlp.json",
+      "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+      "size_bytes": 1234731
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.execution.json",
+      "sha256": "d0fee4525a1bea8ca33ef357c7eca63a64d8a07ea2342bc06c276f7002b85704",
+      "size_bytes": 1183
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.otlp.json",
+      "sha256": "20bbcfa1f6daa3e3c5df6aabda558d8b2037529bf4b98274c0050ab681dd146f",
+      "size_bytes": 1249972
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/non-runtime/observations.json",
+      "sha256": "9ec8676e8cc21aabe0953584ca873189042b2002f77b1625954143b33820eb56",
+      "size_bytes": 8655
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/non-runtime/source-static/raw/webapp/dotnet-http.json",
+      "sha256": "6c3fa4a142094c4294c81ce2ef8e675410c8966a80f0b5b7039b9f4955623099",
+      "size_bytes": 8427
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/non-runtime/source-static/raw/webhooksclient/dotnet-http.json",
+      "sha256": "dcbd0b11812e1e578dbb5acbe486c6a3df3a3340ef9e2b4f58baaac62e693521",
+      "size_bytes": 5004
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.execution.json",
+      "sha256": "3fdecd6e9698c28d6a22d1c4a333a30ccdb2ca255e4e22f6981d361c2ebbb5dc",
+      "size_bytes": 1226
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.otlp.json",
+      "sha256": "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c",
+      "size_bytes": 1234731
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.execution.json",
+      "sha256": "accb858c8dad7671c2dc7c0ae8d54ed3514903f0410601b3a8990049dbc7dde7",
+      "size_bytes": 1196
+    },
+    {
+      "path": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.otlp.json",
+      "sha256": "99d44c556eaa6dbb68f34ab7a47f4a143173f114e23438a32266c818bc6e9695",
+      "size_bytes": 1228502
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M01/non-runtime/compose.resolved.json",
+      "sha256": "325966c79a210ed6110ebbe8a30fa893e0a6624d5657f3fb68bcb9a1bfa6023a",
+      "size_bytes": 2669
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M01/non-runtime/observations.json",
+      "sha256": "4e4d6c747c967ea054b3d0ab4ad6111435d46ddab3be09caced4eac88658cb6f",
+      "size_bytes": 6572
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.execution.json",
+      "sha256": "7b0e77ea1496d214255f5d233dc2f8b103f5a37197433d476f4df0e58855d278",
+      "size_bytes": 1767
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.otlp.json",
+      "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+      "size_bytes": 3479451
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.execution.json",
+      "sha256": "5b98f960ad5c303b171d6fe6d93c2037bf79ed58bfdf3b81b18a7cee622cfb5d",
+      "size_bytes": 1764
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.otlp.json",
+      "sha256": "16e5d773c3d4274730b3a566ec3f0b5671ca90176535a1ca1630aa3bbcf87196",
+      "size_bytes": 4028311
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M02/non-runtime/compose.resolved.json",
+      "sha256": "e8d1414f7a178b5be26ba0a72d31245f2b8a24f4a7573fc98166e0b578a2db06",
+      "size_bytes": 2701
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M02/non-runtime/observations.json",
+      "sha256": "236034aff02edbf0ca432abd438c066445ec6547a8443361b6addebd3b9402dd",
+      "size_bytes": 7152
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.execution.json",
+      "sha256": "ed2a5d84fc0a56642cb8daa29f9d8783f3b913151df1a8aece71915a4437224a",
+      "size_bytes": 1833
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.otlp.json",
+      "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+      "size_bytes": 3479451
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.execution.json",
+      "sha256": "f23db6308d85736c4cd5d03d72b4a0e85030fa3e65e0ba13f8ad3114bc1d56bb",
+      "size_bytes": 1765
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.otlp.json",
+      "sha256": "8063621ae118b97810da4bc5f99fd56e821614a950b2cc6b63a0d16023e6850a",
+      "size_bytes": 3610573
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M03/non-runtime/compose.resolved.json",
+      "sha256": "5b4100cb3c98522cad0e08a82ac56365d8517a3379499bb678aa96b3aea0b800",
+      "size_bytes": 2699
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M03/non-runtime/observations.json",
+      "sha256": "cbe60bb26839cf1a831ccf67ee65696d43e0c5abde0182ad37079dd1de37fc91",
+      "size_bytes": 7164
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.execution.json",
+      "sha256": "5d221be7bfe835dfbcf510eff0db0a7280599a5de7789446982976798acb09b7",
+      "size_bytes": 1833
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.otlp.json",
+      "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+      "size_bytes": 3479451
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.execution.json",
+      "sha256": "e4576f23dfd1fe30158c02ae2c2cc89181454bd73875340de92c374f312b65d3",
+      "size_bytes": 1764
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.otlp.json",
+      "sha256": "0124bc1241db9f1e735ed040fc2776b45c8282c2940cc3288674cc87d06cd64b",
+      "size_bytes": 4326588
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M04/non-runtime/compose.resolved.json",
+      "sha256": "325966c79a210ed6110ebbe8a30fa893e0a6624d5657f3fb68bcb9a1bfa6023a",
+      "size_bytes": 2669
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M04/non-runtime/observations.json",
+      "sha256": "93e03e4e85dd8e322c6223b98276f8da57f805f580d3895c6c0b097893b40a14",
+      "size_bytes": 6572
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.execution.json",
+      "sha256": "063f805414b11422305e6a6e0de36ac1a70fa91dc984b2246953d118440ba67a",
+      "size_bytes": 1833
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.otlp.json",
+      "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+      "size_bytes": 3479451
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.execution.json",
+      "sha256": "06f84d04c640568fdb963d1b9b661fceb3dca50928a86227701b0173c8d4753e",
+      "size_bytes": 1765
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.otlp.json",
+      "sha256": "e78432d60b42686c389c01ae8347dab612cde4e589202e391c7cec7cfe20a5fd",
+      "size_bytes": 4952122
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M05/non-runtime/compose.resolved.json",
+      "sha256": "325966c79a210ed6110ebbe8a30fa893e0a6624d5657f3fb68bcb9a1bfa6023a",
+      "size_bytes": 2669
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M05/non-runtime/observations.json",
+      "sha256": "54b6492770a71a0699160604f181d044d428c325b36754ae07b76a920fd2dd3f",
+      "size_bytes": 6572
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.execution.json",
+      "sha256": "c1330468e77cf3b57ae754782ab610966d0858e1f5c930fdc6e849938e22d6c5",
+      "size_bytes": 1833
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.otlp.json",
+      "sha256": "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1",
+      "size_bytes": 3479451
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.execution.json",
+      "sha256": "9b9d937988f7154e2f7d5ddbe18db68c9f72dfaae8a735c9f197cdb3688de535",
+      "size_bytes": 1764
+    },
+    {
+      "path": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.otlp.json",
+      "sha256": "22b2203303a0a5dc3aadf2fa7a9b2e2ca7d566324164c466092cc97c04f7c10a",
+      "size_bytes": 4445025
+    },
+    {
+      "path": "evidence/real/non-runtime/astronomy-shop/compose.resolved.json",
+      "sha256": "87d1c56d070a181e8e469d4b5fb9aebbd17fa2d548d75b0d53ab32eb8ba084cf",
+      "size_bytes": 51419
+    },
+    {
+      "path": "evidence/real/non-runtime/teastore/compose.resolved.json",
+      "sha256": "325966c79a210ed6110ebbe8a30fa893e0a6624d5657f3fb68bcb9a1bfa6023a",
+      "size_bytes": 2669
+    },
+    {
+      "path": "graphs/baseline/astronomy-shop/baseline.yaml",
+      "sha256": "02354469aa2ca25810392541f0f510cbfe41777d651de776ecf341620c09119f",
+      "size_bytes": 1606
+    },
+    {
+      "path": "graphs/baseline/eshop/baseline.yaml",
+      "sha256": "0881763efcbc0c370cf428cce0c98e72161aae1c9c3f0c920abdc42698e7b5be",
+      "size_bytes": 909
+    },
+    {
+      "path": "graphs/baseline/teastore/baseline.yaml",
+      "sha256": "d3936f08f4c74e6b5fd992062cb71c6683d2c04cd35b434bb6abbddca983f68d",
+      "size_bytes": 772
+    },
+    {
+      "path": "mutations/astronomy-shop/AS-M01.yaml",
+      "sha256": "8bd1fe8c5984b695077179f70e546d9d4687e144806edb8ef61058bc682d6876",
+      "size_bytes": 904
+    },
+    {
+      "path": "mutations/astronomy-shop/AS-M02.yaml",
+      "sha256": "7e16f63295b5564da3da6afbcc9af7a6105a7602e2710e6527e77217be745845",
+      "size_bytes": 600
+    },
+    {
+      "path": "mutations/astronomy-shop/AS-M03.yaml",
+      "sha256": "4d758475e97b24dfa67ba0a5653b5e2ae323c9cac36c7d104161e0a12c189aec",
+      "size_bytes": 536
+    },
+    {
+      "path": "mutations/astronomy-shop/AS-M04.yaml",
+      "sha256": "c8871a0b05c92c8632b991a206bc92b82700e798033e8d72e078022f1df1140e",
+      "size_bytes": 603
+    },
+    {
+      "path": "mutations/astronomy-shop/AS-M05.yaml",
+      "sha256": "1255155249fdc231b749e8322807bfe733f8988163902916ecab734770878c41",
+      "size_bytes": 561
+    },
+    {
+      "path": "mutations/astronomy-shop/AS-M06.yaml",
+      "sha256": "7c53aafbd08bc1e13eca537a7eb0c07e45ac9b64ad75079a5f577e8f7ff5661c",
+      "size_bytes": 552
+    },
+    {
+      "path": "mutations/eshop/ES-M01.yaml",
+      "sha256": "e07f323c641006b11f0f50d4b65d824ab789c0b13b59d4ca1af9f1f8c011484b",
+      "size_bytes": 515
+    },
+    {
+      "path": "mutations/eshop/ES-M02.yaml",
+      "sha256": "9f2bea57eb1b6e6494276e76e5ba46e786201a1d2362614bc3aa865781926161",
+      "size_bytes": 510
+    },
+    {
+      "path": "mutations/eshop/ES-M03.yaml",
+      "sha256": "cf11036e1ca4ec5fe5f0192f514f263b818fd2c5f4a8452c033b7c52b7d3d2ac",
+      "size_bytes": 539
+    },
+    {
+      "path": "mutations/eshop/ES-M04.yaml",
+      "sha256": "3c30ada93a239cfebac4c37d9993c86e1c044dbe454f9a88c759fda04f4259d2",
+      "size_bytes": 563
+    },
+    {
+      "path": "mutations/eshop/ES-M05.yaml",
+      "sha256": "ac752dd1ca2673d7ac81d3051eaca7ec8f6cd22ae94365ade76b9a7c796d8aad",
+      "size_bytes": 631
+    },
+    {
+      "path": "mutations/implementation-manifest.yaml",
+      "sha256": "6bd204d1159eaf17fbd8dc57794dd5ea75a6db54f41bdaf55a0344e7ee3a1170",
+      "size_bytes": 2517
+    },
+    {
+      "path": "mutations/patches/astronomy-shop/AS-M01.patch",
+      "sha256": "db8e498232dd5eddf5f20694b585f7d0bf0a39f0ece984133c83600b27faa3d4",
+      "size_bytes": 4937
+    },
+    {
+      "path": "mutations/patches/astronomy-shop/AS-M02.patch",
+      "sha256": "d5ff959f4f1b829fa3b40e13afaae7f68a5d237991c15d6bfcfd13b1a21a5ac5",
+      "size_bytes": 1636
+    },
+    {
+      "path": "mutations/patches/astronomy-shop/AS-M03.patch",
+      "sha256": "1253ba4ea97974770f2ee1d17370371399f358179d0b7772aa5159846d6f56c7",
+      "size_bytes": 3255
+    },
+    {
+      "path": "mutations/patches/astronomy-shop/AS-M04.patch",
+      "sha256": "0cdf5f00c647c4ab1b7c1f1490a13e2f9fc64066b171cdd7cca445b951798469",
+      "size_bytes": 2545
+    },
+    {
+      "path": "mutations/patches/astronomy-shop/AS-M05.patch",
+      "sha256": "c715ee6442de66781c6e3cca4861b2e637c9480da41ea14589d90bbaf62169db",
+      "size_bytes": 5434
+    },
+    {
+      "path": "mutations/patches/astronomy-shop/AS-M06.patch",
+      "sha256": "35e3d51cfdc5457e38dd9418e6d3c8662d66b3723fabfb8226dc77ccbeb2a53f",
+      "size_bytes": 3902
+    },
+    {
+      "path": "mutations/patches/eshop/ES-M01.patch",
+      "sha256": "fc2e5bb7cac0669cbc1bdc1ffa2ff3779840b3b6c01c11ff430c576747099e6b",
+      "size_bytes": 2844
+    },
+    {
+      "path": "mutations/patches/eshop/ES-M02.patch",
+      "sha256": "060bca93034ce94db4a750b87eca40e06732e25179ba2b25d2752d7d7407168e",
+      "size_bytes": 595
+    },
+    {
+      "path": "mutations/patches/eshop/ES-M03.patch",
+      "sha256": "820cabfb81260d928e2bb41956e1f6e3271a175b0ded7a215c1ffc59c6a869c7",
+      "size_bytes": 3559
+    },
+    {
+      "path": "mutations/patches/eshop/ES-M04.patch",
+      "sha256": "c65411a3bcbee48336ea5af89f122d1215d07bcc159d47e96f1064517d5bbaba",
+      "size_bytes": 2356
+    },
+    {
+      "path": "mutations/patches/eshop/ES-M05.patch",
+      "sha256": "3d3e14ebb1e96c76a1b1994c967f4209da6eb1ea46d4846feed7f03a4debeba4",
+      "size_bytes": 4824
+    },
+    {
+      "path": "mutations/patches/teastore/TS-M01.patch",
+      "sha256": "25a7096461e99fd863c74f6ada09648a417fb9761af6e53964143c1cb70cc3bd",
+      "size_bytes": 2193
+    },
+    {
+      "path": "mutations/patches/teastore/TS-M02.patch",
+      "sha256": "e4ddf2f340ffbfaa67f48c4e3ffec81b33b06078d4480f35952b3f93c44f1103",
+      "size_bytes": 3010
+    },
+    {
+      "path": "mutations/patches/teastore/TS-M03.patch",
+      "sha256": "7150a860e74df5d9549e575d882780dfb1bde7197a7770336762252f42f6b8c4",
+      "size_bytes": 3198
+    },
+    {
+      "path": "mutations/patches/teastore/TS-M04.patch",
+      "sha256": "3af07fde687574da5246f1cc72c4a300b29eb69856a71e94c5623478f2f37b91",
+      "size_bytes": 2376
+    },
+    {
+      "path": "mutations/patches/teastore/TS-M05.patch",
+      "sha256": "a1848d0845a7ab46355d793b843305557dae49be7e5590563ada6d9a15921bf6",
+      "size_bytes": 2276
+    },
+    {
+      "path": "mutations/teastore/TS-M01.yaml",
+      "sha256": "960a20e15bc1adb5cc067dc0c266cb6d2dd2eaf952f8429cf868b21694a2625f",
+      "size_bytes": 520
+    },
+    {
+      "path": "mutations/teastore/TS-M02.yaml",
+      "sha256": "3fd6fc39ac9a22a4dd5600d4b44ed5c8d2a4d74fb1c25789b2d27723ecd8834b",
+      "size_bytes": 498
+    },
+    {
+      "path": "mutations/teastore/TS-M03.yaml",
+      "sha256": "ce8945fa4607316c368bb298dc8985ad10cc49b56ee39bb9fd0cbe6724f25f0e",
+      "size_bytes": 535
+    },
+    {
+      "path": "mutations/teastore/TS-M04.yaml",
+      "sha256": "92e46eb6ef4d2da624cc5070ce5d3a020d3d8608a650ba89799489f38bf3f8b1",
+      "size_bytes": 547
+    },
+    {
+      "path": "mutations/teastore/TS-M05.yaml",
+      "sha256": "e54f70a2c057e39230fa41766229e154dcf6a33c70c4827ddda79737c4b3fbf2",
+      "size_bytes": 580
+    },
+    {
+      "path": "results/real-experiments/master/suite-manifest.json",
+      "sha256": "2099ce65221973bbc18ee196984e4260aa143c52267d9d9a28757ee72c35418d",
+      "size_bytes": 36112
+    },
+    {
+      "path": "results/real-experiments/master/suite-summary.csv",
+      "sha256": "18db8178741e751a3304d9df30b6650df6f2648f3f48b58a944e0e2d4dbbb4e3",
+      "size_bytes": 6179
+    },
+    {
+      "path": "rules/semgrep/packs/dotnet-http.yaml",
+      "sha256": "c38753cc7ab5b3e8408695ebc824602ae0096ee7a80c3002283af4432c0c7285",
+      "size_bytes": 537
+    },
+    {
+      "path": "rules/semgrep/packs/go-grpc.yaml",
+      "sha256": "024ee4fc2817b1ceea606ebaf639c3368376137097b7edda6f9b65f1c655cb3a",
+      "size_bytes": 699
+    },
+    {
+      "path": "rules/semgrep/packs/python-grpc.yaml",
+      "sha256": "14afae7a572b9e6dde14c4dc215ed8198b4552dd1ced6247835c58d9a3d5feb9",
+      "size_bytes": 737
+    },
+    {
+      "path": "rules/semgrep/packs/typescript-network.yaml",
+      "sha256": "56ea575da4a2c8ccbc0da8db0a3d879542d118f402b05fa44258117acca3ae4a",
+      "size_bytes": 752
+    }
+  ],
+  "cases": [
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": null,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 368,
+        "workload_passed": null
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": "db8e498232dd5eddf5f20694b585f7d0bf0a39f0ece984133c83600b27faa3d4",
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/astronomy-shop/AS-M01/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 206,
+        "workload_passed": null
+      },
+      "mutation_id": "AS-M01",
+      "patch": "mutations/patches/astronomy-shop/AS-M01.patch",
+      "system_id": "astronomy-shop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": null,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 219,
+        "workload_passed": null
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": "17d5e0e02f58a960eb83dded8abef49143c7b0a92ec27ef7f00c935bb6f81058",
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 196,
+        "workload_passed": null
+      },
+      "mutation_id": "AS-M02",
+      "patch": "mutations/patches/astronomy-shop/AS-M02.patch",
+      "system_id": "astronomy-shop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": null,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 286,
+        "workload_passed": null
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": "5c93d017314f1c40a704928fa7727845438ed76196f842e50e69240b2ffc7820",
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 341,
+        "workload_passed": null
+      },
+      "mutation_id": "AS-M03",
+      "patch": "mutations/patches/astronomy-shop/AS-M03.patch",
+      "system_id": "astronomy-shop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": null,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 162,
+        "workload_passed": null
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": "da3c0e32eea1ab382834177c44658a5c27bb6052436e967b0ea38e0ad0d76e4a",
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/astronomy-shop/AS-M04/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M04/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 184,
+        "workload_passed": null
+      },
+      "mutation_id": "AS-M04",
+      "patch": "mutations/patches/astronomy-shop/AS-M04.patch",
+      "system_id": "astronomy-shop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": null,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 490,
+        "workload_passed": null
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": "531becd742d643c31fd9448e03e8c52ed297a0d9059ba676299604faf08e3434",
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/astronomy-shop/AS-M05/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 260,
+        "workload_passed": null
+      },
+      "mutation_id": "AS-M05",
+      "patch": "mutations/patches/astronomy-shop/AS-M05.patch",
+      "system_id": "astronomy-shop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": null,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 150,
+        "workload_passed": null
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": "966b523cc52d57ec8cd8011336ecc205ba0e382a0b17a7298c4dcdf43f6bf134",
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/astronomy-shop/AS-M06/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": null,
+        "unique_spans": 226,
+        "workload_passed": null
+      },
+      "mutation_id": "AS-M06",
+      "patch": "mutations/patches/astronomy-shop/AS-M06.patch",
+      "system_id": "astronomy-shop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/eshop/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M01/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 108,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/eshop/ES-M01/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 130,
+        "workload_passed": true
+      },
+      "mutation_id": "ES-M01",
+      "patch": "mutations/patches/eshop/ES-M01.patch",
+      "system_id": "eshop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/eshop/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M02/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 640,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/eshop/ES-M02/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M02/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 579,
+        "workload_passed": true
+      },
+      "mutation_id": "ES-M02",
+      "patch": "mutations/patches/eshop/ES-M02.patch",
+      "system_id": "eshop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/eshop/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M03/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 660,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/eshop/ES-M03/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 667,
+        "workload_passed": true
+      },
+      "mutation_id": "ES-M03",
+      "patch": "mutations/patches/eshop/ES-M03.patch",
+      "system_id": "eshop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/eshop/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M04/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": "results/runtime/smoke/eshop/ES-M03/baseline",
+        "trace_hash_in_record": true,
+        "unique_spans": 660,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/eshop/ES-M04/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M04/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 667,
+        "workload_passed": true
+      },
+      "mutation_id": "ES-M04",
+      "patch": "mutations/patches/eshop/ES-M04.patch",
+      "system_id": "eshop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/eshop/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M05/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": "results/runtime/smoke/eshop/ES-M03/baseline",
+        "trace_hash_in_record": true,
+        "unique_spans": 660,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/eshop/ES-M05/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 653,
+        "workload_passed": true
+      },
+      "mutation_id": "ES-M05",
+      "patch": "mutations/patches/eshop/ES-M05.patch",
+      "system_id": "eshop",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/teastore/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M01/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 819,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/teastore/TS-M01/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 1075,
+        "workload_passed": true
+      },
+      "mutation_id": "TS-M01",
+      "patch": "mutations/patches/teastore/TS-M01.patch",
+      "system_id": "teastore",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/teastore/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M02/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": "results/runtime/raw/teastore/TS-M01/baseline",
+        "trace_hash_in_record": true,
+        "unique_spans": 819,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/teastore/TS-M02/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M02/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 860,
+        "workload_passed": true
+      },
+      "mutation_id": "TS-M02",
+      "patch": "mutations/patches/teastore/TS-M02.patch",
+      "system_id": "teastore",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/teastore/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M03/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": "results/runtime/raw/teastore/TS-M01/baseline",
+        "trace_hash_in_record": true,
+        "unique_spans": 819,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/teastore/TS-M03/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 1175,
+        "workload_passed": true
+      },
+      "mutation_id": "TS-M03",
+      "patch": "mutations/patches/teastore/TS-M03.patch",
+      "system_id": "teastore",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/teastore/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M04/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": "results/runtime/raw/teastore/TS-M01/baseline",
+        "trace_hash_in_record": true,
+        "unique_spans": 819,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/teastore/TS-M04/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M04/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 1160,
+        "workload_passed": true
+      },
+      "mutation_id": "TS-M04",
+      "patch": "mutations/patches/teastore/TS-M04.patch",
+      "system_id": "teastore",
+      "verified_master_inputs": 9
+    },
+    {
+      "baseline": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.execution.json",
+          "snapshot": "evidence/jss/phase1-v1/teastore/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M05/runtime/baseline.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": "results/runtime/raw/teastore/TS-M01/baseline",
+        "trace_hash_in_record": true,
+        "unique_spans": 819,
+        "workload_passed": true
+      },
+      "baseline_snapshot": "offline_reacquisition",
+      "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+      "matched_descriptors": true,
+      "missing": [],
+      "mutant": {
+        "applied_diff_sha256": null,
+        "execution_record_present": true,
+        "files": {
+          "execution": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.execution.json",
+          "snapshot": "evidence/real/experiments/teastore/TS-M05/non-runtime/observations.json",
+          "trace": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.otlp.json"
+        },
+        "patch_hash_in_record": true,
+        "reused_from": null,
+        "trace_hash_in_record": true,
+        "unique_spans": 1198,
+        "workload_passed": true
+      },
+      "mutation_id": "TS-M05",
+      "patch": "mutations/patches/teastore/TS-M05.patch",
+      "system_id": "teastore",
+      "verified_master_inputs": 9
+    }
+  ],
+  "implementation_fingerprint": "16e58f0a9837dce615423ef11b8a388cd7e3553432e2d8e4f1b9f33533cdec5a",
+  "shared_baseline_traces": {
+    "63b185b48965deec6a960dd48488b250cc031e92e7a387ca85e672c747ebe3b1": [
+      "TS-M01",
+      "TS-M02",
+      "TS-M03",
+      "TS-M04",
+      "TS-M05"
+    ],
+    "76aeef3884f26667ab3708e81d1a626edf54118a8e7f9d63e1154b620a02fd1c": [
+      "ES-M03",
+      "ES-M04",
+      "ES-M05"
+    ]
+  },
+  "suite_id": "jss-phase1-v1"
+}

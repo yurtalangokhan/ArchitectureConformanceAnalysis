@@ -1,0 +1,5 @@
+mutation,mode,contract,baseline_records,mutant_records,persisting,resolved_declaration
+AS-M02,RUNTIME,AS-C001,1,1,True,False
+AS-M02,FUSED,AS-C001,1,1,True,False
+AS-M03,RUNTIME,AS-C001,1,2,True,False
+AS-M03,FUSED,AS-C001,1,2,True,False

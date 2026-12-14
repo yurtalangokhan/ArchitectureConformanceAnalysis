@@ -275,7 +275,7 @@ def _sha256_bytes(
     return hashlib.sha256(content).hexdigest()
 
 
-def _digest_file(
+def digest_file(
     *,
     root: Path,
     path: Path,
@@ -331,7 +331,11 @@ def _case_input_paths(
         *case.non_runtime.compose_files,
         *case.non_runtime.aspire_files,
         *case.non_runtime.observation_files,
+        *case.baseline_non_runtime.compose_files,
+        *case.baseline_non_runtime.aspire_files,
+        *case.baseline_non_runtime.observation_files,
         *case.runtime.otlp_files,
+        *case.runtime.baseline_otlp_files,
         *case.provenance_files,
     }
 
@@ -357,7 +361,7 @@ def build_case_input_manifest(
     case = load_case_definition(case_path)
 
     artifacts = tuple(
-        _digest_file(
+        digest_file(
             root=root,
             path=path,
         )
@@ -375,7 +379,7 @@ def build_case_input_manifest(
     )
 
 
-def _implementation_fingerprint(
+def compute_implementation_fingerprint(
     root: Path,
 ) -> str:
     files = tuple(
@@ -397,7 +401,7 @@ def _implementation_fingerprint(
     )
 
     artifacts = tuple(
-        _digest_file(
+        digest_file(
             root=root,
             path=path,
         )
@@ -586,6 +590,29 @@ def _suite_fingerprint(
     return _sha256_bytes(payload.encode("utf-8"))
 
 
+def replay_frozen_suite(*, project_root: Path, result_file: str | Path) -> ExperimentSuiteResult:
+    """Verify the historical inputs and replay archived views with their original provenance."""
+    root = project_root.resolve()
+    archive = resolve_repository_path(root, result_file)
+    result = ExperimentSuiteResult.model_validate_json(archive.read_bytes())
+    suite = resolve_repository_path(root, result.suite_file)
+    if tuple(c.case_file for c in result.cases) != load_suite_definition(suite).cases:
+        raise SuiteConfigurationError("Historical suite roster differs")
+    for case in result.cases:
+        if build_case_input_manifest(root=root, case_file=case.case_file) != case.input_manifest:
+            raise SuiteConfigurationError(f"Historical inputs differ: {case.case_file}")
+    fingerprint = _suite_fingerprint(
+        suite_artifact=digest_file(root=root, path=suite),
+        case_results=result.cases,
+        implementation_fingerprint=result.implementation_fingerprint,
+    )
+    if fingerprint != result.suite_fingerprint or result.overall != _aggregate_scope(
+        scope_id="overall", cases=result.cases
+    ):
+        raise SuiteConfigurationError("Historical fingerprint or aggregate differs")
+    return result
+
+
 def run_suite(
     *,
     project_root: str | Path,
@@ -644,9 +671,9 @@ def run_suite(
         for system_id in sorted(grouped)
     )
 
-    implementation_fingerprint = _implementation_fingerprint(root)
+    implementation_fingerprint = compute_implementation_fingerprint(root)
 
-    suite_artifact = _digest_file(
+    suite_artifact = digest_file(
         root=root,
         path=suite_path,
     )

@@ -1,0 +1,108 @@
+{
+  "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+  "inputs": [
+    {
+      "path": "cases/real-evidence.yaml",
+      "sha256": "e637f661d323e6da32f265d1855b96051aab468a1118513df4f72d85f5bb2e3d",
+      "size_bytes": 3100
+    },
+    {
+      "path": "rules/semgrep/packs/go-grpc.yaml",
+      "sha256": "024ee4fc2817b1ceea606ebaf639c3368376137097b7edda6f9b65f1c655cb3a",
+      "size_bytes": 699
+    },
+    {
+      "path": "rules/semgrep/packs/python-grpc.yaml",
+      "sha256": "14afae7a572b9e6dde14c4dc215ed8198b4552dd1ced6247835c58d9a3d5feb9",
+      "size_bytes": 737
+    },
+    {
+      "path": "rules/semgrep/packs/typescript-network.yaml",
+      "sha256": "56ea575da4a2c8ccbc0da8db0a3d879542d118f402b05fa44258117acca3ae4a",
+      "size_bytes": 752
+    },
+    {
+      "path": "evidence/real/non-runtime/astronomy-shop/compose.resolved.json",
+      "sha256": "87d1c56d070a181e8e469d4b5fb9aebbd17fa2d548d75b0d53ab32eb8ba084cf",
+      "size_bytes": 51419
+    }
+  ],
+  "profile": {
+    "aspire": null,
+    "compose": {
+      "files": [
+        "compose.yaml",
+        "compose.full.yaml"
+      ],
+      "project_directory": "."
+    },
+    "node_types": {
+      "ad": "SERVICE",
+      "cart": "SERVICE",
+      "checkout": "SERVICE",
+      "currency": "SERVICE",
+      "email": "SERVICE",
+      "frontend": "SERVICE",
+      "kafka": "BROKER",
+      "payment": "SERVICE",
+      "product-catalog": "SERVICE",
+      "quote": "SERVICE",
+      "recommendation": "SERVICE",
+      "shipping": "SERVICE"
+    },
+    "schema_version": "1.0",
+    "source_roots": [
+      {
+        "exclude": [],
+        "path": "src/frontend/gateways",
+        "rule_packs": [
+          "typescript-network"
+        ],
+        "service_id": "frontend"
+      },
+      {
+        "exclude": [],
+        "path": "src/checkout",
+        "rule_packs": [
+          "go-grpc"
+        ],
+        "service_id": "checkout"
+      },
+      {
+        "exclude": [
+          "demo_pb2.py",
+          "demo_pb2_grpc.py"
+        ],
+        "path": "src/recommendation",
+        "rule_packs": [
+          "python-grpc"
+        ],
+        "service_id": "recommendation"
+      }
+    ],
+    "subject_id": "astronomy-shop",
+    "subject_root": "subjects/astronomy-shop"
+  },
+  "repository": "https://github.com/open-telemetry/opentelemetry-demo.git",
+  "snapshot": {
+    "path": "evidence/jss/phase1-v1/astronomy-shop/observations.json",
+    "sha256": "1d2243e6b8e875fec28a276c865e7132c03a0b42421e83df54246fb740e98f84",
+    "size_bytes": 46379
+  },
+  "static_scans": {
+    "source-static/raw/checkout/go-grpc.json": {
+      "files": 6,
+      "version": "1.178.0"
+    },
+    "source-static/raw/frontend/typescript-network.json": {
+      "files": 9,
+      "version": "1.178.0"
+    },
+    "source-static/raw/recommendation/python-grpc.json": {
+      "files": 5,
+      "version": "1.178.0"
+    }
+  },
+  "system_id": "astronomy-shop",
+  "unresolved_findings": 0
+}

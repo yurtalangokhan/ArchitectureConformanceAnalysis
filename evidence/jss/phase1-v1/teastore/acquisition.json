@@ -1,0 +1,46 @@
+{
+  "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+  "inputs": [
+    {
+      "path": "cases/real-evidence.yaml",
+      "sha256": "e637f661d323e6da32f265d1855b96051aab468a1118513df4f72d85f5bb2e3d",
+      "size_bytes": 3100
+    },
+    {
+      "path": "evidence/real/non-runtime/teastore/compose.resolved.json",
+      "sha256": "325966c79a210ed6110ebbe8a30fa893e0a6624d5657f3fb68bcb9a1bfa6023a",
+      "size_bytes": 2669
+    }
+  ],
+  "profile": {
+    "aspire": null,
+    "compose": {
+      "files": [
+        "examples/docker/docker-compose_default.yaml"
+      ],
+      "project_directory": "examples/docker"
+    },
+    "node_types": {
+      "auth": "SERVICE",
+      "database": "DATASTORE",
+      "image": "SERVICE",
+      "persistence": "SERVICE",
+      "recommender": "SERVICE",
+      "registry": "REGISTRY",
+      "webui": "SERVICE"
+    },
+    "schema_version": "1.0",
+    "source_roots": [],
+    "subject_id": "teastore",
+    "subject_root": "subjects/teastore"
+  },
+  "repository": "https://github.com/DescartesResearch/TeaStore.git",
+  "snapshot": {
+    "path": "evidence/jss/phase1-v1/teastore/observations.json",
+    "sha256": "1e421861a0ebd6b60685e994c925993a0675f1427bd1edfe8e4fd0e14febc791",
+    "size_bytes": 6076
+  },
+  "static_scans": {},
+  "system_id": "teastore",
+  "unresolved_findings": 0
+}

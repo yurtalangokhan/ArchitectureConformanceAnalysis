@@ -1,18 +1,10 @@
 from __future__ import annotations
 
 import argparse
-import json
 from pathlib import Path
 
-import yaml
-
-from archdrift.experiments import ExperimentSuiteResult, run_suite, write_suite_reports
-
-SYSTEMS = {
-    "astronomy-shop": ("astronomy-suite.yaml", "AS", 6),
-    "eshop": ("eshop-suite.yaml", "ES", 5),
-    "teastore": ("teastore-suite.yaml", "TS", 5),
-}
+from archdrift.experiments import ExperimentSuiteResult, write_suite_reports
+from archdrift.experiments.suite import replay_frozen_suite
 
 
 def paper_results(result: ExperimentSuiteResult) -> str:
@@ -167,50 +159,21 @@ def paper_results(result: ExperimentSuiteResult) -> str:
 
 
 def main() -> None:
-    parser = argparse.ArgumentParser(description="Evaluate the complete empirical master suite.")
+    parser = argparse.ArgumentParser(
+        description="Replay archived reports without recomputing mixed views."
+    )
     parser.add_argument("--project-root", type=Path, default=Path.cwd())
     parser.add_argument(
         "--paper", action="store_true", help="Write the ICSA Results and Discussion package.",
     )
     args = parser.parse_args()
     root = args.project_root.resolve()
-    case_paths = []
-    for system, (filename, prefix, count) in SYSTEMS.items():
-        source = yaml.safe_load((root / "cases" / "real" / filename).read_bytes())
-        expected = [
-            f"cases/real/{system}/{prefix}-M{index:02}.yaml" for index in range(1, count + 1)
-        ]
-        if set(source["cases"]) != set(expected) or len(source["cases"]) != count:
-            raise ValueError(f"Unexpected empirical case set for {system}.")
-        for path in expected:
-            if not (root / path).is_file():
-                raise FileNotFoundError(root / path)
-        case_paths.extend(expected)
-
-    suite_file = Path("cases/real/master-suite.yaml")
-    document = {"schema_version": "1.0", "suite_id": "architecture-drift-real-master",
-                "cases": case_paths}
-    suite_path = root / suite_file
-    content = yaml.safe_dump(document, sort_keys=False).encode("utf-8")
-    if suite_path.exists():
-        if suite_path.read_bytes() != content:
-            raise ValueError("Frozen master suite definition differs.")
-    else:
-        with suite_path.open("xb") as stream:
-            stream.write(content)
-    result = run_suite(project_root=root, suite_file=suite_file)
-    output = root / "results" / "real-experiments" / "master"
-    result_path = output / "suite-result.json"
-    report_names = (
-        "suite-result.json", "suite-manifest.json", "suite-summary.csv", "suite-report.md",
+    result = replay_frozen_suite(
+        project_root=root, result_file="results/real-experiments/master/suite-result.json"
     )
-    if not args.paper or not all((output / name).is_file() for name in report_names):
-        print(write_suite_reports(result=result, output_dir=output))
+    output = root / "results/experiment-suite/legacy"
+    print(write_suite_reports(result=result, output_dir=output))
     if args.paper:
-        stored = json.loads(result_path.read_bytes())
-        replay = result.model_copy(update={"git_commit": stored["git_commit"]})
-        if replay.model_dump(mode="json") != stored:
-            raise ValueError("Master suite report has changed. Regenerate the suite reports first.")
         (output / "icsa-2027-results-discussion.md").write_text(
             paper_results(result), encoding="utf-8",
         )

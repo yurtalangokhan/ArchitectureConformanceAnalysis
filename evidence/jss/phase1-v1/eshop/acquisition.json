@@ -1,0 +1,76 @@
+{
+  "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+  "inputs": [
+    {
+      "path": "cases/real-evidence.yaml",
+      "sha256": "e637f661d323e6da32f265d1855b96051aab468a1118513df4f72d85f5bb2e3d",
+      "size_bytes": 3100
+    },
+    {
+      "path": "rules/semgrep/packs/dotnet-http.yaml",
+      "sha256": "c38753cc7ab5b3e8408695ebc824602ae0096ee7a80c3002283af4432c0c7285",
+      "size_bytes": 537
+    }
+  ],
+  "profile": {
+    "aspire": {
+      "files": [
+        "src/eShop.AppHost/Program.cs"
+      ]
+    },
+    "compose": null,
+    "node_types": {
+      "basket-api": "SERVICE",
+      "catalog-api": "SERVICE",
+      "eventbus": "BROKER",
+      "identity-api": "SERVICE",
+      "order-processor": "SERVICE",
+      "ordering-api": "SERVICE",
+      "payment-processor": "SERVICE",
+      "postgres": "DATASTORE",
+      "redis": "DATASTORE",
+      "webapp": "SERVICE",
+      "webhooks-api": "SERVICE",
+      "webhooksclient": "SERVICE"
+    },
+    "schema_version": "1.0",
+    "source_roots": [
+      {
+        "exclude": [],
+        "path": "src/WebApp",
+        "rule_packs": [
+          "dotnet-http"
+        ],
+        "service_id": "webapp"
+      },
+      {
+        "exclude": [],
+        "path": "src/WebhookClient",
+        "rule_packs": [
+          "dotnet-http"
+        ],
+        "service_id": "webhooksclient"
+      }
+    ],
+    "subject_id": "eshop",
+    "subject_root": "subjects/eshop"
+  },
+  "repository": "https://github.com/dotnet/eShop.git",
+  "snapshot": {
+    "path": "evidence/jss/phase1-v1/eshop/observations.json",
+    "sha256": "98cfcca17cf2d5b63b112a9f5a5ad8631bf7bbc0cd346c06189057a9c445322f",
+    "size_bytes": 8304
+  },
+  "static_scans": {
+    "source-static/raw/webapp/dotnet-http.json": {
+      "files": 26,
+      "version": "1.178.0"
+    },
+    "source-static/raw/webhooksclient/dotnet-http.json": {
+      "files": 13,
+      "version": "1.178.0"
+    }
+  },
+  "system_id": "eshop",
+  "unresolved_findings": 0
+}

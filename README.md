@@ -2,7 +2,26 @@
 
 ArchitectureDrift is a Python research prototype for **multi-evidence architecture conformance**. It reconstructs service dependencies from deployment descriptors, source-static observations, and OpenTelemetry traces. It uses the resulting graphs to check architecture contracts and measure whether each evidence view detects controlled changes.
 
-The empirical study evaluates **16 mutations across Astronomy Shop, eShop, and TeaStore**. Fused evidence detected **13 of 16** mutations, compared with **10 of 16** for Runtime and **6 of 16** for Non-Runtime. The repository includes the frozen inputs and an ICSA 2027 Results and Discussion draft. [Experiment results](#empirical-results) · [ICSA 2027 draft](results/real-experiments/master/icsa-2027-results-discussion.md)
+The [JSS Phase 1 report](results/jss/phase1-v1/empirical-validity-report.md) reanalyses the original 16 mutations in Astronomy Shop, eShop and TeaStore. Fused evidence shows 13 newly observed oracle matches. Six have a confirmed new declaration within the acquisition profile. The remaining seven depend on observations from finite runtime traces. The [historical ICSA results](results/real-experiments/master/) retain their original pooled evidence and metrics.
+
+## JSS Phase 1
+
+From the repository root, use Python 3.12+ with the project installed. These PowerShell commands read the [explicit evidence roles](cases/jss/phase1-v1.yaml), [recovered baseline snapshots](evidence/jss/phase1-v1/) and frozen captures. They run no subjects and require no upstream checkout.
+
+```powershell
+.\.venv\Scripts\python.exe tools/run_jss_phase1.py
+Get-Content results/jss/phase1-v1/empirical-validity-report.md -Encoding utf8
+```
+
+The [inventory](results/jss/phase1-v1/evidence-inventory.json) records SHA-256 checks, missing inputs, shared traces and execution limitations. The [paired JSON](results/jss/phase1-v1/paired-mutation-results.json), [summary](results/jss/phase1-v1/paired-mutation-summary.csv) and [baseline violations](results/jss/phase1-v1/baseline-violations.csv) distinguish reference discrepancies, observed changes and oracle matches. The [manual review](cases/jss/reference-review.yaml) only annotates discrepancies.
+
+Optional offline reacquisition requires the three clean locked checkouts under `subjects/`, Docker Compose config and Semgrep 1.178.0 on PATH. It uses the original [profiles](cases/real-evidence.yaml) and compares existing JSS snapshots byte for byte without replacing them. It does not start containers or workloads.
+
+```powershell
+.\.venv\Scripts\Activate.ps1
+python tools/acquire_subjects.py verify
+python tools/acquire_jss_baselines.py
+```
 
 ## Quick start
 
@@ -13,7 +32,7 @@ python -m pip install -e .
 archdrift run-suite --suite cases/real/master-suite.yaml --output results/experiment-suite
 ```
 
-The command evaluates the checked-in evidence and prints the suite fingerprint and report paths. Replaying the frozen suite requires only Python and its package dependencies. Docker, Aspire, Maven, Semgrep, and the upstream repositories are used for acquiring new evidence.
+The standard CLI evaluates mutant evidence against the reference and prints the suite fingerprint and report paths. Use the JSS runner above for paired attribution. Historical replay requires only Python and its package dependencies. Docker, Aspire, Maven, Semgrep, and the upstream repositories are used for acquiring new evidence.
 
 Pass `--suite` explicitly for empirical runs. The CLI defaults to the [fixture suite](cases/suite.yaml), which is used for regression coverage. The [empirical master suite](cases/real/master-suite.yaml) explicitly lists the 16 real cases used in the study.
 
@@ -31,9 +50,9 @@ For example, evaluate eShop into its own output directory.
 archdrift run-suite --suite cases/real/eshop-suite.yaml --output results/experiment-suite/eshop
 ```
 
-### Regenerate the checked-in report set
+### Replay the historical reports
 
-The master suite runner checks that all three system suites contain their expected mutation sets. The first command writes the four standard reports in the master results directory. The second generates the paper draft from the same evaluation and checks it against the suite result JSON. [Master suite runner](tools/run_real_master_suite.py) · [Master results directory](results/real-experiments/master)
+The [master suite runner](tools/run_real_master_suite.py) verifies input hashes and the historical fingerprint, then renders the archived views into `results/experiment-suite/legacy/`. The original [master reports](results/real-experiments/master) remain untouched. The optional paper draft describes the historical analysis.
 
 ```sh
 python tools/run_real_master_suite.py
@@ -57,14 +76,16 @@ python tools/run_real_master_suite.py --paper
 | View | Inputs |
 |---|---|
 | **Non-Runtime** | Deployment and source-static observations, including Docker Compose and Aspire configuration |
-| **Runtime** | OpenTelemetry trace observations from the recorded baseline and mutant runs |
+| **Runtime** | OpenTelemetry observations from one role at a time in paired analysis |
 | **Fused** | Normalized observations from the two input views, with their evidence support |
 
 The graph supports `SERVICE`, `DATASTORE`, `BROKER`, `GATEWAY`, `REGISTRY`, and `EXTERNAL` nodes. Relations include `CALLS`, `READS_FROM`, `WRITES_TO`, `PUBLISHES_TO`, `SUBSCRIBES_TO`, `ROUTES_TO`, `DISCOVERS_VIA`, and `EXPOSES_TO`. Contracts cover forbidden and required relations, resource ownership, exposure, mediation, and communication mode. [Canonical graph types](src/archdrift/model/graph.py) · [Contract model](src/archdrift/model/contract.py)
 
 For example, **ES-M01** adds a direct Basket API call to Catalog API. The eShop contract `ES-C001` forbids that relation. Runtime and Fused detect the violation in the recorded experiment. [ES-M01 case](cases/real/eshop/ES-M01.yaml) · [ES-M01 oracle](mutations/eshop/ES-M01.yaml) · [eShop contracts](contracts/eshop.yaml)
 
-## Empirical results
+## Historical empirical results
+
+The archived analysis pooled baseline and mutant traces. These historical metrics measure agreement with that procedure. See the [JSS results](results/jss/phase1-v1/empirical-validity-report.md) for paired analysis.
 
 A mutation is fully detected when the evaluator reports every contract violation listed in its oracle. Contract F1 and evaluability below are micro-aggregated across the suite. Evaluability measures the share of contract checks for which the reconstructed graph has enough information to return a verdict. [Results and metric definitions](results/real-experiments/master/icsa-2027-results-discussion.md)
 
@@ -92,7 +113,7 @@ The [subject lock](cases/subjects.lock.yaml) pins the upstream repositories. The
 | .NET eShop | `b4a40872005d4bb29e5b1fa1ff7e244143d39215` |
 | TeaStore | `34b37f7e7be433ce72d5f9455e66922a13116749` |
 
-To start a fresh evidence acquisition, acquire and verify the locked sources, then prepare a mutation worktree. This step requires Git and network access to the upstream repositories.
+For authorized future acquisitions, acquire and verify the locked sources, then prepare a mutation worktree. Preserve the original 16 captures and do not repeat their runtime experiments. This step requires Git and network access to the upstream repositories.
 
 ```sh
 python tools/acquire_subjects.py acquire

@@ -12,6 +12,15 @@
 /graphs/baseline/**/*.yaml text eol=crlf
 /mutations/*/*.yaml text eol=crlf
 /evidence/real/** text eol=crlf
+/cases/subjects.lock.yaml text eol=crlf
+/cases/real-evidence.yaml text eol=crlf
+/rules/semgrep/packs/*.yaml text eol=crlf
+/mutations/implementation-manifest.yaml text eol=crlf
+/cases/jss/** text eol=lf
+/evidence/jss/** text eol=lf
+/results/jss/** text eol=lf
+/results/real-experiments/master/suite-manifest.json text eol=crlf
+/results/real-experiments/master/suite-summary.csv text eol=crlf
 /mutations/patches/** -text
 /mutations/patches/teastore/TS-M03.patch whitespace=cr-at-eol,-blank-at-eol,-space-before-tab
 /mutations/patches/teastore/TS-M05.patch whitespace=cr-at-eol,-blank-at-eol,-space-before-tab

@@ -198,7 +198,7 @@ class StructuralDetectionMetrics(BaseModel):
         return self.raw_graph_delta
 
 
-def _combine_detection_metrics(
+def combine_detection_metrics(
     *metrics: SetDetectionMetrics,
 ) -> SetDetectionMetrics:
     return SetDetectionMetrics(
@@ -316,7 +316,7 @@ def evaluate_structural_detection(
     # Aggregate
     # -------------------------------------------------------------------------
 
-    overall = _combine_detection_metrics(
+    overall = combine_detection_metrics(
         added_nodes,
         removed_nodes,
         added_relations,

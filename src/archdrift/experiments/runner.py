@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+from dataclasses import dataclass
 from pathlib import Path
 from typing import Literal, Self
 
@@ -53,6 +54,7 @@ from archdrift.model.contract import (
     ArchitectureContractDocument,
     load_contract_document,
 )
+from archdrift.model.evidence import EvidenceChannel
 from archdrift.model.graph import (
     ArchitectureGraph,
     GraphRole,
@@ -156,6 +158,35 @@ class RuntimeEvidenceConfig(BaseModel):
     )
 
     otlp_files: tuple[str, ...] = ()
+    baseline_otlp_files: tuple[str, ...] = ()
+
+    @model_validator(mode="before")
+    @classmethod
+    def separate_legacy_captures(cls, value: object) -> object:
+        # The frozen empirical schema put both captures in otlp_files.
+        # Synthetic fixture inputs are incremental fragments with different names.
+        if isinstance(value, dict) and "baseline_otlp_files" not in value:
+            files = value.get("otlp_files", ())
+            if isinstance(files, (tuple, list)):
+                baseline = [
+                    p for p in files if isinstance(p, str) and Path(p).name == "baseline.otlp.json"
+                ]
+                if baseline:
+                    return {
+                        **value,
+                        "baseline_otlp_files": baseline,
+                        "otlp_files": [p for p in files if p not in baseline],
+                    }
+        return value
+
+    @model_validator(mode="after")
+    def distinct_captures(self) -> Self:
+        baseline = {Path(p) for p in self.baseline_otlp_files}
+        if any(
+            Path(p) in baseline or Path(p).name == "baseline.otlp.json" for p in self.otlp_files
+        ):
+            raise ValueError("Baseline capture in mutant OTLP inputs")
+        return self
 
 
 class CaseDefinition(BaseModel):
@@ -193,6 +224,7 @@ class CaseDefinition(BaseModel):
     ] = ()
 
     non_runtime: NonRuntimeEvidenceConfig
+    baseline_non_runtime: NonRuntimeEvidenceConfig = NonRuntimeEvidenceConfig()
 
     runtime: RuntimeEvidenceConfig
 
@@ -518,10 +550,11 @@ def _collect_non_runtime_candidates(
                 f"{case.variant!r}"
             )
 
-        candidates.extend(
-            canonicalize_observation(observation)
-            for observation in (snapshot.observations)
-        )
+        for observation in snapshot.observations:
+            candidate = canonicalize_observation(observation)
+            if candidate.channel is not EvidenceChannel.NON_RUNTIME:
+                raise ExperimentConsistencyError("Runtime evidence in non-runtime snapshot")
+            candidates.append(candidate)
 
     # -------------------------------------------------------------------------
     # Docker Compose
@@ -559,10 +592,11 @@ def _collect_runtime_candidates(
     *,
     root: Path,
     case: CaseDefinition,
+    files: tuple[str, ...],
 ) -> tuple[CanonicalCandidate, ...]:
     candidates: list[CanonicalCandidate] = []
 
-    for otlp_file in case.runtime.otlp_files:
+    for otlp_file in files:
         trace_path = resolve_repository_path(
             root,
             otlp_file,
@@ -627,27 +661,18 @@ def _validate_ground_truth(
 # =============================================================================
 
 
-def run_case(
-    *,
-    project_root: str | Path,
-    case_file: str | Path,
-) -> ExperimentResult:
-    """
-    Execute one complete controlled architecture-conformance experiment.
-    """
+@dataclass(frozen=True)
+class GroundTruth:
+    baseline: ArchitectureGraph
+    mutant: ArchitectureGraph
+    contracts: ArchitectureContractDocument
+    oracle: MutationOracle
+    mutation_delta: GraphDelta
+    baseline_conformance: ConformanceReport
+    mutant_conformance: ConformanceReport
 
-    root = Path(project_root).resolve()
 
-    if not root.is_dir():
-        raise ExperimentConfigurationError(f"Project root does not exist: {root}")
-
-    case_path = resolve_repository_path(
-        root,
-        case_file,
-    )
-
-    case = load_case_definition(case_path)
-
+def load_ground_truth(root: Path, case: CaseDefinition) -> GroundTruth:
     baseline = _load_architecture_graph(
         resolve_repository_path(
             root,
@@ -725,35 +750,66 @@ def run_case(
             "conformance evaluation of the mutant graph."
         )
 
-    # -------------------------------------------------------------------------
-    # Evidence acquisition + normalization
-    # -------------------------------------------------------------------------
-
-    non_runtime_candidates = _collect_non_runtime_candidates(
-        root=root,
-        case=case,
+    return GroundTruth(
+        baseline=baseline,
+        mutant=mutant,
+        contracts=contracts,
+        oracle=oracle,
+        mutation_delta=mutation_delta,
+        baseline_conformance=baseline_conformance,
+        mutant_conformance=mutant_conformance,
     )
 
-    runtime_candidates = _collect_runtime_candidates(
-        root=root,
-        case=case,
-    )
 
-    all_candidates = (
-        *non_runtime_candidates,
-        *runtime_candidates,
-    )
-
-    # -------------------------------------------------------------------------
-    # Reconstruction / Fusion
-    # -------------------------------------------------------------------------
-
-    views = build_evidence_graph_views(
+def reconstruct_evidence(
+    root: Path,
+    case: CaseDefinition,
+    *,
+    role: Literal["baseline", "mutant"] = "mutant",
+    revision: str | None = None,
+) -> EvidenceGraphViews:
+    """Reconstruct one variant only, without reference graphs or oracle inputs."""
+    traces = case.runtime.otlp_files
+    if role == "baseline":
+        traces = case.runtime.baseline_otlp_files
+        case = case.model_copy(
+            update={"variant": "baseline", "non_runtime": case.baseline_non_runtime}
+        )
+    return build_evidence_graph_views(
         system_id=case.system_id,
-        candidates=all_candidates,
+        candidates=(
+            *_collect_non_runtime_candidates(root=root, case=case),
+            *_collect_runtime_candidates(root=root, case=case, files=traces),
+        ),
         variant=case.variant,
-        revision=baseline.metadata.revision,
+        revision=revision,
     )
+
+
+def run_case(
+    *,
+    project_root: str | Path,
+    case_file: str | Path,
+) -> ExperimentResult:
+    """
+    Execute one complete controlled architecture-conformance experiment.
+    """
+
+    root = Path(project_root).resolve()
+
+    if not root.is_dir():
+        raise ExperimentConfigurationError(f"Project root does not exist: {root}")
+
+    case_path = resolve_repository_path(
+        root,
+        case_file,
+    )
+
+    case = load_case_definition(case_path)
+
+    truth = load_ground_truth(root, case)
+    contracts = truth.contracts
+    views = reconstruct_evidence(root, case, revision=truth.baseline.metadata.revision)
 
     # -------------------------------------------------------------------------
     # Conformance detection
@@ -775,24 +831,24 @@ def run_case(
     )
 
     metrics = compute_experiment_metrics(
-        baseline=baseline,
+        baseline=truth.baseline,
         views=views,
         non_runtime_report=non_runtime_conformance,
         runtime_report=runtime_conformance,
         fused_report=fused_conformance,
-        oracle=oracle,
+        oracle=truth.oracle,
     )
 
     return ExperimentResult(
         case_id=case.case_id,
-        mutation_id=oracle.mutation_id,
-        baseline=baseline,
-        mutant=mutant,
-        mutation_delta=mutation_delta,
-        expected_violated_contracts=tuple(sorted(expected_violations)),
+        mutation_id=truth.oracle.mutation_id,
+        baseline=truth.baseline,
+        mutant=truth.mutant,
+        mutation_delta=truth.mutation_delta,
+        expected_violated_contracts=tuple(sorted(truth.oracle.expected_violated_contracts)),
         views=views,
-        baseline_conformance=baseline_conformance,
-        mutant_conformance=mutant_conformance,
+        baseline_conformance=truth.baseline_conformance,
+        mutant_conformance=truth.mutant_conformance,
         non_runtime_conformance=non_runtime_conformance,
         runtime_conformance=runtime_conformance,
         fused_conformance=fused_conformance,

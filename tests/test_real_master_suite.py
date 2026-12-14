@@ -1,10 +1,10 @@
-import json
 from collections import Counter
 from pathlib import Path
 
 import yaml
 
 from archdrift.experiments import run_suite, write_suite_reports
+from archdrift.experiments.suite import replay_frozen_suite
 
 ROOT = Path(__file__).resolve().parents[1]
 MASTER = "cases/real/master-suite.yaml"
@@ -43,11 +43,37 @@ def test_master_suite_reproduces_frozen_reports(tmp_path: Path) -> None:
     assert result.overall.runtime.fully_detected_case_count == 10
     assert result.overall.fused.fully_detected_case_count == 13
 
-    stored = json.loads((REPORTS / "suite-result.json").read_bytes())
-    # The current checkout can advance after the reports are committed.
-    replay = result.model_copy(update={"git_commit": stored["git_commit"]})
+    # The current implementation and support records must differ. Check every
+    # other result field and replay the four original reports from archived views.
+    replay = replay_frozen_suite(project_root=ROOT, result_file=REPORTS / "suite-result.json")
+    assert result.overall == replay.overall
+    assert result.systems == replay.systems
+    for current, historical in zip(result.cases, replay.cases, strict=True):
+        assert current.input_manifest == historical.input_manifest
+        observed = current.result
+        archived = historical.result
+        assert observed.model_dump(exclude={"views"}) == archived.model_dump(exclude={"views"})
+        assert observed.views.non_runtime == archived.views.non_runtime
+        for active, pooled in (
+            (observed.views.runtime, archived.views.runtime),
+            (observed.views.fused, archived.views.fused),
+        ):
+            assert active.graph == pooled.graph
+            assert all(
+                not e.artifact.endswith("baseline.otlp.json")
+                for node in active.node_support
+                for e in node.evidence
+            )
+            assert all(
+                not e.artifact.endswith("baseline.otlp.json")
+                for edge in active.relation_support
+                for e in edge.evidence
+            )
     reports = write_suite_reports(result=replay, output_dir=tmp_path)
     for path in (
-        reports.result_json, reports.manifest_json, reports.summary_csv, reports.report_markdown,
+        reports.result_json,
+        reports.manifest_json,
+        reports.summary_csv,
+        reports.report_markdown,
     ):
         assert path.read_text(encoding="utf-8") == (REPORTS / path.name).read_text(encoding="utf-8")
