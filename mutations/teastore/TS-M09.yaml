@@ -1,0 +1,19 @@
+schema_version: '1.0'
+mutation_id: TS-M09
+system_id: teastore
+description: Publish the image service outside the internal Compose network on a dynamic loopback port.
+rationale: Publish the image service outside the internal Compose network on a dynamic loopback port.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: image
+    relation: EXPOSES_TO
+    target: loopback-host
+expected_delta:
+  added_relations:
+  - source: image
+    relation: EXPOSES_TO
+    target: loopback-host
+  removed_relations: []
+expected_violated_contracts:
+- TS-C009

@@ -1,0 +1,21 @@
+schema_version: '1.0'
+mutation_id: AS-M11
+system_id: astronomy-shop
+description: Introduce a price-localization dependency into the product recommendation service, outside its
+  catalogue role.
+rationale: Introduce a price-localization dependency into the product recommendation service, outside its
+  catalogue role.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: recommendation
+    relation: CALLS
+    target: currency
+expected_delta:
+  added_relations:
+  - source: recommendation
+    relation: CALLS
+    target: currency
+  removed_relations: []
+expected_violated_contracts:
+- AS-C011

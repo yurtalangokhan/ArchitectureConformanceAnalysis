@@ -1,0 +1,149 @@
+{
+  "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+  "patch_sha256": "fc2e5bb7cac0669cbc1bdc1ffa2ff3779840b3b6c01c11ff430c576747099e6b",
+  "resolution": {
+    "results": [
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 34,
+          "path": "src/WebApp/Extensions/Extensions.cs",
+          "protocol": "http",
+          "rule_id": "archdrift.dotnet.http-client-base-address",
+          "target_expression": "\"https+http://catalog-api\""
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 34,
+            "path": "src/WebApp/Extensions/Extensions.cs",
+            "protocol": "http",
+            "rule_id": "archdrift.dotnet.http-client-base-address",
+            "target_expression": "\"https+http://catalog-api\""
+          },
+          "resolution_basis": "DIRECT_SERVICE_URI",
+          "source_service_id": "webapp",
+          "source_type": "SERVICE",
+          "target_service_id": "catalog-api",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 38,
+          "path": "src/WebApp/Extensions/Extensions.cs",
+          "protocol": "http",
+          "rule_id": "archdrift.dotnet.http-client-base-address",
+          "target_expression": "\"https+http://ordering-api\""
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 38,
+            "path": "src/WebApp/Extensions/Extensions.cs",
+            "protocol": "http",
+            "rule_id": "archdrift.dotnet.http-client-base-address",
+            "target_expression": "\"https+http://ordering-api\""
+          },
+          "resolution_basis": "DIRECT_SERVICE_URI",
+          "source_service_id": "webapp",
+          "source_type": "SERVICE",
+          "target_service_id": "ordering-api",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 19,
+          "path": "src/WebhookClient/Extensions/Extensions.cs",
+          "protocol": "http",
+          "rule_id": "archdrift.dotnet.http-client-base-address",
+          "target_expression": "\"http://webhooks-api\""
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 19,
+            "path": "src/WebhookClient/Extensions/Extensions.cs",
+            "protocol": "http",
+            "rule_id": "archdrift.dotnet.http-client-base-address",
+            "target_expression": "\"http://webhooks-api\""
+          },
+          "resolution_basis": "DIRECT_SERVICE_URI",
+          "source_service_id": "webhooksclient",
+          "source_type": "SERVICE",
+          "target_service_id": "webhooks-api",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      }
+    ]
+  },
+  "scans": {
+    "src/Basket.API": {
+      "indexed_source_and_rules": "a2069a4848684b78913de84069836a718f9163577dbb05ff2672771efb36485d",
+      "packs": {
+        "dotnet-http": {
+          "files": 11,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/Ordering.API": {
+      "indexed_source_and_rules": "5d20779950f693a249f49cc693684a2fd9e4ee105d7881f410287b1ceeefb6bb",
+      "packs": {
+        "dotnet-http": {
+          "files": 68,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/PaymentProcessor": {
+      "indexed_source_and_rules": "e0f3a80d394ee94700d1734f5806c992614b3694f5df1eeec77a303fdee4b354",
+      "packs": {
+        "dotnet-http": {
+          "files": 7,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/WebApp": {
+      "indexed_source_and_rules": "6d966c80cf182291f823c87ae24c4d4f1324497c787372fef569af7b55151a8a",
+      "packs": {
+        "dotnet-http": {
+          "files": 26,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/WebhookClient": {
+      "indexed_source_and_rules": "c8a19390a5992421e7d535ab816ef7b77800173767ece62e99999c8e389805bf",
+      "packs": {
+        "dotnet-http": {
+          "files": 13,
+          "version": "1.178.0"
+        }
+      }
+    }
+  },
+  "snapshot_sha256": "fd9220f3bb14bba26e50cad356512d89d663942807d1fa012d557afe18e1ad40",
+  "specifications_sha256": "76ebf71edbc269c6df8f24fc1d217d5e8b1ed78809a51c9aacc85c0bb355a5a6",
+  "system_id": "eshop",
+  "variant": "ES-M01"
+}

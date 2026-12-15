@@ -1,0 +1,19 @@
+schema_version: '1.0'
+mutation_id: TS-M07
+system_id: teastore
+description: Authentication queries the user table directly for a seed check, violating persistence ownership.
+rationale: Authentication queries the user table directly for a seed check, violating persistence ownership.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: auth
+    relation: READS_FROM
+    target: database
+expected_delta:
+  added_relations:
+  - source: auth
+    relation: READS_FROM
+    target: database
+  removed_relations: []
+expected_violated_contracts:
+- TS-C007

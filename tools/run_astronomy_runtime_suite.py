@@ -1,27 +1,24 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
+import json
 import subprocess
 import sys
 from dataclasses import dataclass
 from pathlib import Path
 
-import yaml
-
 from archdrift.experiments.astronomy_runtime_profile import (
     AstronomyRuntimeProfile,
     astronomy_runtime_profiles,
 )
-from archdrift.experiments.otlp_capture import (
-    merge_otlp_json_lines,
-    relation_present,
-)
+from archdrift.experiments.capture_review import validate_capture
+from archdrift.experiments.corpus import extension_ids
 from archdrift.experiments.runtime_execution import (
+    RuntimeExecutionRecord,
     RuntimeVariant,
 )
-from archdrift.model.graph import (
-    NodeType,
-)
+from archdrift.experiments.subjects import load_subject_lock
 
 SYSTEM_ID = "astronomy-shop"
 
@@ -108,100 +105,9 @@ def artifact_paths(
     )
 
 
-def load_node_types(
-    project_root: Path,
-) -> dict[str, NodeType]:
-    configuration_path = (
-        project_root
-        / "cases"
-        / "real-evidence.yaml"
-    )
-
-    configuration = yaml.safe_load(
-        configuration_path.read_text(
-            encoding="utf-8",
-        )
-    )
-
-    raw_types = (
-        configuration[
-            "subjects"
-        ][
-            SYSTEM_ID
-        ][
-            "scope"
-        ][
-            "node_types"
-        ]
-    )
-
-    return {
-        name: NodeType(value)
-        for name, value in raw_types.items()
-    }
-
-
-def expected_detection(
-    *,
-    profile: AstronomyRuntimeProfile,
-    variant: RuntimeVariant,
-) -> bool:
-    if variant is RuntimeVariant.BASELINE:
-        return False
-
-    return profile.mutant_runtime_expected
-
-
-def ensure_normalized_trace(
-    paths: RuntimeArtifactPaths,
-) -> tuple[
-    bool,
-    str,
-]:
-    if (
-        not paths.raw_trace.is_file()
-        or paths.raw_trace.stat().st_size == 0
-    ):
-        return (
-            False,
-            "raw OTLP JSONL trace is missing",
-        )
-
-    if (
-        paths.normalized_trace.is_file()
-        and paths.normalized_trace.stat().st_size > 0
-    ):
-        return (
-            True,
-            "normalized OTLP trace exists",
-        )
-
-    try:
-        record_count = merge_otlp_json_lines(
-            source=paths.raw_trace,
-            destination=paths.normalized_trace,
-        )
-
-    except Exception as exc:
-        return (
-            False,
-            "raw trace could not be normalized: "
-            f"{type(exc).__name__}: {exc}",
-        )
-
-    return (
-        True,
-        (
-            "normalized trace reconstructed from "
-            f"{record_count} OTLP JSONL record(s)"
-        ),
-    )
-
-
 def inspect_execution(
     *,
     project_root: Path,
-    node_types: dict[str, NodeType],
     profile: AstronomyRuntimeProfile,
     variant: RuntimeVariant,
 ) -> RuntimeArtifactStatus:
@@ -211,75 +117,35 @@ def inspect_execution(
         variant=variant,
     )
 
-    normalized, normalization_reason = (
-        ensure_normalized_trace(
-            paths
-        )
-    )
-
-    if not normalized:
-        return RuntimeArtifactStatus(
-            complete=False,
-            reason=normalization_reason,
-        )
-
-    if not paths.execution_record.is_file():
-        return RuntimeArtifactStatus(
-            complete=False,
-            reason=(
-                "runtime execution record is missing"
-            ),
-        )
-
-    (
-        source,
-        relation,
-        target,
-    ) = profile.expected_relation
-
+    if not paths.raw_trace.is_file() or not paths.raw_trace.stat().st_size:
+        return RuntimeArtifactStatus(False, "Missing raw OTLP capture")
     try:
-        detected = relation_present(
-            trace_file=paths.normalized_trace,
-            node_types=node_types,
-            source=source,
-            relation=relation,
-            target=target,
+        digest = validate_capture(paths.normalized_trace, "checkout")
+        completion = json.loads(paths.normalized_trace.with_name("execution.json").read_bytes())
+        prepared = RuntimeExecutionRecord.model_validate_json(paths.execution_record.read_bytes())
+        lock = load_subject_lock(project_root / "cases/subjects.lock.yaml")
+        (pin,) = (s.commit for s in lock.subjects if s.id == SYSTEM_ID)
+        raw_digest = hashlib.sha256(paths.raw_trace.read_bytes()).hexdigest()
+        patch = project_root / "mutations/patches" / SYSTEM_ID / f"{profile.mutation_id}.patch"
+        expected_patch = (
+            hashlib.sha256(patch.read_bytes()).hexdigest()
+            if variant == RuntimeVariant.MUTANT else None
         )
-
-    except Exception as exc:
-        return RuntimeArtifactStatus(
-            complete=False,
-            reason=(
-                "normalized trace could not be evaluated: "
-                f"{type(exc).__name__}: {exc}"
-            ),
-        )
-
-    expected = expected_detection(
-        profile=profile,
-        variant=variant,
-    )
-
-    if detected != expected:
-        return RuntimeArtifactStatus(
-            complete=False,
-            reason=(
-                "runtime acceptance criterion mismatch: "
-                f"{source} "
-                f"{relation.value} "
-                f"{target}; "
-                f"expected={expected}, "
-                f"observed={detected}"
-            ),
-        )
-
-    return RuntimeArtifactStatus(
-        complete=True,
-        reason=(
-            "trace and execution record are valid; "
-            "runtime acceptance criterion passed"
-        ),
-    )
+        if (
+            completion["execution_valid"] is not True
+            or completion["workload"]["passed"] is not True
+            or completion["workload"]["scenario"] != profile.workload.value
+            or completion["trace_sha256"] != digest
+            or completion["raw_trace_sha256"] != raw_digest
+            or prepared.system_id != SYSTEM_ID or prepared.baseline_commit != pin
+            or prepared.patch_sha256 != expected_patch
+            or prepared.mutation_id != profile.mutation_id or prepared.variant != variant
+            or any(completion[k] != v for k, v in prepared.model_dump(mode="json").items())
+        ):
+            return RuntimeArtifactStatus(False, "Workload or trace provenance mismatch")
+    except (OSError, ValueError, KeyError, TypeError, RuntimeError) as exc:
+        return RuntimeArtifactStatus(False, str(exc))
+    return RuntimeArtifactStatus(True, "Workload and capture verified")
 
 
 def run_execution(
@@ -295,7 +161,6 @@ def run_execution(
         profile.mutation_id,
         "--variant",
         variant.value,
-        "--force-output",
     ]
 
     if variant is RuntimeVariant.MUTANT:
@@ -333,10 +198,6 @@ def main() -> int:
         args.project_root.resolve()
     )
 
-    node_types = load_node_types(
-        project_root
-    )
-
     skipped = 0
     executed = 0
 
@@ -344,14 +205,16 @@ def main() -> int:
         astronomy_runtime_profiles()
     )
 
+    fresh = extension_ids(project_root, SYSTEM_ID)
     for profile in profiles:
+        if profile.mutation_id not in fresh:
+            continue
         for variant in (
             RuntimeVariant.BASELINE,
             RuntimeVariant.MUTANT,
         ):
             status = inspect_execution(
                 project_root=project_root,
-                node_types=node_types,
                 profile=profile,
                 variant=variant,
             )
@@ -390,7 +253,6 @@ def main() -> int:
             post_status = (
                 inspect_execution(
                     project_root=project_root,
-                    node_types=node_types,
                     profile=profile,
                     variant=variant,
                 )

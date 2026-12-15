@@ -1,0 +1,73 @@
+{
+  "schema_version": "1.0",
+  "system_id": "eshop",
+  "variant": "baseline",
+  "observations": [
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "catalog-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/WebApp/Extensions/Extensions.cs",
+          "locator": "line:34;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webapp",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "ordering-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/WebApp/Extensions/Extensions.cs",
+          "locator": "line:38;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webhooksclient",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "webhooks-api",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/WebhookClient/Extensions/Extensions.cs",
+          "locator": "line:19;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    }
+  ]
+}

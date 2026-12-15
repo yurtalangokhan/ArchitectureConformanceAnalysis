@@ -1,0 +1,50 @@
+schema_version: '1.0'
+metadata:
+  system_id: eshop
+  role: BASELINE
+  revision: b4a40872005d4bb29e5b1fa1ff7e244143d39215
+nodes:
+- id: basket-api
+  type: SERVICE
+- id: catalog-api
+  type: SERVICE
+- id: identity-api
+  type: SERVICE
+- id: ordering-api
+  type: SERVICE
+- id: order-processor
+  type: SERVICE
+- id: payment-processor
+  type: SERVICE
+- id: webhooks-api
+  type: SERVICE
+- id: webhooksclient
+  type: SERVICE
+- id: webapp
+  type: SERVICE
+- id: redis
+  type: DATASTORE
+- id: postgres
+  type: DATASTORE
+- id: eventbus
+  type: BROKER
+- id: mobile-bff
+  type: GATEWAY
+- id: external-http
+  type: EXTERNAL
+relations:
+- source: webhooksclient
+  relation: CALLS
+  target: webhooks-api
+- source: webapp
+  relation: CALLS
+  target: basket-api
+- source: basket-api
+  relation: READS_FROM
+  target: redis
+- source: basket-api
+  relation: WRITES_TO
+  target: redis
+- source: order-processor
+  relation: PUBLISHES_TO
+  target: eventbus

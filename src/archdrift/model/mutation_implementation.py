@@ -206,3 +206,16 @@ def load_mutation_implementation_manifest(
             document
         )
     )
+
+
+def load_corpus_manifest(root: Path) -> MutationImplementationManifest:
+    """Combine the immutable historical manifest with the JSS extension."""
+    return MutationImplementationManifest(
+        implementations=tuple(
+            entry
+            for folder in ("mutations", "mutations/jss/phase3-v1")
+            for entry in load_mutation_implementation_manifest(
+                root / folder / "implementation-manifest.yaml"
+            ).implementations
+        )
+    )

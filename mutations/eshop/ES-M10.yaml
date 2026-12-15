@@ -1,0 +1,19 @@
+schema_version: '1.0'
+mutation_id: ES-M10
+system_id: eshop
+description: A grace-period event producer begins consuming stock confirmations for a secondary audit.
+rationale: A grace-period event producer begins consuming stock confirmations for a secondary audit.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: order-processor
+    relation: SUBSCRIBES_TO
+    target: eventbus
+expected_delta:
+  added_relations:
+  - source: order-processor
+    relation: SUBSCRIBES_TO
+    target: eventbus
+  removed_relations: []
+expected_violated_contracts:
+- ES-C010

@@ -1,15 +1,21 @@
 from __future__ import annotations
 
+from collections.abc import Iterator
+from dataclasses import dataclass
+from itertools import combinations
+
 from pydantic import (
     BaseModel,
     ConfigDict,
 )
 
+from archdrift.analysis.ecac import FAMILY, Intent
 from archdrift.analysis.fusion import (
     ReconstructionResult,
     reconstruct_observed_graph,
 )
 from archdrift.analysis.normalize import (
+    CanonicalCandidate,
     canonicalize_observation,
 )
 from archdrift.analysis.scope import (
@@ -23,6 +29,45 @@ from archdrift.model.graph import (
 from archdrift.model.observation import (
     NormalizedObservation,
 )
+
+
+@dataclass(frozen=True)
+class Ablation:
+    families: tuple[Intent, ...]
+    unavailable: tuple[Intent, ...]
+    observations: int | None
+    reconstruction: ReconstructionResult | None
+
+
+def reconstruct_ablations(
+    *, system_id: str, variant: str, revision: str,
+    candidates: tuple[CanonicalCandidate, ...], available: frozenset[Intent],
+) -> Iterator[Ablation]:
+    """Require every requested family. Empty and unavailable are distinct."""
+    families = (Intent.POTENTIAL, Intent.DECLARED, Intent.OBSERVED)
+    if not available.issubset(families) or any(
+        FAMILY[e.type] not in available for c in candidates for e in c.evidence
+    ):
+        raise ValueError("Candidate provenance and available families disagree")
+    for size in range(1, 4):
+        for selection in combinations(families, size):
+            missing = tuple(f for f in selection if f not in available)
+            if missing:
+                yield Ablation(selection, missing, None, None)
+                continue
+            selected = tuple(
+                c.model_copy(update={"evidence": records})
+                for c in candidates
+                if (records := tuple(e for e in c.evidence if FAMILY[e.type] in selection))
+            )
+            mode = ReconstructionMode.NON_RUNTIME
+            if Intent.OBSERVED in selection:
+                mode = ReconstructionMode.RUNTIME if size == 1 else ReconstructionMode.FUSED
+            graph = reconstruct_observed_graph(
+                system_id=system_id, variant=variant, revision=revision,
+                candidates=selected, mode=mode,
+            )
+            yield Ablation(selection, (), len(selected), graph)
 
 
 class NonRuntimeEvidenceView(BaseModel):

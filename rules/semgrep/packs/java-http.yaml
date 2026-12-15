@@ -1,0 +1,28 @@
+rules:
+  - id: archdrift.java.load-balanced-rest
+    languages: [java]
+    severity: INFO
+    message: "ARCHDRIFT_TARGET=Service.$TARGET"
+    metadata:
+      archdrift: {interaction: SERVICE_CALL, protocol: http}
+    pattern-either:
+      - pattern: ServiceLoadBalancer.loadBalanceRESTOperation(Service.$TARGET, ...)
+      - pattern: ServiceLoadBalancer.multicastRESTOperation(Service.$TARGET, ...)
+      - pattern: LoadBalancedCRUDOperations.$METHOD(Service.$TARGET, ...)
+  - id: archdrift.java.http-connection
+    languages: [java]
+    severity: INFO
+    message: "ARCHDRIFT_TARGET=$TARGET"
+    metadata:
+      archdrift: {interaction: SERVICE_CALL, protocol: http}
+    patterns:
+      - pattern-either:
+          - patterns:
+              - pattern-inside: |
+                  URL $URL = new URL($TARGET);
+                  ...
+              - pattern: $URL.openConnection()
+          - pattern: new URL($TARGET).openConnection()
+      - metavariable-regex:
+          metavariable: $TARGET
+          regex: '^"https?://[^"]+"$'

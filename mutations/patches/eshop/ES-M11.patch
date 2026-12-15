@@ -1,0 +1,11 @@
+diff --git a/src/eShop.AppHost/Program.cs b/src/eShop.AppHost/Program.cs
+--- a/src/eShop.AppHost/Program.cs
++++ b/src/eShop.AppHost/Program.cs
+@@ -55,6 +55,7 @@
+ var webHooksApi = builder.AddProject<Projects.Webhooks_API>("webhooks-api")
+     .WithReference(rabbitMq).WaitFor(rabbitMq)
+     .WithReference(webhooksDb)
++    .WithReference(catalogApi)
+     .WithEnvironment("Identity__Url", identityEndpoint);
+ 
+ // Reverse proxies

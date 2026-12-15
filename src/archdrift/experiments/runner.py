@@ -761,6 +761,25 @@ def load_ground_truth(root: Path, case: CaseDefinition) -> GroundTruth:
     )
 
 
+def collect_evidence_candidates(
+    root: Path,
+    case: CaseDefinition,
+    *,
+    role: Literal["baseline", "mutant"] = "mutant",
+) -> tuple[CanonicalCandidate, ...]:
+    """Collect one role only, without reference graphs or oracle inputs."""
+    traces = case.runtime.otlp_files
+    if role == "baseline":
+        traces = case.runtime.baseline_otlp_files
+        case = case.model_copy(
+            update={"variant": "baseline", "non_runtime": case.baseline_non_runtime}
+        )
+    return (
+        *_collect_non_runtime_candidates(root=root, case=case),
+        *_collect_runtime_candidates(root=root, case=case, files=traces),
+    )
+
+
 def reconstruct_evidence(
     root: Path,
     case: CaseDefinition,
@@ -768,20 +787,10 @@ def reconstruct_evidence(
     role: Literal["baseline", "mutant"] = "mutant",
     revision: str | None = None,
 ) -> EvidenceGraphViews:
-    """Reconstruct one variant only, without reference graphs or oracle inputs."""
-    traces = case.runtime.otlp_files
-    if role == "baseline":
-        traces = case.runtime.baseline_otlp_files
-        case = case.model_copy(
-            update={"variant": "baseline", "non_runtime": case.baseline_non_runtime}
-        )
     return build_evidence_graph_views(
         system_id=case.system_id,
-        candidates=(
-            *_collect_non_runtime_candidates(root=root, case=case),
-            *_collect_runtime_candidates(root=root, case=case, files=traces),
-        ),
-        variant=case.variant,
+        candidates=collect_evidence_candidates(root, case, role=role),
+        variant="baseline" if role == "baseline" else case.variant,
         revision=revision,
     )
 

@@ -1,0 +1,68 @@
+diff --git a/src/eShop.AppHost/Program.cs b/src/eShop.AppHost/Program.cs
+--- a/src/eShop.AppHost/Program.cs
++++ b/src/eShop.AppHost/Program.cs
+@@ -39,6 +39,7 @@
+     .WithReference(catalogDb);
+ 
+ var orderingApi = builder.AddProject<Projects.Ordering_API>("ordering-api")
++    .WithReference(redis)
+     .WithReference(rabbitMq).WaitFor(rabbitMq)
+     .WithReference(orderDb).WaitFor(orderDb)
+     .WithHttpHealthCheck("/health")
+diff --git a/src/Ordering.API/Ordering.API.csproj b/src/Ordering.API/Ordering.API.csproj
+--- a/src/Ordering.API/Ordering.API.csproj
++++ b/src/Ordering.API/Ordering.API.csproj
+@@ -24,6 +24,7 @@
+   </ItemGroup>
+ 
+   <ItemGroup>
++    <PackageReference Include="Aspire.StackExchange.Redis" />
+     <PackageReference Include="Asp.Versioning.Http" />
+     <PackageReference Include="Aspire.Npgsql.EntityFrameworkCore.PostgreSQL" />
+     <PackageReference Include="FluentValidation" />
+diff --git a/src/Ordering.API/Program.cs b/src/Ordering.API/Program.cs
+--- a/src/Ordering.API/Program.cs
++++ b/src/Ordering.API/Program.cs
+@@ -1,6 +1,7 @@
+ ﻿var builder = WebApplication.CreateBuilder(args);
+ 
+ builder.AddServiceDefaults();
++builder.AddRedisClient("redis");
+ builder.AddApplicationServices();
+ builder.Services.AddProblemDetails();
+ 
+diff --git a/src/Ordering.API/Application/Commands/CreateOrderCommandHandler.cs b/src/Ordering.API/Application/Commands/CreateOrderCommandHandler.cs
+--- a/src/Ordering.API/Application/Commands/CreateOrderCommandHandler.cs
++++ b/src/Ordering.API/Application/Commands/CreateOrderCommandHandler.cs
+@@ -6,6 +6,7 @@
+ public class CreateOrderCommandHandler
+     : IRequestHandler<CreateOrderCommand, bool>
+ {
++    private readonly StackExchange.Redis.IConnectionMultiplexer _redis;
+     private readonly IOrderRepository _orderRepository;
+     private readonly IIdentityService _identityService;
+     private readonly IMediator _mediator;
+@@ -14,11 +15,13 @@
+ 
+     // Using DI to inject infrastructure persistence Repositories
+     public CreateOrderCommandHandler(IMediator mediator,
++        StackExchange.Redis.IConnectionMultiplexer redis,
+         IOrderingIntegrationEventService orderingIntegrationEventService,
+         IOrderRepository orderRepository,
+         IIdentityService identityService,
+         ILogger<CreateOrderCommandHandler> logger)
+     {
++        _redis = redis;
+         _orderRepository = orderRepository ?? throw new ArgumentNullException(nameof(orderRepository));
+         _identityService = identityService ?? throw new ArgumentNullException(nameof(identityService));
+         _mediator = mediator ?? throw new ArgumentNullException(nameof(mediator));
+@@ -28,6 +31,9 @@
+ 
+     public async Task<bool> Handle(CreateOrderCommand message, CancellationToken cancellationToken)
+     {
++        if (!await _redis.GetDatabase().KeyExistsAsync("/basket/" + message.UserId))
++            _logger.LogWarning("Order submitted without a cached basket");
++
+         // Add Integration event to clean the basket
+         var orderStartedIntegrationEvent = new OrderStartedIntegrationEvent(message.UserId);
+         await _orderingIntegrationEventService.AddAndSaveEventAsync(orderStartedIntegrationEvent);

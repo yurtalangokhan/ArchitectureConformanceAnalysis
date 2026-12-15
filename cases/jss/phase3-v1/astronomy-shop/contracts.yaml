@@ -1,0 +1,44 @@
+schema_version: '1.0'
+system_id: astronomy-shop
+contracts:
+- id: AS-C007
+  type: REQUIRED_RELATION
+  source: frontend
+  relation: CALLS
+  target: ad
+  description: The storefront relies on an ad client. Replace its integration with an empty response and drop
+    its binding and startup dependency.
+- id: AS-C008
+  type: MEDIATION
+  source: checkout
+  mediator: shipping
+  target: quote
+  source_to_mediator_relation: CALLS
+  mediator_to_target_relation: CALLS
+  forbid_direct: true
+  direct_relation: CALLS
+  description: Shipping owns quote lookup. Give checkout an independent quote endpoint while retaining the
+    shipping path.
+- id: AS-C009
+  type: EXPOSURE
+  subject: quote
+  allowed_targets:
+  - shipping
+  require_exposure: false
+  description: Restrict the internal quote service to the shipping tier. Add a public proxy path and an upstream
+    cluster.
+- id: AS-C010
+  type: COMMUNICATION_MODE
+  source: accounting
+  target: kafka
+  allowed_relations:
+  - SUBSCRIBES_TO
+  description: A consumer-only accounting service becomes a producer of processing receipts on a separate
+    topic.
+- id: AS-C011
+  type: FORBIDDEN_RELATION
+  source: recommendation
+  relation: CALLS
+  target: currency
+  description: Introduce a price-localization dependency into the product recommendation service, outside
+    its catalogue role.

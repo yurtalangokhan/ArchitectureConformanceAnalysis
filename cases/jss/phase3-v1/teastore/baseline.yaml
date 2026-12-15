@@ -1,0 +1,38 @@
+schema_version: '1.0'
+metadata:
+  system_id: teastore
+  role: BASELINE
+  revision: 34b37f7e7be433ce72d5f9455e66922a13116749
+nodes:
+- id: webui
+  type: SERVICE
+- id: auth
+  type: SERVICE
+- id: recommender
+  type: SERVICE
+- id: persistence
+  type: SERVICE
+- id: image
+  type: SERVICE
+- id: registry
+  type: REGISTRY
+- id: database
+  type: DATASTORE
+- id: loopback-host
+  type: EXTERNAL
+relations:
+- source: image
+  relation: DISCOVERS_VIA
+  target: registry
+- source: image
+  relation: CALLS
+  target: persistence
+- source: auth
+  relation: CALLS
+  target: persistence
+- source: persistence
+  relation: READS_FROM
+  target: database
+- source: persistence
+  relation: WRITES_TO
+  target: database

@@ -15,15 +15,11 @@ from urllib.request import urlopen
 
 from convert_aspire_spans import convert_spans
 
+from archdrift.experiments.capture_review import validate_capture, write_detector_outcome
+from archdrift.experiments.corpus import require_fresh_case
 from archdrift.experiments.mutant_workspace import MutationWorkspaceRecord
-from archdrift.experiments.otlp_capture import relation_present
-from archdrift.model.graph import NodeType, RelationType
-from archdrift.model.mutation import load_mutation_oracle
 
 SYSTEM_ID = "eshop"
-RUNTIME_DETECTION = {
-    "ES-M01": True, "ES-M02": False, "ES-M03": True, "ES-M04": False, "ES-M05": True,
-}
 BASELINE_COMMIT = "b4a40872005d4bb29e5b1fa1ff7e244143d39215"
 ARTIFACT_NAMES = (
     "aspire-start.json",
@@ -57,7 +53,7 @@ def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description=(
             "Run the first deterministic eShop runtime smoke "
-            "experiment for ES-M01 baseline."
+            "experiment for a selected case."
         ),
     )
 
@@ -72,7 +68,7 @@ def parse_args() -> argparse.Namespace:
         action="store_true",
     )
     parser.add_argument("--variant", choices=("baseline", "mutant"), default="baseline")
-    parser.add_argument("--mutation", choices=RUNTIME_DETECTION, default="ES-M01")
+    parser.add_argument("--mutation", required=True)
     parser.add_argument("--no-build", action="store_true")
 
     return parser.parse_args()
@@ -290,32 +286,34 @@ def verify_workspace(root: Path, workspace: Path, *, variant: str, mutation: str
     git("apply", "--reverse", "--check", str(patch))
 
 
-def check_runtime(root: Path, path: Path, *, mutation: str, variant: str) -> None:
-    oracle = load_mutation_oracle(root / "mutations" / SYSTEM_ID / f"{mutation}.yaml")
-    (target_relation,) = oracle.expected_delta.added_relation_identities
-    expected = variant == "mutant" and RUNTIME_DETECTION[mutation]
-    for (source, relation, target), present in (
-        (("webapp", RelationType.CALLS, "basket-api"), True),
-        (target_relation, expected),
+def check_runtime(path: Path) -> None:
+    validate_capture(path, "basket-api")
+
+
+def verify_completed(root: Path, output: Path, mutation: str, variant: str, scenario: str) -> None:
+    record = json.loads((output / "execution.json").read_bytes())
+    patch = root / "mutations" / "patches" / SYSTEM_ID / f"{mutation}.patch"
+    if (
+        record["baseline_commit"] != BASELINE_COMMIT
+        or record["system_id"] != SYSTEM_ID
+        or record["mutation_id"] != mutation
+        or record["variant"] != variant
+        or record["patch_sha256"] != hashlib.sha256(patch.read_bytes()).hexdigest()
+        or record["execution_valid"] is not True
+        or record["workload"]["passed"] is not True
+        or record["workload"]["scenario"] != scenario
     ):
-        target_type = (
-            NodeType.BROKER if relation is RelationType.SUBSCRIBES_TO else NodeType.SERVICE
-        )
-        actual = relation_present(
-            trace_file=path, node_types={source: NodeType.SERVICE, target: target_type},
-            source=source, relation=relation, target=target,
-        )
-        if actual != present:
-            raise EShopRuntimeSmokeError(
-                f"{source} {relation} {target}: expected {present}, observed {actual}."
-            )
-        print(f"[OK] {source} {relation} {target} = {actual}")
+        raise EShopRuntimeSmokeError("Existing smoke record has mismatched provenance.")
+    for name in ARTIFACT_NAMES:
+        digest = hashlib.sha256((output / name).read_bytes()).hexdigest()
+        if digest != record["artifacts_sha256"].get(name):
+            raise EShopRuntimeSmokeError(f"Existing smoke artifact hash mismatch: {name}")
+    check_runtime(output / "traces.otlp.json")
 
 
 def write_execution_record(
     root: Path, output: Path, *, variant: str, mutation: str,
     scenario: str, versions: Mapping[str, str],
-    reused_from: str | None = None,
 ) -> None:
     patch = root / "mutations" / "patches" / SYSTEM_ID / f"{mutation}.patch"
     record = {
@@ -326,8 +324,7 @@ def write_execution_record(
         "patch_sha256": hashlib.sha256(patch.read_bytes()).hexdigest(),
         "versions": dict(versions),
         "workload": {"login": "alice", "scenario": scenario, "passed": True},
-        "runtime_relation_detected": variant == "mutant" and RUNTIME_DETECTION[mutation],
-        "reused_from": reused_from,
+        "execution_valid": True,
         "artifacts_sha256": {
             name: hashlib.sha256((output / name).read_bytes()).hexdigest()
             for name in ARTIFACT_NAMES
@@ -336,6 +333,7 @@ def write_execution_record(
     with (output / "execution.json").open("x", encoding="utf-8") as file:
         json.dump(record, file, indent=2)
         file.write("\n")
+    write_detector_outcome(root, output / "traces.otlp.json", SYSTEM_ID, mutation)
 
 
 def main() -> int:
@@ -344,15 +342,12 @@ def main() -> int:
     root = args.project_root.resolve()
 
     mutation = args.mutation
-    scenario = "CartTest.spec.ts" if mutation in {"ES-M01", "ES-M02"} else "CheckoutTest.spec.ts"
-    telemetry_filter = ["basket-api"] if mutation == "ES-M01" else []
+    require_fresh_case(root, SYSTEM_ID, mutation)
+    scenario = "CheckoutTest.spec.ts"
     output_root = root / "results" / "runtime" / "smoke" / SYSTEM_ID / mutation
     workspace = root / "subjects" / SYSTEM_ID
     if args.variant == "mutant":
-        check_runtime(
-            root, output_root / "baseline" / "traces.otlp.json",
-            mutation=mutation, variant="baseline",
-        )
+        verify_completed(root, output_root / "baseline", mutation, "baseline", scenario)
         workspace = root / "workspaces" / "mutants" / SYSTEM_ID / mutation
 
     if not workspace.is_dir():
@@ -384,16 +379,7 @@ def main() -> int:
     )
     record_file = output_directory / "execution.json"
     if record_file.is_file():
-        record = json.loads(record_file.read_bytes())
-        if record["baseline_commit"] != BASELINE_COMMIT or record["variant"] != args.variant:
-            raise EShopRuntimeSmokeError("Existing smoke record has mismatched provenance.")
-        for name in ARTIFACT_NAMES:
-            digest = hashlib.sha256((output_directory / name).read_bytes()).hexdigest()
-            if digest != record["artifacts_sha256"].get(name):
-                raise EShopRuntimeSmokeError(f"Existing smoke artifact hash mismatch: {name}")
-        check_runtime(
-            root, output_directory / "traces.otlp.json", mutation=mutation, variant=args.variant,
-        )
+        verify_completed(root, output_directory, mutation, args.variant, scenario)
         print(f"[OK] Reusing completed {mutation}/{args.variant} smoke at {output_directory}")
         return 0
 
@@ -423,26 +409,6 @@ def main() -> int:
             path.unlink(
                 missing_ok=True,
             )
-
-    if args.variant == "baseline" and mutation in {"ES-M04", "ES-M05"}:
-        shared = output_root.parent / "ES-M03" / "baseline"
-        shared_record = shared / "execution.json"
-        if shared_record.is_file():
-            record = json.loads(shared_record.read_bytes())
-            check_runtime(root, shared / "traces.otlp.json", mutation=mutation, variant="baseline")
-            for name in ARTIFACT_NAMES:
-                content = (shared / name).read_bytes()
-                if hashlib.sha256(content).hexdigest() != record["artifacts_sha256"].get(name):
-                    raise EShopRuntimeSmokeError(f"Shared baseline artifact hash mismatch: {name}")
-                with (output_directory / name).open("xb") as file:
-                    file.write(content)
-            write_execution_record(
-                root, output_directory, variant="baseline", mutation=mutation,
-                scenario=scenario, versions=record["versions"],
-                reused_from=shared.relative_to(root).as_posix(),
-            )
-            print(f"[OK] Reusing shared checkout baseline for {mutation}")
-            return 0
 
     environment = dict(
         os.environ
@@ -568,7 +534,7 @@ def main() -> int:
             "[OK] eShop AppHost started"
         )
 
-        # Only resources needed by the ES-M01 path.
+        # Check the common storefront dependencies before the checkout workload.
         for resource, status in (
             ("postgres", "healthy"),
             ("identity-api", "healthy"),
@@ -621,8 +587,7 @@ def main() -> int:
         )
 
         # The project's existing setup project performs the real
-        # Alice Authorization Code login. CartTest subsequently
-        # causes WebApp -> BasketService.GetBasket traffic.
+        # Alice Authorization Code login before checkout.
         deadline = time.monotonic() + 120
         while True:
             try:
@@ -660,14 +625,13 @@ def main() -> int:
 
         # Aspire uses short OTLP batch intervals, but keep a small
         # deterministic flush window before querying the dashboard.
-        time.sleep(5 if mutation in {"ES-M01", "ES-M02"} else 30)
+        time.sleep(30)
 
         capture_json(
             command=[
                 "aspire",
                 "otel",
                 "traces",
-                *telemetry_filter,
                 "--apphost",
                 str(apphost),
                 "--limit",
@@ -689,7 +653,6 @@ def main() -> int:
                 "aspire",
                 "otel",
                 "spans",
-                *telemetry_filter,
                 "--apphost",
                 str(apphost),
                 "--limit",
@@ -761,7 +724,7 @@ def main() -> int:
         output_directory / "aspire-spans.json", trace_path,
         resources=output_directory / "aspire-resources.json",
     )
-    check_runtime(root, trace_path, mutation=mutation, variant=args.variant)
+    check_runtime(trace_path)
     write_execution_record(
         root, output_directory, variant=args.variant, mutation=mutation,
         scenario=scenario, versions=versions,

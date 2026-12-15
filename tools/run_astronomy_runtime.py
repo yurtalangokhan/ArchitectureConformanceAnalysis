@@ -1,6 +1,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import http.client
 import json
 import os
@@ -11,23 +12,19 @@ import urllib.request
 from collections.abc import Mapping
 from pathlib import Path
 
-import yaml
-
 from archdrift.experiments.astronomy_runtime_profile import (
     AstronomyComposeMode,
     AstronomyWorkload,
     require_astronomy_runtime_profile,
 )
+from archdrift.experiments.capture_review import validate_capture, write_detector_outcome
+from archdrift.experiments.corpus import require_fresh_case
 from archdrift.experiments.otlp_capture import (
     merge_otlp_json_lines,
-    relation_present,
 )
 from archdrift.experiments.runtime_execution import (
     RuntimeVariant,
     prepare_runtime_execution,
-)
-from archdrift.model.graph import (
-    NodeType,
 )
 
 ASTRONOMY_VERSION = "3.1.0"
@@ -39,6 +36,8 @@ ASTRONOMY_MUTABLE_SERVICES = (
     "checkout",
     "payment",
     "cart",
+    "frontend-proxy",
+    "recommendation",
 )
 
 FRONTEND_URL = "http://localhost:8080"
@@ -75,7 +74,7 @@ def parse_args() -> argparse.Namespace:
 
     parser.add_argument(
         "--mutation",
-        default="AS-M01",
+        required=True,
     )
 
     parser.add_argument(
@@ -415,31 +414,11 @@ def run_checkout(
     )
 
 
-def load_astronomy_node_types(
-    root: Path,
-) -> dict[
-    str,
-    NodeType,
-]:
-    configuration = yaml.safe_load(
-        (root / "cases" / "real-evidence.yaml").read_text(encoding="utf-8")
-    )
-
-    raw_types = configuration["subjects"]["astronomy-shop"]["scope"]["node_types"]
-
-    return {
-        name: NodeType(value)
-        for (
-            name,
-            value,
-        ) in raw_types.items()
-    }
-
-
 def main() -> int:
     args = parse_args()
 
     root = args.project_root.resolve()
+    require_fresh_case(root, ASTRONOMY_SYSTEM_ID, args.mutation)
 
     variant = RuntimeVariant(args.variant)
 
@@ -452,6 +431,9 @@ def main() -> int:
         / args.mutation
         / variant.value
     )
+
+    if (candidate_output_directory / "execution.json").exists():
+        raise AstronomyRuntimeError("A completed capture already exists")
 
     candidate_raw_trace = candidate_output_directory / "traces.otlp.jsonl"
 
@@ -668,6 +650,7 @@ def main() -> int:
             + [
                 "pull",
                 *ASTRONOMY_MUTABLE_SERVICES,
+                *(("accounting",) if profile.compose_mode is AstronomyComposeMode.FULL else ()),
             ],
             cwd=workspace,
             environment=environment,
@@ -715,6 +698,7 @@ def main() -> int:
 
         runtime_services = [
             "frontend",
+            *profile.extra_services,
         ]
 
         up_result = run_command(
@@ -881,50 +865,19 @@ def main() -> int:
         destination=(normalized_trace_file),
     )
 
-    node_types = load_astronomy_node_types(root)
-
-    (
-        expected_source,
-        expected_relation,
-        expected_target,
-    ) = profile.expected_relation
-
-    detected = relation_present(
-        trace_file=normalized_trace_file,
-        node_types=node_types,
-        source=expected_source,
-        relation=expected_relation,
-        target=expected_target,
-    )
-
-    expected = (
-        False if variant is RuntimeVariant.BASELINE else profile.mutant_runtime_expected
-    )
-
-    print(
-        "[RESULT] "
-        f"mutation={profile.mutation_id} "
-        f"variant={variant.value} "
-        f"records={record_count} "
-        f"{expected_source} "
-        f"{expected_relation.value} "
-        f"{expected_target}="
-        f"{detected}"
-    )
-
-    if detected != expected:
-        raise AstronomyRuntimeError(
-            f"{profile.mutation_id} runtime "
-            "acceptance criterion failed. "
-            f"Expected "
-            f"{expected_source} "
-            f"{expected_relation.value} "
-            f"{expected_target}="
-            f"{expected}, "
-            f"observed={detected}."
-        )
-
-    print("[OK] " f"{profile.mutation_id} runtime " "acceptance criterion passed")
+    digest = validate_capture(normalized_trace_file, "checkout")
+    execution = {
+        **record.model_dump(mode="json"),
+        "trace_sha256": digest,
+        "raw_trace_sha256": hashlib.sha256(raw_trace_file.read_bytes()).hexdigest(),
+        "workload": {"scenario": profile.workload.value, "passed": True},
+        "execution_valid": True,
+        "records": record_count,
+    }
+    with (output_directory / "execution.json").open("x", encoding="utf-8") as file:
+        json.dump(execution, file, indent=2, sort_keys=True)
+    write_detector_outcome(root, normalized_trace_file, ASTRONOMY_SYSTEM_ID, args.mutation)
+    print(f"[OK] {args.mutation} {variant.value} checkout and capture completed")
     return 0
 
 

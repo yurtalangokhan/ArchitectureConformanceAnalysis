@@ -1,0 +1,175 @@
+schema_version: '1.0'
+subjects:
+  astronomy-shop:
+    subject_root: subjects/astronomy-shop
+    non_runtime:
+      compose:
+        project_directory: .
+        files:
+        - compose.yaml
+        - compose.full.yaml
+      source_static:
+        source_roots:
+        - service_id: frontend
+          path: src/frontend/gateways
+          rule_packs:
+          - typescript-network
+        - service_id: checkout
+          path: src/checkout
+          rule_packs:
+          - go-grpc
+        - service_id: recommendation
+          path: src/recommendation
+          rule_packs:
+          - python-grpc
+          exclude:
+          - demo_pb2.py
+          - demo_pb2_grpc.py
+        - service_id: cart
+          path: src/cart/src
+          rule_packs:
+          - dotnet-http
+        - service_id: payment
+          path: src/payment
+          rule_packs:
+          - typescript-network
+    scope:
+      nodes:
+      - ad
+      - cart
+      - checkout
+      - currency
+      - email
+      - frontend
+      - kafka
+      - payment
+      - product-catalog
+      - quote
+      - recommendation
+      - shipping
+      - accounting
+      - frontend-proxy
+      - public-ingress
+      node_types:
+        ad: SERVICE
+        cart: SERVICE
+        checkout: SERVICE
+        currency: SERVICE
+        email: SERVICE
+        frontend: SERVICE
+        kafka: BROKER
+        payment: SERVICE
+        product-catalog: SERVICE
+        quote: SERVICE
+        recommendation: SERVICE
+        shipping: SERVICE
+        accounting: SERVICE
+        frontend-proxy: GATEWAY
+        public-ingress: EXTERNAL
+  eshop:
+    subject_root: subjects/eshop
+    non_runtime:
+      aspire:
+        files:
+        - src/eShop.AppHost/Program.cs
+      source_static:
+        source_roots:
+        - service_id: webapp
+          path: src/WebApp
+          rule_packs:
+          - dotnet-http
+        - service_id: webhooksclient
+          path: src/WebhookClient
+          rule_packs:
+          - dotnet-http
+        - service_id: basket-api
+          path: src/Basket.API
+          rule_packs:
+          - dotnet-http
+        - service_id: ordering-api
+          path: src/Ordering.API
+          rule_packs:
+          - dotnet-http
+        - service_id: payment-processor
+          path: src/PaymentProcessor
+          rule_packs:
+          - dotnet-http
+    scope:
+      nodes:
+      - basket-api
+      - catalog-api
+      - identity-api
+      - ordering-api
+      - order-processor
+      - payment-processor
+      - webhooks-api
+      - webhooksclient
+      - webapp
+      - redis
+      - postgres
+      - eventbus
+      - mobile-bff
+      - external-http
+      node_types:
+        basket-api: SERVICE
+        catalog-api: SERVICE
+        identity-api: SERVICE
+        ordering-api: SERVICE
+        order-processor: SERVICE
+        payment-processor: SERVICE
+        webhooks-api: SERVICE
+        webhooksclient: SERVICE
+        webapp: SERVICE
+        redis: DATASTORE
+        postgres: DATASTORE
+        eventbus: BROKER
+        mobile-bff: GATEWAY
+        external-http: EXTERNAL
+  teastore:
+    subject_root: subjects/teastore
+    non_runtime:
+      compose:
+        project_directory: examples/docker
+        files:
+        - examples/docker/docker-compose_default.yaml
+      source_static:
+        source_roots:
+        - service_id: auth
+          path: services/tools.descartes.teastore.auth/src/main/java
+          rule_packs:
+          - java-http
+        - service_id: image
+          path: services/tools.descartes.teastore.image/src/main/java
+          rule_packs:
+          - java-http
+        - service_id: persistence
+          path: services/tools.descartes.teastore.persistence/src/main/java
+          rule_packs:
+          - java-http
+        - service_id: recommender
+          path: services/tools.descartes.teastore.recommender/src/main/java
+          rule_packs:
+          - java-http
+        - service_id: webui
+          path: services/tools.descartes.teastore.webui/src/main/java
+          rule_packs:
+          - java-http
+    scope:
+      nodes:
+      - webui
+      - auth
+      - recommender
+      - persistence
+      - image
+      - registry
+      - database
+      - loopback-host
+      node_types:
+        webui: SERVICE
+        auth: SERVICE
+        recommender: SERVICE
+        persistence: SERVICE
+        image: SERVICE
+        registry: REGISTRY
+        database: DATASTORE
+        loopback-host: EXTERNAL

@@ -268,13 +268,18 @@ class StaticTargetResolver:
                 continue
 
             direct_service_id = extract_direct_service_id(finding.target_expression)
+            basis = StaticTargetResolutionBasis.DIRECT_SERVICE_URI
+            if finding.rule_id == "archdrift.java.load-balanced-rest":
+                member = re.fullmatch(r"Service\.([A-Z][A-Z0-9_]*)", finding.target_expression)
+                direct_service_id = member[1].lower() if member else None
+                basis = StaticTargetResolutionBasis.SERVICE_ENUM
 
             if direct_service_id is not None and direct_service_id in node_types:
                 resolved = ResolvedStaticInteraction(
                     finding=finding,
                     source_service_id=(source_rule.service_id),
                     source_type=(source_rule.service_type),
-                    resolution_basis=(StaticTargetResolutionBasis.DIRECT_SERVICE_URI),
+                    resolution_basis=basis,
                     target_service_id=(direct_service_id),
                     target_type=(node_types[direct_service_id]),
                 )

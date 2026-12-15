@@ -16,6 +16,7 @@
 /cases/real-evidence.yaml text eol=crlf
 /rules/semgrep/packs/*.yaml text eol=crlf
 /mutations/implementation-manifest.yaml text eol=crlf
+/mutations/jss/** text eol=lf
 /cases/jss/** text eol=lf
 /evidence/jss/** text eol=lf
 /results/jss/** text eol=lf

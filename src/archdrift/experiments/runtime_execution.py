@@ -9,6 +9,7 @@ from pydantic import (
     ConfigDict,
 )
 
+from archdrift.experiments.corpus import require_fresh_case
 from archdrift.experiments.mutant_workspace import (
     MutationWorkspaceManager,
 )
@@ -19,7 +20,7 @@ from archdrift.experiments.subjects import (
 )
 from archdrift.model.mutation_implementation import (
     MutationImplementationManifest,
-    load_mutation_implementation_manifest,
+    load_corpus_manifest,
 )
 
 
@@ -122,17 +123,12 @@ def _write_record(
         exist_ok=True,
     )
 
-    record_path.write_text(
-        json.dumps(
-            record.model_dump(
-                mode="json"
-            ),
-            indent=2,
-            sort_keys=True,
-        )
-        + "\n",
-        encoding="utf-8",
-    )
+    if record_path.exists():
+        if RuntimeExecutionRecord.model_validate_json(record_path.read_bytes()) != record:
+            raise RuntimeExecutionError(f"Conflicting preparation record: {record_path}")
+        return record_path
+    with record_path.open("x", encoding="utf-8", newline="\n") as stream:
+        stream.write(json.dumps(record.model_dump(mode="json"), indent=2, sort_keys=True) + "\n")
 
     return record_path
 
@@ -165,17 +161,14 @@ def prepare_runtime_execution(
 
     implementation_manifest: (
         MutationImplementationManifest
-    ) = load_mutation_implementation_manifest(
-        root
-        / "mutations"
-        / "implementation-manifest.yaml"
-    )
+    ) = load_corpus_manifest(root)
 
     implementation = (
         implementation_manifest.require(
             mutation_id
         )
     )
+    require_fresh_case(root, implementation.system_id, mutation_id)
 
     subject = _require_subject(
         system_id=implementation.system_id,

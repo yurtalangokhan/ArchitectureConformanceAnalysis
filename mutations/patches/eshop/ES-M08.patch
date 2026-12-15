@@ -1,0 +1,54 @@
+diff --git a/src/eShop.AppHost/Program.cs b/src/eShop.AppHost/Program.cs
+--- a/src/eShop.AppHost/Program.cs
++++ b/src/eShop.AppHost/Program.cs
+@@ -71,6 +71,7 @@
+     .WithExternalHttpEndpoints()
+     .WithUrls(c => c.Urls.ForEach(u => u.DisplayText = $"Online Store ({u.Endpoint?.EndpointName})"))
+     .WithReference(basketApi)
++    .WithReference(redis)
+     .WithReference(catalogApi)
+     .WithReference(orderingApi)
+     .WithReference(rabbitMq).WaitFor(rabbitMq)
+diff --git a/src/WebApp/WebApp.csproj b/src/WebApp/WebApp.csproj
+--- a/src/WebApp/WebApp.csproj
++++ b/src/WebApp/WebApp.csproj
+@@ -17,6 +17,7 @@
+   </ItemGroup>
+ 
+   <ItemGroup>
++    <PackageReference Include="Aspire.StackExchange.Redis" />
+     <PackageReference Include="Asp.Versioning.Http.Client" />
+     <PackageReference Include="Aspire.Azure.AI.OpenAI" />
+     <PackageReference Include="CommunityToolkit.Aspire.OllamaSharp" />
+diff --git a/src/WebApp/Program.cs b/src/WebApp/Program.cs
+--- a/src/WebApp/Program.cs
++++ b/src/WebApp/Program.cs
+@@ -4,6 +4,7 @@
+ var builder = WebApplication.CreateBuilder(args);
+ 
+ builder.AddServiceDefaults();
++builder.AddRedisClient("redis");
+ 
+ builder.Services.AddRazorComponents().AddInteractiveServerComponents();
+ 
+diff --git a/src/WebApp/Services/BasketState.cs b/src/WebApp/Services/BasketState.cs
+--- a/src/WebApp/Services/BasketState.cs
++++ b/src/WebApp/Services/BasketState.cs
+@@ -8,6 +8,8 @@
+ 
+ public class BasketState(
+     BasketService basketService,
++    StackExchange.Redis.IConnectionMultiplexer redis,
++    ILogger<BasketState> logger,
+     CatalogService catalogService,
+     OrderingService orderingService,
+     AuthenticationStateProvider authenticationStateProvider) : IBasketState
+@@ -86,6 +88,8 @@
+         var userName = await authenticationStateProvider.GetUserNameAsync() ?? throw new InvalidOperationException("User does not have a user name");
+ 
+         // Get details for the items in the basket
++        if (!await redis.GetDatabase().KeyExistsAsync("/basket/" + buyerId))
++            logger.LogWarning("No cached basket at checkout");
+         var orderItems = await FetchBasketItemsAsync();
+ 
+         // Call into Ordering.API to create the order using those details

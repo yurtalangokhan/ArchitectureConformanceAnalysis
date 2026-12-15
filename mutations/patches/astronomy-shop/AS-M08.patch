@@ -1,0 +1,11 @@
+diff --git a/compose.yaml b/compose.yaml
+--- a/compose.yaml
++++ b/compose.yaml
+@@ -136,6 +136,7 @@
+       - CURRENCY_ADDR
+       - EMAIL_ADDR
+       - PAYMENT_ADDR
++      - QUOTE_ADDR
+       - PRODUCT_CATALOG_ADDR
+       - SHIPPING_ADDR
+       - GOMEMLIMIT=16MiB

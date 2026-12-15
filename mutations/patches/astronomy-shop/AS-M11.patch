@@ -1,0 +1,11 @@
+diff --git a/compose.yaml b/compose.yaml
+--- a/compose.yaml
++++ b/compose.yaml
+@@ -619,6 +619,7 @@
+       - "${RECOMMENDATION_PORT}"
+     environment:
+       - RECOMMENDATION_PORT
++      - CURRENCY_ADDR
+       - PRODUCT_CATALOG_ADDR
+       - FLAGD_HOST
+       - FLAGD_PORT

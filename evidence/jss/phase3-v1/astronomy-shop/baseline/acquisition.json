@@ -1,0 +1,269 @@
+{
+  "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+  "patch_sha256": null,
+  "resolution": {
+    "results": [
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 31,
+          "path": "src/frontend/gateways/http/Shipping.gateway.ts",
+          "protocol": "http",
+          "rule_id": "archdrift.typescript.fetch",
+          "target_expression": "`${SHIPPING_ADDR}/get-quote"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "SHIPPING_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 31,
+            "path": "src/frontend/gateways/http/Shipping.gateway.ts",
+            "protocol": "http",
+            "rule_id": "archdrift.typescript.fetch",
+            "target_expression": "`${SHIPPING_ADDR}/get-quote"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "shipping",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 9,
+          "path": "src/frontend/gateways/rpc/Ad.gateway.ts",
+          "protocol": "grpc",
+          "rule_id": "archdrift.typescript.grpc-client",
+          "target_expression": "AD_ADDR"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "AD_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 9,
+            "path": "src/frontend/gateways/rpc/Ad.gateway.ts",
+            "protocol": "grpc",
+            "rule_id": "archdrift.typescript.grpc-client",
+            "target_expression": "AD_ADDR"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "ad",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 9,
+          "path": "src/frontend/gateways/rpc/Cart.gateway.ts",
+          "protocol": "grpc",
+          "rule_id": "archdrift.typescript.grpc-client",
+          "target_expression": "CART_ADDR"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "CART_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 9,
+            "path": "src/frontend/gateways/rpc/Cart.gateway.ts",
+            "protocol": "grpc",
+            "rule_id": "archdrift.typescript.grpc-client",
+            "target_expression": "CART_ADDR"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "cart",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 9,
+          "path": "src/frontend/gateways/rpc/Checkout.gateway.ts",
+          "protocol": "grpc",
+          "rule_id": "archdrift.typescript.grpc-client",
+          "target_expression": "CHECKOUT_ADDR"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "CHECKOUT_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 9,
+            "path": "src/frontend/gateways/rpc/Checkout.gateway.ts",
+            "protocol": "grpc",
+            "rule_id": "archdrift.typescript.grpc-client",
+            "target_expression": "CHECKOUT_ADDR"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "checkout",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 9,
+          "path": "src/frontend/gateways/rpc/Currency.gateway.ts",
+          "protocol": "grpc",
+          "rule_id": "archdrift.typescript.grpc-client",
+          "target_expression": "CURRENCY_ADDR"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "CURRENCY_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 9,
+            "path": "src/frontend/gateways/rpc/Currency.gateway.ts",
+            "protocol": "grpc",
+            "rule_id": "archdrift.typescript.grpc-client",
+            "target_expression": "CURRENCY_ADDR"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "currency",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 9,
+          "path": "src/frontend/gateways/rpc/ProductCatalog.gateway.ts",
+          "protocol": "grpc",
+          "rule_id": "archdrift.typescript.grpc-client",
+          "target_expression": "PRODUCT_CATALOG_ADDR"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "PRODUCT_CATALOG_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 9,
+            "path": "src/frontend/gateways/rpc/ProductCatalog.gateway.ts",
+            "protocol": "grpc",
+            "rule_id": "archdrift.typescript.grpc-client",
+            "target_expression": "PRODUCT_CATALOG_ADDR"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "product-catalog",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 9,
+          "path": "src/frontend/gateways/rpc/Recommendations.gateway.ts",
+          "protocol": "grpc",
+          "rule_id": "archdrift.typescript.grpc-client",
+          "target_expression": "RECOMMENDATION_ADDR"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": "RECOMMENDATION_ADDR",
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 9,
+            "path": "src/frontend/gateways/rpc/Recommendations.gateway.ts",
+            "protocol": "grpc",
+            "rule_id": "archdrift.typescript.grpc-client",
+            "target_expression": "RECOMMENDATION_ADDR"
+          },
+          "resolution_basis": "CONFIGURATION_BINDING",
+          "source_service_id": "frontend",
+          "source_type": "SERVICE",
+          "target_service_id": "recommendation",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      }
+    ]
+  },
+  "scans": {
+    "src/cart/src": {
+      "indexed_source_and_rules": "78c160881b452ede212b6ec03e3c6b7cb200705435fe980ef104e02bb997a835",
+      "packs": {
+        "dotnet-http": {
+          "files": 7,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/checkout": {
+      "indexed_source_and_rules": "e4b5423842e4f7b748a0091e651ab3ed6754be138ee8026ff28dd1d8e8cc81cd",
+      "packs": {
+        "go-grpc": {
+          "files": 6,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/frontend/gateways": {
+      "indexed_source_and_rules": "d4464355e90be0fd75722e5e12080bb296d98d75ca9137dcbeeec99ff89257f9",
+      "packs": {
+        "typescript-network": {
+          "files": 9,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/payment": {
+      "indexed_source_and_rules": "3ff801d9b2f3e2cdee60037fefcf350c765902e57efc605a910894c77b1e8936",
+      "packs": {
+        "typescript-network": {
+          "files": 3,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "src/recommendation": {
+      "indexed_source_and_rules": "e436286455cf4ac898647a6515f96ee46a286a28590f2178f7db2f7e240d4ce9",
+      "packs": {
+        "python-grpc": {
+          "files": 5,
+          "version": "1.178.0"
+        }
+      }
+    }
+  },
+  "snapshot_sha256": "a78b970f4eb66f3c9be32b1134f2cc13cb7f4e93f568d1a76e3d8afb447ecb6f",
+  "specifications_sha256": "76ebf71edbc269c6df8f24fc1d217d5e8b1ed78809a51c9aacc85c0bb355a5a6",
+  "system_id": "astronomy-shop",
+  "variant": "baseline"
+}

@@ -66,6 +66,7 @@ class StaticTargetResolutionBasis(StrEnum):
     CONFIGURATION_BINDING = "CONFIGURATION_BINDING"
 
     DIRECT_SERVICE_URI = "DIRECT_SERVICE_URI"
+    SERVICE_ENUM = "SERVICE_ENUM"
 
 
 class StaticResolutionStatus(StrEnum):

@@ -1,0 +1,26 @@
+diff --git a/src/accounting/Consumer.cs b/src/accounting/Consumer.cs
+--- a/src/accounting/Consumer.cs
++++ b/src/accounting/Consumer.cs
+@@ -53,6 +53,10 @@
+     protected override async Task ExecuteAsync(CancellationToken stoppingToken)
+     {
+         await Task.Yield();
++        using var receipts = new ProducerBuilder<string, string>(new ProducerConfig
++        {
++            BootstrapServers = Environment.GetEnvironmentVariable("KAFKA_ADDR")
++        }).Build();
+ 
+         try
+         {
+@@ -63,6 +67,11 @@
+                     using var activity = MyActivitySource.StartActivity("order-consumed",  ActivityKind.Internal);
+                     var consumeResult = _consumer.Consume(stoppingToken);
+                     ProcessMessage(consumeResult.Message);
++                    await receipts.ProduceAsync("accounting-receipts", new Message<string, string>
++                    {
++                        Key = consumeResult.Message.Key,
++                        Value = consumeResult.TopicPartitionOffset.ToString()
++                    }, stoppingToken);
+                 }
+                 catch (ConsumeException e)
+                 {

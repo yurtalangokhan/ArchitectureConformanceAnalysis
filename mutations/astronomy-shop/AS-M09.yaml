@@ -1,0 +1,28 @@
+schema_version: '1.0'
+mutation_id: AS-M09
+system_id: astronomy-shop
+description: Restrict the internal quote service to the shipping tier.
+rationale: Restrict the internal quote service to the shipping tier. Add a public proxy path and an upstream
+  cluster.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: quote
+    relation: EXPOSES_TO
+    target: public-ingress
+- operation: ADD_RELATION
+  relation:
+    source: frontend-proxy
+    relation: ROUTES_TO
+    target: quote
+expected_delta:
+  added_relations:
+  - source: quote
+    relation: EXPOSES_TO
+    target: public-ingress
+  - source: frontend-proxy
+    relation: ROUTES_TO
+    target: quote
+  removed_relations: []
+expected_violated_contracts:
+- AS-C009

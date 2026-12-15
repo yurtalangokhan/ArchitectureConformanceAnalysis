@@ -1,0 +1,20 @@
+schema_version: '1.0'
+mutation_id: ES-M08
+system_id: eshop
+description: Bypass Basket API from the storefront while keeping the gRPC path.
+rationale: Bypass Basket API from the storefront while keeping the gRPC path. This also breaches basket ownership.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: webapp
+    relation: READS_FROM
+    target: redis
+expected_delta:
+  added_relations:
+  - source: webapp
+    relation: READS_FROM
+    target: redis
+  removed_relations: []
+expected_violated_contracts:
+- ES-C007
+- ES-C008

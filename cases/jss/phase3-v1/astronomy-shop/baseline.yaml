@@ -1,0 +1,52 @@
+schema_version: '1.0'
+metadata:
+  system_id: astronomy-shop
+  role: BASELINE
+  revision: 6a89faba15c8097c4bd82bcc15d906ac70baccd9
+nodes:
+- id: ad
+  type: SERVICE
+- id: cart
+  type: SERVICE
+- id: checkout
+  type: SERVICE
+- id: currency
+  type: SERVICE
+- id: email
+  type: SERVICE
+- id: frontend
+  type: SERVICE
+- id: kafka
+  type: BROKER
+- id: payment
+  type: SERVICE
+- id: product-catalog
+  type: SERVICE
+- id: quote
+  type: SERVICE
+- id: recommendation
+  type: SERVICE
+- id: shipping
+  type: SERVICE
+- id: accounting
+  type: SERVICE
+- id: frontend-proxy
+  type: GATEWAY
+- id: public-ingress
+  type: EXTERNAL
+relations:
+- source: frontend
+  relation: CALLS
+  target: ad
+- source: checkout
+  relation: CALLS
+  target: shipping
+- source: shipping
+  relation: CALLS
+  target: quote
+- source: accounting
+  relation: SUBSCRIBES_TO
+  target: kafka
+- source: frontend-proxy
+  relation: ROUTES_TO
+  target: frontend

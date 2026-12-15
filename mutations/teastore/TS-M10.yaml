@@ -1,0 +1,19 @@
+schema_version: '1.0'
+mutation_id: TS-M10
+system_id: teastore
+description: Move an image readiness check into recommendation handling, creating a new synchronous dependency.
+rationale: Move an image readiness check into recommendation handling, creating a new synchronous dependency.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: recommender
+    relation: CALLS
+    target: image
+expected_delta:
+  added_relations:
+  - source: recommender
+    relation: CALLS
+    target: image
+  removed_relations: []
+expected_violated_contracts:
+- TS-C010

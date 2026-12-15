@@ -24,6 +24,7 @@ def test_astronomy_runtime_profile_inventory(
         "AS-M04",
         "AS-M05",
         "AS-M06",
+        "AS-M07", "AS-M08", "AS-M09", "AS-M10", "AS-M11",
     )
 
 

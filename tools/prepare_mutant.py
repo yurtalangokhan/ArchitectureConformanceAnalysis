@@ -11,7 +11,7 @@ from archdrift.experiments.subjects import (
     load_subject_lock,
 )
 from archdrift.model.mutation_implementation import (
-    load_mutation_implementation_manifest,
+    load_corpus_manifest,
 )
 
 
@@ -50,11 +50,7 @@ def main() -> int:
     )
 
     implementation_manifest = (
-        load_mutation_implementation_manifest(
-            root
-            / "mutations"
-            / "implementation-manifest.yaml"
-        )
+        load_corpus_manifest(root)
     )
 
     manager = (

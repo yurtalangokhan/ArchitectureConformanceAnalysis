@@ -20,7 +20,7 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument(
         "--mutation",
         required=True,
-        help="Mutation id, for example AS-M01.",
+        help="New JSS mutation id, for example AS-M07.",
     )
 
     parser.add_argument(

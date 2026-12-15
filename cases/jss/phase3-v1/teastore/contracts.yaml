@@ -1,0 +1,42 @@
+schema_version: '1.0'
+system_id: teastore
+contracts:
+- id: TS-C006
+  type: REQUIRED_RELATION
+  source: image
+  relation: DISCOVERS_VIA
+  target: registry
+  description: Remove image service discovery configuration so that the container inherits its loopback registry
+    default.
+- id: TS-C007
+  type: RESOURCE_OWNERSHIP
+  owner: persistence
+  resource: database
+  relations:
+  - READS_FROM
+  - WRITES_TO
+  description: Authentication queries the user table directly for a seed check, violating persistence ownership.
+- id: TS-C008
+  type: MEDIATION
+  source: image
+  mediator: persistence
+  target: database
+  source_to_mediator_relation: CALLS
+  mediator_to_target_relation: READS_FROM
+  forbid_direct: true
+  direct_relation: READS_FROM
+  description: The image provider polls catalogue size through JDBC, bypassing persistence and violating database
+    ownership.
+- id: TS-C009
+  type: EXPOSURE
+  subject: image
+  allowed_targets:
+  - webui
+  require_exposure: false
+  description: Publish the image service outside the internal Compose network on a dynamic loopback port.
+- id: TS-C010
+  type: FORBIDDEN_RELATION
+  source: recommender
+  relation: CALLS
+  target: image
+  description: Move an image readiness check into recommendation handling, creating a new synchronous dependency.

@@ -1,0 +1,21 @@
+schema_version: '1.0'
+mutation_id: TS-M06
+system_id: teastore
+description: Remove image service discovery configuration so that the container inherits its loopback registry
+  default.
+rationale: Remove image service discovery configuration so that the container inherits its loopback registry
+  default.
+operations:
+- operation: REMOVE_RELATION
+  relation:
+    source: image
+    relation: DISCOVERS_VIA
+    target: registry
+expected_delta:
+  added_relations: []
+  removed_relations:
+  - source: image
+    relation: DISCOVERS_VIA
+    target: registry
+expected_violated_contracts:
+- TS-C006

@@ -14,20 +14,19 @@ from urllib.request import HTTPCookieProcessor, Request, build_opener
 
 import yaml
 
-from archdrift.experiments.otlp_capture import merge_otlp_json_lines, relation_present
+from archdrift.experiments.capture_review import validate_capture, write_detector_outcome
+from archdrift.experiments.corpus import require_fresh_case
+from archdrift.experiments.otlp_capture import merge_otlp_json_lines
 from archdrift.experiments.subjects import load_subject_lock
-from archdrift.model.graph import NodeType
-from archdrift.model.mutation import load_mutation_oracle
 
 SERVICES = ("registry", "persistence", "auth", "image", "recommender", "webui")
 MUTATED_SERVICE = {
-    "TS-M01": "auth",
-    "TS-M02": "auth",
-    "TS-M03": "recommender",
-    "TS-M04": "image",
-    "TS-M05": "persistence",
+    "TS-M06": "image",
+    "TS-M07": "auth",
+    "TS-M08": "image",
+    "TS-M09": "image",
+    "TS-M10": "recommender",
 }
-OBSERVED_MUTATIONS = {"TS-M01", "TS-M03", "TS-M05"}
 COMPOSE = Path("examples/docker/docker-compose_default.yaml")
 COLLECTOR_IMAGE = (
     "ghcr.io/open-telemetry/opentelemetry-collector-releases/"
@@ -109,7 +108,10 @@ def configure(
             "$${TOMCAT_HEAP_MEM_PERCENTAGE}; "
             "/bin/bash /teastore-start.sh && exec /usr/local/tomcat/bin/catalina.sh run",
         ]
-        settings["ports"] = ["127.0.0.1::8080"] if name in {"webui", "recommender"} else []
+        if name in {"webui", "recommender"}:
+            settings["ports"] = ["127.0.0.1::8080"]
+        elif any(not port.startswith("127.0.0.1:") for port in settings.get("ports", [])):
+            raise ValueError("Only loopback publications are supported in the harness")
         settings.setdefault("environment", {}).update({
             "JAVA_TOOL_OPTIONS": "-javaagent:/otel/agent.jar",
             "OTEL_SERVICE_NAME": name,
@@ -187,11 +189,8 @@ def exercise(webui: str, recommender: str) -> list[dict[str, object]]:
     return observations
 
 
-def check_trace(root: Path, trace: Path, *, mutation: str, variant: str) -> bool:
-    oracle = load_mutation_oracle(root / "mutations" / "teastore" / f"{mutation}.yaml")
-    (edge,) = oracle.expected_delta.added_relation_identities
-    source, relation, target = edge
-    nodes = dict.fromkeys(SERVICES, NodeType.SERVICE)
+def check_trace(trace: Path) -> None:
+    validate_capture(trace, "webui")
     # The Java agent can omit the Jersey POST client span. Correlated server
     # spans verify login execution while the mutation still uses OtelAdapter.
     routes = {
@@ -221,14 +220,6 @@ def check_trace(root: Path, trace: Path, *, mutation: str, variant: str) -> bool
                     login_traces[service].add(span["traceId"])
     if not login_traces["webui"] & login_traces["auth"]:
         raise ValueError("TeaStore trace does not contain the login workload's auth call.")
-    actual = relation_present(
-        trace_file=trace, node_types=nodes, source=source, relation=relation, target=target,
-    )
-    expected = variant == "mutant" and mutation in OBSERVED_MUTATIONS
-    if actual != expected:
-        raise ValueError(f"{source} {relation} {target}: expected {expected}, observed {actual}")
-    print(f"[OK] {source} {relation} {target} = {actual}")
-    return actual
 
 
 def main() -> None:
@@ -241,6 +232,7 @@ def main() -> None:
     args = parser.parse_args()
     root = args.project_root.resolve()
     system = "teastore"
+    require_fresh_case(root, system, args.mutation)
     baseline = root / "subjects" / system
     workspace = baseline if args.variant == "baseline" else (
         root / "workspaces" / "mutants" / system / args.mutation
@@ -276,27 +268,25 @@ def main() -> None:
     record_path = output / "execution.json"
     if record_path.is_file():
         record = json.loads(record_path.read_bytes())
-        if hash_file(output / "traces.otlp.json") != record["trace_sha256"]:
-            raise ValueError("Existing TeaStore trace hash mismatch.")
+        if (
+            record["execution_valid"] is not True
+            or record["system_id"] != system
+            or record["mutation_id"] != args.mutation
+            or record["variant"] != args.variant
+            or record["baseline_commit"] != subject.commit
+            or record["patch_sha256"] != hash_file(patch)
+            or record["compose_sha256"] != hash_file(output / "compose.yaml")
+            or record["trace_sha256"] != hash_file(output / "traces.otlp.json")
+            or [w["action"] for w in record["workload"]]
+            != ["login", "product", "recommend", "profile"]
+            or any(not 200 <= w["status"] < 300 for w in record["workload"])
+        ):
+            raise ValueError("Existing TeaStore capture failed provenance checks.")
+        check_trace(output / "traces.otlp.json")
         print(f"[REUSE] {output}")
         return
     output.mkdir(parents=True, exist_ok=False)
     trace = output / "traces.otlp.json"
-    shared = output.parent.parent / "TS-M01" / "baseline"
-    if args.variant == "baseline" and args.mutation != "TS-M01":
-        record = json.loads((shared / "execution.json").read_bytes())
-        evidence = shared / trace.name
-        if hash_file(evidence) != record["trace_sha256"]:
-            raise ValueError("Shared TeaStore baseline trace hash mismatch.")
-        check_trace(root, evidence, mutation=args.mutation, variant=args.variant)
-        shutil.copyfile(evidence, trace)
-        record.update(mutation_id=args.mutation, patch_sha256=hash_file(patch),
-                      reused_from=shared.relative_to(root).as_posix())
-        with record_path.open("x", encoding="utf-8") as stream:
-            json.dump(record, stream, indent=2)
-            stream.write("\n")
-        print(f"[REUSE] {shared}")
-        return
     hashes = configure(
         root, workspace, output, mutation=args.mutation, variant=args.variant,
         base_image=args.base_image, db_image=args.db_image,
@@ -315,15 +305,16 @@ def main() -> None:
         command([*compose, "down"], workspace)
 
     merge_otlp_json_lines(source=output / "traces.otlp.jsonl", destination=trace)
-    actual = check_trace(root, trace, mutation=args.mutation, variant=args.variant)
+    check_trace(trace)
     with record_path.open("x", encoding="utf-8") as stream:
         json.dump({
             "baseline_commit": subject.commit, "system_id": system, "mutation_id": args.mutation,
             "variant": args.variant, "patch_sha256": hash_file(patch),
             "trace_sha256": hash_file(trace), "compose_sha256": hash_file(output / "compose.yaml"),
-            "inputs_sha256": hashes, "workload": workload, "runtime_relation_detected": actual,
+            "inputs_sha256": hashes, "workload": workload, "execution_valid": True,
         }, stream, indent=2)
         stream.write("\n")
+    write_detector_outcome(root, trace, system, args.mutation)
     print(f"[OK] {output}")
 
 

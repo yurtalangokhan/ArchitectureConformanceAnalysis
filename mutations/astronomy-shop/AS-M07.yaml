@@ -1,0 +1,20 @@
+schema_version: '1.0'
+mutation_id: AS-M07
+system_id: astronomy-shop
+description: The storefront relies on an ad client.
+rationale: The storefront relies on an ad client. Replace its integration with an empty response and drop
+  its binding and startup dependency.
+operations:
+- operation: REMOVE_RELATION
+  relation:
+    source: frontend
+    relation: CALLS
+    target: ad
+expected_delta:
+  added_relations: []
+  removed_relations:
+  - source: frontend
+    relation: CALLS
+    target: ad
+expected_violated_contracts:
+- AS-C007

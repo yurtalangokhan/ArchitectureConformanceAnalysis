@@ -1,0 +1,20 @@
+schema_version: '1.0'
+mutation_id: ES-M07
+system_id: eshop
+description: Only Basket API owns the basket store.
+rationale: Only Basket API owns the basket store. Ordering now checks the cached basket key before submitting
+  its event.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: ordering-api
+    relation: READS_FROM
+    target: redis
+expected_delta:
+  added_relations:
+  - source: ordering-api
+    relation: READS_FROM
+    target: redis
+  removed_relations: []
+expected_violated_contracts:
+- ES-C007

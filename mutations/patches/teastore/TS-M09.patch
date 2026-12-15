@@ -1,0 +1,12 @@
+diff --git a/examples/docker/docker-compose_default.yaml b/examples/docker/docker-compose_default.yaml
+--- a/examples/docker/docker-compose_default.yaml
++++ b/examples/docker/docker-compose_default.yaml
+@@ -28,6 +28,8 @@
+       REGISTRY_HOST: "registry"
+   image:
+     image: descartesresearch/teastore-image
++    ports:
++      - "127.0.0.1::8080"
+     expose:
+       - "8080"
+     environment:

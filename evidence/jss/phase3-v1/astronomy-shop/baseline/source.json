@@ -1,0 +1,161 @@
+{
+  "schema_version": "1.0",
+  "system_id": "astronomy-shop",
+  "variant": "baseline",
+  "observations": [
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "shipping",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/http/Shipping.gateway.ts",
+          "locator": "line:31;rule:archdrift.typescript.fetch;resolution:CONFIGURATION_BINDING;env:SHIPPING_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "ad",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "grpc",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/rpc/Ad.gateway.ts",
+          "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:AD_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "cart",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "grpc",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/rpc/Cart.gateway.ts",
+          "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:CART_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "checkout",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "grpc",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/rpc/Checkout.gateway.ts",
+          "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:CHECKOUT_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "currency",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "grpc",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/rpc/Currency.gateway.ts",
+          "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:CURRENCY_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "product-catalog",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "grpc",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/rpc/ProductCatalog.gateway.ts",
+          "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:PRODUCT_CATALOG_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "frontend",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "recommendation",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "grpc",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "src/frontend/gateways/rpc/Recommendations.gateway.ts",
+          "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:RECOMMENDATION_ADDR",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    }
+  ]
+}

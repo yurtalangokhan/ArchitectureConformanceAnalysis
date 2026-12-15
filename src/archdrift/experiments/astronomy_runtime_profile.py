@@ -58,9 +58,10 @@ class AstronomyRuntimeProfile(
 
     workload: AstronomyWorkload
 
-    expected_relation: RelationIdentity
-
-    mutant_runtime_expected: bool
+    # Historical annotations only. No execution gate reads these fields.
+    expected_relation: RelationIdentity | None = None
+    mutant_runtime_expected: bool | None = None
+    extra_services: tuple[str, ...] = ()
 
 
 _PROFILES: dict[
@@ -176,6 +177,26 @@ _PROFILES: dict[
         mutant_runtime_expected=True,
     ),
 }
+
+
+for _mid, _service in (
+    ("AS-M07", "frontend"),
+    ("AS-M08", "checkout"),
+    ("AS-M09", "frontend-proxy"),
+    ("AS-M10", "accounting"),
+    ("AS-M11", "recommendation"),
+):
+    _accounting = _service == "accounting"
+    _PROFILES[_mid] = AstronomyRuntimeProfile(
+        mutation_id=_mid,
+        compose_mode=AstronomyComposeMode.FULL if _accounting else AstronomyComposeMode.CORE,
+        build_services=(_service,),
+        workload=AstronomyWorkload.CHECKOUT,
+        extra_services={
+            "accounting": ("astronomy-db", "accounting"),
+            "frontend-proxy": ("frontend-proxy",),
+        }.get(_service, ()),
+    )
 
 
 def astronomy_runtime_profiles(

@@ -1,0 +1,26 @@
+diff --git a/services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/rest/RecommendEndpoint.java b/services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/rest/RecommendEndpoint.java
+--- a/services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/rest/RecommendEndpoint.java
++++ b/services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/rest/RecommendEndpoint.java
+@@ -56,6 +56,22 @@
+ 	 */
+ 	@POST
+ 	public Response recommend(List<OrderItem> currentItems, @QueryParam("uid") final Long uid) {
++		java.net.HttpURLConnection images = null;
++		try {
++			java.net.URL url = new java.net.URL("http://image:8080/tools.descartes.teastore.image/rest/image/finished");
++			images = (java.net.HttpURLConnection) url.openConnection();
++			images.setConnectTimeout(1000);
++			images.setReadTimeout(1000);
++			if (images.getResponseCode() != 200) {
++				System.err.println("Product images unavailable for recommendations");
++			}
++		} catch (java.io.IOException unavailable) {
++			System.err.println("Image service unreachable");
++		} finally {
++			if (images != null) {
++				images.disconnect();
++			}
++		}
+ 		List<Long> recommended = RecommenderSelector.getInstance().recommendProducts(uid, currentItems);
+ 		return Response.ok().entity(recommended).build();
+ 	}

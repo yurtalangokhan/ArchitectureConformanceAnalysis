@@ -1,0 +1,50 @@
+schema_version: '1.0'
+system_id: eshop
+contracts:
+- id: ES-C006
+  type: REQUIRED_RELATION
+  source: webhooksclient
+  relation: CALLS
+  target: webhooks-api
+  description: Remove the discovery reference required by the webhook client without deleting either project.
+- id: ES-C007
+  type: RESOURCE_OWNERSHIP
+  owner: basket-api
+  resource: redis
+  relations:
+  - READS_FROM
+  - WRITES_TO
+  description: Only Basket API owns the basket store. Ordering now checks the cached basket key before submitting
+    its event.
+- id: ES-C008
+  type: MEDIATION
+  source: webapp
+  mediator: basket-api
+  target: redis
+  source_to_mediator_relation: CALLS
+  mediator_to_target_relation: READS_FROM
+  forbid_direct: true
+  direct_relation: READS_FROM
+  description: Bypass Basket API from the storefront while keeping the gRPC path. This also breaches basket
+    ownership.
+- id: ES-C009
+  type: EXPOSURE
+  subject: catalog-api
+  allowed_targets:
+  - mobile-bff
+  require_exposure: false
+  description: Publish Catalog HTTP endpoints outside the intended mobile proxy path.
+- id: ES-C010
+  type: COMMUNICATION_MODE
+  source: order-processor
+  target: eventbus
+  allowed_relations:
+  - PUBLISHES_TO
+  description: A grace-period event producer begins consuming stock confirmations for a secondary audit.
+- id: ES-C011
+  type: FORBIDDEN_RELATION
+  source: webhooks-api
+  relation: CALLS
+  target: catalog-api
+  description: Couple webhook delivery to the product catalogue through direct service discovery instead of
+    relying only on events.

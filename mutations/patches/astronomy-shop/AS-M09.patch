@@ -1,0 +1,40 @@
+diff --git a/compose.yaml b/compose.yaml
+--- a/compose.yaml
++++ b/compose.yaml
+@@ -337,6 +337,7 @@
+     environment:
+       - FRONTEND_PORT
+       - FRONTEND_HOST
++      - QUOTE_PORT
+       - LOCUST_WEB_HOST
+       - LOCUST_WEB_PORT
+       - GRAFANA_PORT
+diff --git a/src/frontend-proxy/envoy.tmpl.yaml b/src/frontend-proxy/envoy.tmpl.yaml
+--- a/src/frontend-proxy/envoy.tmpl.yaml
++++ b/src/frontend-proxy/envoy.tmpl.yaml
+@@ -36,6 +36,8 @@
+                       domains:
+                         - "*"
+                       routes:
++                        - match: { prefix: "/quotes/" }
++                          route: { cluster: quote, prefix_rewrite: "/" }
+                         - match: { path: "/loadgen" }
+                           redirect: { path_redirect: "/loadgen/" }
+                         - match: { prefix: "/loadgen/" }
+@@ -162,6 +164,16 @@
+                             value:
+                               string_value: "%ROUTE_NAME%"
+   clusters:
++    - name: quote
++      type: STRICT_DNS
++      connect_timeout: 2s
++      load_assignment:
++        cluster_name: quote
++        endpoints:
++          - lb_endpoints:
++              - endpoint:
++                  address:
++                    socket_address: { address: quote, port_value: ${QUOTE_PORT} }
+     - name: opentelemetry_collector_grpc
+       type: STRICT_DNS
+       lb_policy: ROUND_ROBIN

@@ -10,7 +10,7 @@ from archdrift.experiments.subjects import (
     load_subject_lock,
 )
 from archdrift.model.mutation_implementation import (
-    load_mutation_implementation_manifest,
+    load_corpus_manifest,
 )
 
 
@@ -63,9 +63,7 @@ def main() -> int:
 
     subject_lock = load_subject_lock(project_root / "cases" / "subjects.lock.yaml")
 
-    implementation_manifest = load_mutation_implementation_manifest(
-        project_root / "mutations" / "implementation-manifest.yaml"
-    )
+    implementation_manifest = load_corpus_manifest(project_root)
 
     expected = frozenset(args.expect) if args.expect else None
 

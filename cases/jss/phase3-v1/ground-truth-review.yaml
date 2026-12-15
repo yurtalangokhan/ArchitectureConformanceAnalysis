@@ -1,0 +1,246 @@
+version: phase3-v1
+cases:
+  AS-M07:
+    contract: AS-C007
+    intent: DECLARED
+    source_checks:
+    - path: compose.yaml
+      contains: '- AD_ADDR'
+    - path: src/frontend/gateways/rpc/Ad.gateway.ts
+      contains: client.getAds
+    validation: Verify the gateway returns an empty ad list, with no AdServiceClient or frontend AD_ADDR.
+      Check the ad service itself remains defined.
+    unresolved: The ad requirement is a study policy. A successful checkout does not test ad rendering.
+    workload: checkout
+    profile: expanded-v1
+    compose: core
+  AS-M08:
+    contract: AS-C008
+    intent: DECLARED
+    source_checks:
+    - path: compose.yaml
+      contains: '- SHIPPING_ADDR'
+    - path: src/shipping/src/shipping_service/quote.rs
+      contains: env::var("QUOTE_ADDR")
+    - path: src/quote/README.md
+      contains: shipping costs
+    validation: Inspect the checkout environment for QUOTE_ADDR and verify both original bindings survive.
+    unresolved: A configured bypass permits a direct dependency without asserting a request.
+    workload: checkout
+    profile: expanded-v1
+    compose: core
+  AS-M09:
+    contract: AS-C009
+    intent: DECLARED
+    source_checks:
+    - path: src/frontend-proxy/envoy.tmpl.yaml
+      contains: 'cluster: frontend'
+    - path: src/frontend-proxy/Dockerfile
+      contains: envsubst
+    - path: compose.yaml
+      contains: '- ENVOY_PORT'
+    - path: .env
+      contains: 'QUOTE_ADDR=http://quote:'
+    validation: Check route ordering before the catch-all, cluster DNS, forwarded port and proxy environment.
+      In a future isolated run verify the route table.
+    unresolved: Exposure means publication through the named gateway. Existing dynamic host ports are outside
+      that claim.
+    workload: checkout
+    profile: expanded-v1
+    compose: core
+  AS-M10:
+    contract: AS-C010
+    intent: POTENTIAL
+    source_checks:
+    - path: src/accounting/README.md
+      contains: consumes new orders
+    - path: src/accounting/Consumer.cs
+      contains: _consumer.Subscribe(TopicName)
+    - path: compose.full.yaml
+      contains: 'accounting:'
+    validation: Inspect the producer and distinct receipt topic after consumption. Later check broker offsets
+      for accounting-receipts independent of traces.
+    unresolved: Receipt submission depends on consumption and broker policy. The existing consumer can handle
+      duplicate orders.
+    workload: checkout
+    profile: expanded-v1
+    compose: full
+  AS-M11:
+    contract: AS-C011
+    intent: DECLARED
+    source_checks:
+    - path: compose.yaml
+      contains: '- RECOMMENDATION_PORT'
+    - path: .env
+      contains: CURRENCY_ADDR=
+    validation: Compare recommendation environment keys and resolve CURRENCY_ADDR against the pinned currency
+      service.
+    unresolved: The declared coupling is the intervention. No execution of a conversion is assumed.
+    workload: checkout
+    profile: expanded-v1
+    compose: core
+  ES-M06:
+    contract: ES-C006
+    intent: DECLARED
+    source_checks:
+    - path: src/eShop.AppHost/Program.cs
+      contains: .WithReference(webHooksApi)
+    - path: src/WebhookClient/Extensions/Extensions.cs
+      contains: http://webhooks-api
+    validation: Inspect the client resource for the missing WithReference and the unchanged HTTP registration.
+    unresolved: A source client still exists. The checkout workload does not establish webhook reachability.
+    workload: CheckoutTest.spec.ts
+    profile: expanded-v1
+  ES-M07:
+    contract: ES-C007
+    intent: POTENTIAL
+    source_checks:
+    - path: src/eShop.AppHost/Program.cs
+      contains: redis.WithParentRelationship(basketApi)
+    - path: src/Basket.API/Repositories/RedisBasketRepository.cs
+      contains: /basket/
+    - path: src/Ordering.API/Application/Commands/CreateOrderCommandHandler.cs
+      contains: OrderStartedIntegrationEvent
+    validation: Check the Ordering Redis client registration, project dependency and KeyExistsAsync on the
+      buyer key. In a future checkout inspect Redis command statistics.
+    unresolved: Key existence is a read. Aggregate command counts alone do not identify a caller.
+    workload: CheckoutTest.spec.ts
+    profile: expanded-v1
+  ES-M08:
+    contract: ES-C008
+    intent: POTENTIAL
+    source_checks:
+    - path: src/WebApp/Extensions/Extensions.cs
+      contains: http://basket-api
+    - path: src/WebApp/Services/BasketState.cs
+      contains: FetchBasketItemsAsync
+    - path: src/Basket.API/Repositories/RedisBasketRepository.cs
+      contains: StringGetLeaseAsync
+    - path: src/eShop.AppHost/Program.cs
+      contains: .WithReference(redis)
+    validation: Check that CheckoutAsync reads the buyer key directly and retains FetchBasketItemsAsync. Verify
+      both Redis and Basket API resource bindings.
+    unresolved: Both ownership and mediation are expected to fail. An observed RPC cannot exclude a bypass.
+    workload: CheckoutTest.spec.ts
+    profile: expanded-v1
+  ES-M09:
+    contract: ES-C009
+    intent: DECLARED
+    source_checks:
+    - path: src/eShop.AppHost/Program.cs
+      contains: ConfigureMobileBffRoutes(catalogApi
+    - path: src/eShop.AppHost/Program.cs
+      contains: var catalogApi =
+    validation: Compare the catalog project endpoint annotations with the YARP project. Check the added external
+      HTTP declaration belongs to catalog only.
+    unresolved: Aspire publication intent does not establish Internet reachability in local development.
+    workload: CheckoutTest.spec.ts
+    profile: expanded-v1
+  ES-M10:
+    contract: ES-C010
+    intent: POTENTIAL
+    source_checks:
+    - path: src/OrderProcessor/Services/GracePeriodManagerService.cs
+      contains: eventBus.PublishAsync
+    - path: src/OrderProcessor/Extensions/Extensions.cs
+      contains: AddRabbitMqEventBus
+    - path: src/PaymentProcessor/Program.cs
+      contains: AddSubscription<OrderStatusChangedToStockConfirmedIntegrationEvent
+    validation: Inspect registration, handler and JSON type. Later verify the OrderProcessor queue binding
+      and stock audit log during checkout.
+    unresolved: The subscription is the change. Event delivery depends on checkout and stock processing.
+    workload: CheckoutTest.spec.ts
+    profile: expanded-v1
+  ES-M11:
+    contract: ES-C011
+    intent: DECLARED
+    source_checks:
+    - path: src/eShop.AppHost/Program.cs
+      contains: var webHooksApi =
+    - path: src/eShop.AppHost/Program.cs
+      contains: var catalogApi =
+    validation: Verify the Webhooks project gains catalogApi as a reference while retaining rabbitMq and webhooksDb.
+    unresolved: The reference makes an address available and says nothing about HTTP execution.
+    workload: CheckoutTest.spec.ts
+    profile: expanded-v1
+  TS-M06:
+    contract: TS-C006
+    intent: DECLARED
+    source_checks:
+    - path: examples/docker/docker-compose_default.yaml
+      contains: 'HOST_NAME: "image"'
+    - path: utilities/tools.descartes.teastore.dockerbase/Dockerfile
+      contains: ENV REGISTRY_HOST 127.0.0.1
+    - path: utilities/tools.descartes.teastore.dockerbase/start.sh
+      contains: REGISTRY_HOST
+    validation: Check only image loses REGISTRY_HOST. Inspect the effective registry URL separately. Record
+      any resulting product-page failure as a workload failure.
+    unresolved: Fallback discovery or degraded UI behavior must be checked in a future run.
+    workload: login, product 7, recommend, profile
+    profile: expanded-v1
+  TS-M07:
+    contract: TS-C007
+    intent: POTENTIAL
+    source_checks:
+    - path: examples/docker/docker-compose_default.yaml
+      contains: 'DB_HOST: "db"'
+    - path: services/tools.descartes.teastore.persistence/src/main/resources/META-INF/persistence.xml
+      contains: jdbc:mysql
+    - path: utilities/tools.descartes.teastore.dockerbase/Dockerfile
+      contains: mysql-connector
+    - path: utilities/tools.descartes.teastore.database/setupData.sql
+      contains: CREATE TABLE `PERSISTENCEUSER`
+    - path: services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java
+      contains: Service.PERSISTENCE
+    validation: Review the JDBC endpoint, login branch and aggregate SQL against the fixture schema. Later
+      inspect the database statement log.
+    unresolved: The existing demo database identity is confined to local seed data. SQL success has not been
+      tested.
+    workload: login, product 7, recommend, profile
+    profile: expanded-v1
+  TS-M08:
+    contract: TS-C008
+    intent: POTENTIAL
+    source_checks:
+    - path: services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java
+      contains: Service.PERSISTENCE
+    - path: services/tools.descartes.teastore.persistence/src/main/resources/META-INF/persistence.xml
+      contains: jdbc:mysql
+    - path: utilities/tools.descartes.teastore.database/setupData.sql
+      contains: PERSISTENCEPRODUCT
+    - path: services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/rest/ImageProviderEndpoint.java
+      contains: getProductImages
+    validation: Verify the direct product count query, image DB_HOST and retained persistence access. Later
+      exercise product images and check database statements.
+    unresolved: The two mediated legs describe structural access across the service, not a shared causal request.
+    workload: login, product 7, recommend, profile
+    profile: expanded-v1
+  TS-M09:
+    contract: TS-C009
+    intent: DECLARED
+    source_checks:
+    - path: examples/docker/docker-compose_default.yaml
+      contains: 'image: descartesresearch/teastore-image'
+    - path: services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java
+      contains: LoadBalancedImageOperations
+    validation: Inspect the image ports section separately from expose. Verify the effective runtime override
+      preserves loopback-only publication.
+    unresolved: Loopback exposure is host access only. Existing harness publications for other services are
+      excluded.
+    workload: login, product 7, recommend, profile
+    profile: expanded-v1
+  TS-M10:
+    contract: TS-C010
+    intent: POTENTIAL
+    source_checks:
+    - path: services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/rest/RecommendEndpoint.java
+      contains: recommendProducts
+    - path: services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/rest/ImageProviderEndpoint.java
+      contains: '@Path("finished")'
+    - path: examples/docker/docker-compose_default.yaml
+      contains: 'HOST_NAME: "image"'
+    validation: Inspect the GET destination and finite timeouts. Later correlate the recommendation request
+      with the image access log.
+    unresolved: A connection attempt need not produce a successful image response.
+    workload: login, product 7, recommend, profile
+    profile: expanded-v1

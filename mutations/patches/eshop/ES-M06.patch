@@ -1,0 +1,11 @@
+diff --git a/src/eShop.AppHost/Program.cs b/src/eShop.AppHost/Program.cs
+--- a/src/eShop.AppHost/Program.cs
++++ b/src/eShop.AppHost/Program.cs
+@@ -64,7 +64,6 @@
+ 
+ // Apps
+ var webhooksClient = builder.AddProject<Projects.WebhookClient>("webhooksclient", launchProfileName)
+-    .WithReference(webHooksApi)
+     .WithEnvironment("IdentityUrl", identityEndpoint);
+ 
+ var webApp = builder.AddProject<Projects.WebApp>("webapp", launchProfileName)

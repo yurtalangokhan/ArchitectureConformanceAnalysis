@@ -1,0 +1,32 @@
+diff --git a/src/OrderProcessor/Extensions/Extensions.cs b/src/OrderProcessor/Extensions/Extensions.cs
+--- a/src/OrderProcessor/Extensions/Extensions.cs
++++ b/src/OrderProcessor/Extensions/Extensions.cs
+@@ -8,6 +8,7 @@
+     public static void AddApplicationServices(this IHostApplicationBuilder builder)
+     {
+         builder.AddRabbitMqEventBus("eventbus")
++               .AddSubscription<OrderStatusChangedToStockConfirmedIntegrationEvent, StockAuditHandler>()
+                .ConfigureJsonOptions(options => options.TypeInfoResolverChain.Add(IntegrationEventContext.Default));
+ 
+         builder.AddNpgsqlDataSource("orderingdb");
+@@ -20,6 +21,20 @@
+     }
+ }
+ 
++public record OrderStatusChangedToStockConfirmedIntegrationEvent(int OrderId)
++    : eShop.EventBus.Events.IntegrationEvent;
++
++public class StockAuditHandler(ILogger<StockAuditHandler> logger)
++    : eShop.EventBus.Abstractions.IIntegrationEventHandler<OrderStatusChangedToStockConfirmedIntegrationEvent>
++{
++    public Task Handle(OrderStatusChangedToStockConfirmedIntegrationEvent message)
++    {
++        logger.LogInformation("Stock confirmed for order {OrderId}", message.OrderId);
++        return Task.CompletedTask;
++    }
++}
++
++[JsonSerializable(typeof(OrderStatusChangedToStockConfirmedIntegrationEvent))]
+ [JsonSerializable(typeof(GracePeriodConfirmedIntegrationEvent))]
+ partial class IntegrationEventContext : JsonSerializerContext
+ {

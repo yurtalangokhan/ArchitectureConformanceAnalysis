@@ -4,6 +4,27 @@ ArchitectureDrift is a Python research prototype for **multi-evidence architectu
 
 The [JSS Phase 1 report](results/jss/phase1-v1/empirical-validity-report.md) reanalyses the original 16 mutations in Astronomy Shop, eShop and TeaStore. Fused evidence shows 13 newly observed oracle matches. Six have a confirmed new declaration within the acquisition profile. The remaining seven depend on observations from finite runtime traces. The [historical ICSA results](results/real-experiments/master/) retain their original pooled evidence and metrics.
 
+## JSS Phase 3
+
+The [versioned roster](results/jss/phase3-v1/corpus.csv) links 32 specifications to patches and pinned subjects. The [offline ablation report](results/jss/phase3-v1/ablations.md) scores the 16 historical pairs. The [16 new designs](mutations/jss/phase3-v1/implementation-manifest.yaml) have separate reference graphs and contracts. Their [review records](cases/jss/phase3-v1/ground-truth-review.yaml) identify the intended claim, source locations, proposed validation and remaining uncertainty. No execution outcome is assigned to these designs.
+
+Run the offline analysis with the project installed. It reads the frozen Phase 1 inputs and [expanded source snapshots](evidence/jss/phase3-v1/). It needs no subject checkout, scanner or runtime.
+
+```powershell
+.\.venv\Scripts\python.exe tools/run_jss_phase3.py
+Get-Content results/jss/phase3-v1/ablations.md -Encoding utf8
+```
+
+With all three clean pinned checkouts under `subjects/`, add `--verify-checkouts` to check the commits, source anchors and applicability of all 32 patches. These checks cannot establish a successful build, workload or intervention. For optional offline source reacquisition, run `python tools/acquire_jss_phase3.py` with Git, Docker Compose config and Semgrep 1.178.0 on PATH. It uses temporary local clones, applies only historical patches there and compares existing snapshots byte for byte. It starts no containers. Changes to [locked specifications](cases/jss/phase3-v1/specifications.lock.json) require a separate version.
+
+### What the source comparison measures
+
+The [original profile](cases/real-evidence.yaml) has no TeaStore source roots. The [expanded profile](cases/jss/phase3-v1/expanded-v1.yaml) adds Java scanning and broadens the Astronomy Shop and eShop source roots. Only source observations change between profiles. A source target can depend on a configuration binding during resolution. Selecting source evidence alone filters the resulting support records and does not imply that resolution was independent of configuration.
+
+The [paired results](results/jss/phase3-v1/ablations.csv) retain all seven nonempty evidence combinations for each profile. Missing inputs exclude the affected view from scoring. On the 11 common pairs, both profiles matched 9 with all three inputs. On the 16 pairs with expanded source evidence, Deployment plus Runtime and the three-input view both matched 13. Six matches had a confirmed new declaration within the compared descriptors. The [contract comparison](results/jss/phase3-v1/comparison.csv) uses available mutant contract instances as its denominator and preserves unknown verdicts.
+
+The expanded profile still misses all three gated M04 changes. The [.NET rule](rules/semgrep/packs/dotnet-http.yaml) looks for typed HTTP client registrations. [AS-M04](mutations/patches/astronomy-shop/AS-M04.patch) creates a gRPC channel and [ES-M04](mutations/patches/eshop/ES-M04.patch) initializes a client directly. [TS-M04](mutations/patches/teastore/TS-M04.patch) passes a named constant to the URL constructor, outside the [Java rule's](rules/semgrep/packs/java-http.yaml) literal URL pattern. A separate [AS-M02 finding](evidence/jss/phase3-v1/astronomy-shop/AS-M02/acquisition.json) has an unresolved target expression. It supplies no source edge. Its deployment declaration remains visible.
+
 ## JSS Phase 2
 
 The [offline comparison](results/jss/phase2-v1/comparison.md) evaluates Naive Union and evidence-completeness-aware conformance (ECAC) on the same 16 frozen pairs. The [decision rules and metrics](docs/research/evidence-completeness.md) explain when missing evidence leaves a claim unknown and which historical labels can be scored.
@@ -129,10 +150,10 @@ For authorized future acquisitions, acquire and verify the locked sources, then 
 ```sh
 python tools/acquire_subjects.py acquire
 python tools/acquire_subjects.py verify
-python tools/prepare_mutant.py --mutation ES-M01
+python tools/prepare_mutant.py --mutation ES-M06
 ```
 
-The system runners require additional local tooling and inputs. Use their `--help` output for arguments and the case profiles for deployment and source-static settings. Fresh captures, builds, and worktrees are local outputs under paths such as `results/runtime/`, `subjects/`, and `workspaces/`. [Astronomy Shop runner](tools/run_astronomy_runtime.py) · [eShop runner](tools/run_eshop_runtime_smoke.py) · [TeaStore runner](tools/run_teastore_runtime.py) · [Evidence profiles](cases/real-evidence.yaml)
+The system runners accept fresh executions only for the JSS extension. They validate the workload and capture before writing separate detector diagnostics. A missed relation is retained, including when a removal cannot be inferred from a finite trace. Use each runner's `--help` output for additional local tooling and inputs. Fresh captures, builds, and worktrees are local outputs under paths such as `results/runtime/`, `subjects/`, and `workspaces/`. [Astronomy Shop runner](tools/run_astronomy_runtime.py) · [eShop runner](tools/run_eshop_runtime_smoke.py) · [TeaStore runner](tools/run_teastore_runtime.py) · [Evidence profiles](cases/jss/phase3-v1/expanded-v1.yaml)
 
 ## Repository layout
 

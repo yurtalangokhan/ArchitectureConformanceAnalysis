@@ -1,0 +1,11 @@
+diff --git a/examples/docker/docker-compose_default.yaml b/examples/docker/docker-compose_default.yaml
+--- a/examples/docker/docker-compose_default.yaml
++++ b/examples/docker/docker-compose_default.yaml
+@@ -32,7 +32,6 @@
+       - "8080"
+     environment:
+       HOST_NAME: "image"
+-      REGISTRY_HOST: "registry"
+   recommender:
+     image: descartesresearch/teastore-recommender
+     expose:

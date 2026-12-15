@@ -1,0 +1,11 @@
+diff --git a/src/eShop.AppHost/Program.cs b/src/eShop.AppHost/Program.cs
+--- a/src/eShop.AppHost/Program.cs
++++ b/src/eShop.AppHost/Program.cs
+@@ -36,6 +36,7 @@
+ 
+ var catalogApi = builder.AddProject<Projects.Catalog_API>("catalog-api")
+     .WithReference(rabbitMq).WaitFor(rabbitMq)
++    .WithExternalHttpEndpoints()
+     .WithReference(catalogDb);
+ 
+ var orderingApi = builder.AddProject<Projects.Ordering_API>("ordering-api")
