@@ -1,0 +1,29 @@
+version: phase4-v1
+specifications: cases/jss/phase3-v1/specifications.lock.json
+selection: Before any new runtime capture or detector inspection. Each selection exercises a different intervention mechanism.
+repetitions:
+  AS-M08: Checkout endpoint configuration in the core profile
+  ES-M08: Direct basket access in the authenticated checkout path
+  TS-M10: A service request in recommendation handling
+total_per_selected_case: 3
+variation: TS-M10 run 3 adds a second product 7 request before recommendation to test repeated page access in the same session. The required four steps remain unchanged. Acquire a matching baseline for this variation.
+profiles:
+  tea: [TS-M06, TS-M07, TS-M08, TS-M09, TS-M10]
+  shop: [ES-M06, ES-M07, ES-M08, ES-M09, ES-M10, ES-M11]
+  core: [AS-M07, AS-M08, AS-M11]
+  proxy: [AS-M09]
+  full: [AS-M10]
+historical_baselines:
+  astronomy-shop: Preparation records lack capture hashes and independent workload completion. Proxy and accounting deployment scope also differs.
+  eshop: The old checkout record lacks a verified sampling and activation configuration and immutable deployment image identities.
+  teastore: WAR and agent hashes can be checked. Historical deployment image IDs and the collector configuration fingerprint are missing. The second product request is a distinct workload.
+controls: Add a comment only to each unmodified deployment descriptor. Compare the resulting non-runtime observations separately.
+negative_controls: Require an independently verified positive binding for the corresponding required declaration at the pinned baseline. No negative runtime labels from missing spans.
+retry_policy: >
+  Retain every attempt. Retry only infrastructure, build environment, startup, workload or
+  capture failures after diagnosis. Never retry a valid execution for its observations.
+  Do not change a frozen patch, target, workload success condition or detector to obtain acceptance.
+time_limits_seconds:
+  command: 600
+  runtime: 1500
+  cleanup: 120

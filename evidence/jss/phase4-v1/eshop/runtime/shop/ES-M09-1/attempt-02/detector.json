@@ -1,0 +1,51 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "catalog-api",
+        "EXPOSES_TO",
+        "external-http"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "basket-api",
+      "CALLS",
+      "identity-api"
+    ],
+    [
+      "ordering-api",
+      "CALLS",
+      "identity-api"
+    ],
+    [
+      "ordering-api",
+      "PUBLISHES_TO",
+      "eventbus"
+    ],
+    [
+      "webapp",
+      "CALLS",
+      "basket-api"
+    ],
+    [
+      "webapp",
+      "CALLS",
+      "catalog-api"
+    ],
+    [
+      "webapp",
+      "CALLS",
+      "identity-api"
+    ],
+    [
+      "webapp",
+      "CALLS",
+      "ordering-api"
+    ]
+  ],
+  "trace_sha256": "df8f9b2155bc0a17a8f1d61e3e8f5d22e01e2a0b676ecb426c1b83a03fb6a1e3"
+}

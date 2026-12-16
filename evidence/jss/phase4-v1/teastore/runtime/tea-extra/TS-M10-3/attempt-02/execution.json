@@ -1,0 +1,48 @@
+{
+  "baseline_commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+  "system_id": "teastore",
+  "mutation_id": "TS-M10",
+  "variant": "mutant",
+  "patch_sha256": "7bb487d11edda76ec30f3e5390b2a8f2e560bb363753e7dabc1a220fa0426357",
+  "trace_sha256": "28e36011e84bdc149716443a36d8987e75f2503102f6e7921bf0f224d26dd86c",
+  "compose_sha256": "a99a300d0df0a6817d4d412e8d2ba21ab848e7fe827ace6c1a1443eff4317590",
+  "inputs_sha256": {
+    "registry": "6f96fdea931241d4730272e038fbf3570e97fa5096e62dd12ebfe5472c30ba96",
+    "persistence": "99c0c75b0c8eb7e7d91522eec1d595874fc7c84cfbeaa35819813b10f45d6ad4",
+    "auth": "8783b4c1826a2e22c306a0d8a2876cfe9bedee9f8a858c8aa2c37c4a0855449a",
+    "image": "5efda8ac2161da5191c18b3b1207941826ffe288c94e8c05b0ec9b5a93d0def2",
+    "recommender": "ab3ba30ab3f5e66106dff5123671e8360ead7af5d19fd7d51ae6f807b7b85b1a",
+    "webui": "cca627fe4fae4c85f4c9265bea53c66980ec77f575266be790593ec37b951a3b",
+    "javaagent": "da44154cea128257779c8a782b9651fd7c0c6aa177cd3810f9a867ac8509555d",
+    "startup_script": "1e4d0fffe69e4777ac530c5363284428c3b6faa9706325ff49e22e57280abc89",
+    "seed_data": "80599eef3375bba008bb4fef64a6d94a5c135afa25c59ca9ce6c27c2fe51c9f6"
+  },
+  "workload": [
+    {
+      "action": "login",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/"
+    },
+    {
+      "action": "product",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/product"
+    },
+    {
+      "action": "product",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/product"
+    },
+    {
+      "action": "recommend",
+      "status": 200,
+      "path": "/tools.descartes.teastore.recommender/rest/recommend"
+    },
+    {
+      "action": "profile",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/profile"
+    }
+  ],
+  "execution_valid": true
+}

@@ -19,6 +19,7 @@
 /mutations/jss/** text eol=lf
 /cases/jss/** text eol=lf
 /evidence/jss/** text eol=lf
+/evidence/jss/phase4-v1/*/runtime/** -text
 /results/jss/** text eol=lf
 /results/real-experiments/master/suite-manifest.json text eol=crlf
 /results/real-experiments/master/suite-summary.csv text eol=crlf

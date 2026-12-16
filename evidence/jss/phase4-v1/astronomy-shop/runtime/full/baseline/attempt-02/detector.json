@@ -1,0 +1,71 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "accounting",
+        "PUBLISHES_TO",
+        "kafka"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "checkout",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "currency"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "email"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "payment"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "shipping"
+    ],
+    [
+      "checkout",
+      "PUBLISHES_TO",
+      "kafka"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "checkout"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "shipping",
+      "CALLS",
+      "quote"
+    ]
+  ],
+  "trace_sha256": "2ec0dd279dc4369b8f4486ed2a7534aab7fde9bc751a5481feda4980bb9bf1c8"
+}

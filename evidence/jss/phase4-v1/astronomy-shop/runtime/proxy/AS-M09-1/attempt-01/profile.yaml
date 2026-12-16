@@ -1,0 +1,9 @@
+services:
+  checkout:
+    image: ghcr.io/open-telemetry/demo@sha256:d4448ff541290fc57cca71d4bfd35d522959edf62a8bb55158467583f9fad4e2
+  frontend-proxy:
+    ports: !override
+      - "127.0.0.1:8080:8080"
+      - "127.0.0.1:10000:10000"
+    volumes:
+      - "E:/Repositories/PythonProjects/ArchitectureDrift/workspaces/mutants/astronomy-shop/AS-M09/src/frontend-proxy/envoy.tmpl.yaml:/home/envoy/envoy.tmpl.yaml:ro"

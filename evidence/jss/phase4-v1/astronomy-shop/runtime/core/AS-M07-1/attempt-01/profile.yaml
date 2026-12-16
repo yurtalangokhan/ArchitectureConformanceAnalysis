@@ -1,0 +1,5 @@
+services:
+  checkout:
+    image: ghcr.io/open-telemetry/demo@sha256:d4448ff541290fc57cca71d4bfd35d522959edf62a8bb55158467583f9fad4e2
+  frontend:
+    image: archdrift-phase4-frontend:as-m07

@@ -70,6 +70,8 @@ def parse_args() -> argparse.Namespace:
     parser.add_argument("--variant", choices=("baseline", "mutant"), default="baseline")
     parser.add_argument("--mutation", required=True)
     parser.add_argument("--no-build", action="store_true")
+    parser.add_argument("--capture-dir", type=Path)
+    parser.add_argument("--baseline-dir", type=Path)
 
     return parser.parse_args()
 
@@ -102,6 +104,7 @@ def run_command(
         errors="replace",
         capture_output=capture_output,
         check=False,
+        timeout=120 if "stop" in command else 600,
     )
 
     if check and result.returncode != 0:
@@ -336,8 +339,43 @@ def write_execution_record(
     write_detector_outcome(root, output / "traces.otlp.json", SYSTEM_ID, mutation)
 
 
+def capture_deployment(
+    apphost: Path, workspace: Path, output: Path, environment: Mapping[str, str], mutation: str,
+) -> None:
+    """Record post-checkout state separately from detector and workload acceptance."""
+    try:
+        result = run_command(
+            ["aspire", "describe", "--apphost", str(apphost), "--format", "Json",
+             "--non-interactive"], cwd=workspace, environment=environment, capture_output=True,
+        )
+        resources = json.loads(result.stdout)["resources"]
+        state = {item["displayName"]: item["state"] for item in resources}
+        (output / "states.json").write_text(json.dumps(state, sort_keys=True), encoding="utf-8")
+        if mutation == "ES-M10":
+            item = next(i for i in resources if i["displayName"] == "eventbus")
+            identity = item["properties"]["container.id"]
+            if re.fullmatch("[0-9a-f]{64}", identity):
+                bindings = subprocess.run(
+                    ["docker", "exec", identity, "rabbitmqctl", "list_bindings",
+                     "source_name", "destination_name", "routing_key"],
+                    timeout=45, capture_output=True, check=False,
+                )
+                (output / "bindings.txt").write_bytes(bindings.stdout + bindings.stderr)
+            capture_json(
+                command=["aspire", "otel", "logs", "order-processor", "--apphost",
+                         str(apphost), "--limit", "300", "--format", "Json", "--non-interactive"],
+                destination=output / "order-processor.json", cwd=workspace, environment=environment,
+            )
+    except (OSError, ValueError, KeyError, StopIteration, EShopRuntimeSmokeError,
+            subprocess.TimeoutExpired) as error:
+        print(f"[WARN] Supplemental service diagnostics unavailable: {type(error).__name__}")
+
+
 def main() -> int:
     args = parse_args()
+    if args.capture_dir:
+        from execute_jss_phase4 import wait_for_slot
+        wait_for_slot(args.capture_dir)
 
     root = args.project_root.resolve()
 
@@ -346,8 +384,21 @@ def main() -> int:
     scenario = "CheckoutTest.spec.ts"
     output_root = root / "results" / "runtime" / "smoke" / SYSTEM_ID / mutation
     workspace = root / "subjects" / SYSTEM_ID
+    dependencies = workspace / "node_modules"
+    if args.capture_dir and args.variant == "baseline":
+        # A separate AppHost path prevents reactivation of old persistent containers.
+        workspace = root / "workspaces/phase4/eshop-baseline"
+        if not workspace.exists():
+            workspace.parent.mkdir(exist_ok=True, parents=True)
+            run_command(["git", "clone", "--local", "--no-checkout",
+                         str(root / "subjects/eshop"), str(workspace)], cwd=root,
+                        environment=os.environ)
+            run_command(["git", "checkout", "--detach", BASELINE_COMMIT], cwd=workspace,
+                        environment=os.environ)
     if args.variant == "mutant":
-        verify_completed(root, output_root / "baseline", mutation, "baseline", scenario)
+        shared = args.baseline_dir or output_root / "baseline"
+        verify_completed(root, shared, "ES-M06" if args.baseline_dir else mutation,
+                         "baseline", scenario)
         workspace = root / "workspaces" / "mutants" / SYSTEM_ID / mutation
 
     if not workspace.is_dir():
@@ -371,7 +422,7 @@ def main() -> int:
 
     verify_workspace(root, workspace, variant=args.variant, mutation=mutation)
 
-    output_directory = output_root / args.variant
+    output_directory = args.capture_dir or output_root / args.variant
 
     output_directory.mkdir(
         parents=True,
@@ -415,6 +466,7 @@ def main() -> int:
     )
     # Catalog.API otherwise regenerates tracked OpenAPI documents during build.
     environment["OpenApiGenerateDocuments"] = "false"
+    environment["NODE_PATH"] = str(dependencies)
     environment.pop("ARCHDRIFT_ES_M04_TRIGGER", None)
 
     # Force the eShop AppHost to select HTTP launch profiles.
@@ -444,12 +496,7 @@ def main() -> int:
         for executable in ("aspire", "dotnet", "node")
     }
 
-    playwright_package = (
-        workspace
-        / "node_modules"
-        / "@playwright"
-        / "test"
-    )
+    playwright_package = dependencies / "@playwright" / "test"
 
     if not playwright_package.exists():
         raise EShopRuntimeSmokeError(
@@ -461,6 +508,10 @@ def main() -> int:
         cwd=workspace, environment=environment, capture_output=True,
     ).stdout.strip()
 
+    before_ids = set(run_command(
+        ["docker", "ps", "-aq", "--no-trunc"], cwd=workspace,
+        environment=environment, capture_output=True,
+    ).stdout.splitlines())
     # Never interactively select another AppHost.
     # Stop only this exact eShop AppHost if a previous execution
     # was left running.
@@ -690,6 +741,8 @@ def main() -> int:
             cwd=workspace,
             environment=environment,
         )
+        if args.capture_dir:
+            capture_deployment(apphost, workspace, output_directory, environment, mutation)
 
     finally:
         stopped = run_command(
@@ -714,10 +767,18 @@ def main() -> int:
                 and re.fullmatch(r"(postgres|eventbus)-[0-9a-f]{8}", item["name"])
             ]
             if persistent:
-                run_command(
-                    ["docker", "container", "stop", *persistent],
-                    cwd=workspace, environment=environment,
-                )
+                for name in persistent:
+                    identity = run_command(
+                        ["docker", "inspect", "--format", "{{.Id}}", name],
+                        cwd=workspace, environment=environment, capture_output=True,
+                    ).stdout.strip()
+                    if args.capture_dir and identity in before_ids:
+                        raise EShopRuntimeSmokeError("Pre-existing persistent resource")
+                    run_command(["docker", "container", "stop", identity],
+                                cwd=workspace, environment=environment)
+                    if args.capture_dir:
+                        run_command(["docker", "container", "rm", "-v", identity],
+                                    cwd=workspace, environment=environment)
 
     trace_path = output_directory / "traces.otlp.json"
     convert_spans(

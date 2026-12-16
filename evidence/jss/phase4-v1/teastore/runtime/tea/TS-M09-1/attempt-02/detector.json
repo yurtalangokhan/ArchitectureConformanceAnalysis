@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "image",
+        "EXPOSES_TO",
+        "loopback-host"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "auth",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "image",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "persistence",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "recommender",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "webui",
+      "CALLS",
+      "registry"
+    ]
+  ],
+  "trace_sha256": "977cf5df056283a3f39cf74d15dee22ac78cafc9ca1cc5cc2080c4b193ceb5bf"
+}

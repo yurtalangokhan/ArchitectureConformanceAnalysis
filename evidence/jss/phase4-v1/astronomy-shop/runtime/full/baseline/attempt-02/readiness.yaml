@@ -1,0 +1,44 @@
+services:
+  email:
+    healthcheck:
+      start_period: 240s
+  astronomy-db:
+    healthcheck:
+      start_period: 240s
+  ad:
+    healthcheck:
+      start_period: 240s
+  payment:
+    healthcheck:
+      start_period: 240s
+      timeout: 20s
+    deploy:
+      resources:
+        limits:
+          memory: 256M
+  recommendation:
+    healthcheck:
+      start_period: 240s
+  product-catalog:
+    healthcheck:
+      start_period: 240s
+      timeout: 20s
+    deploy:
+      resources:
+        limits:
+          memory: 96M
+  checkout:
+    healthcheck:
+      start_period: 240s
+      timeout: 20s
+    deploy:
+      resources:
+        limits:
+          memory: 128M
+  frontend:
+    healthcheck:
+      start_period: 240s
+      timeout: 20s
+  kafka:
+    healthcheck:
+      start_period: 240s

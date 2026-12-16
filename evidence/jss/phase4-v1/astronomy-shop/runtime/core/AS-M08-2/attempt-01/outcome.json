@@ -1,0 +1,14 @@
+{
+  "ended": "2026-12-16T20:50:57.024175+00:00",
+  "hashes": {
+    "detector.json": "28b51005925b679365bf4b70813d221bbbbcf12398c0098ec8caa0fd005a42c6",
+    "execution.json": "cc8800f4d36c24a0313bbbf56e310e00d0710747d05f0eb7fee2250558bd742c",
+    "profile.yaml": "ed333088584ee9d3bf3a14b3ebd4fa050f411ef373879ffed909f46d2c6444e7",
+    "readiness.yaml": "c95db7b41806721a0bedc8276138787219ce5b02d26ec6fe155d5dfd8f00008d",
+    "traces.otlp.json": "a5267644ee0a4d6a0ebbf790b994869d12242561c3e486fb8a55b3b972ce77d0",
+    "traces.otlp.jsonl": "9f3d7a46d75293ed4780e5515517dcebf6a30d3dbf6aa7a72ab6709c47d77049"
+  },
+  "log_sha256": "3d047dbe70b9e010e3520c7f32cc4c1f067b1bb70d18851a8552afbf52e37bea",
+  "reason": null,
+  "valid": true
+}

@@ -1,0 +1,28 @@
+{
+  "diagnostic_failure": "Kafka offsets command exceeded 60 s after workload and deployment checks",
+  "ended": "2026-12-16T19:48:02.307060+00:00",
+  "events_sha256": "cd7b2376c855f8d0e5f5104c0410fb349206a9cdf38f3924c3d89c2ef9510482",
+  "hashes": {
+    "detector.json": "f9c19c3e3fc43545898d1005a0825585edde8f88a4c342ce344de1cfc33cc7b7",
+    "execution.json": "7b7eb1916ebc6449b1d09577a143e6e12ded7a1a02cba6891464d6ce3a180733",
+    "profile.yaml": "ed333088584ee9d3bf3a14b3ebd4fa050f411ef373879ffed909f46d2c6444e7",
+    "readiness.yaml": "51b3f9a4b762936da2cc93c3fc4daba790bbc93ac853fd1675b94e1d11df45c5",
+    "traces.otlp.json": "2ec0dd279dc4369b8f4486ed2a7534aab7fde9bc751a5481feda4980bb9bf1c8",
+    "traces.otlp.jsonl": "9cba8a3e8d8654734ade656da0e87f06cd2787b1e9a15ea8a099420ba0493a5a"
+  },
+  "log_sha256": "68fd017255d0c1f1a244185b2fd62e550a23fe2f635947ca2fb26e8a2747f100",
+  "reason": null,
+  "reviewed": "2026-12-16T19:50:29.389398+00:00",
+  "runner_outcome": {
+    "ended": "2026-12-16T19:48:02.307060+00:00",
+    "hashes": {
+      "profile.yaml": "ed333088584ee9d3bf3a14b3ebd4fa050f411ef373879ffed909f46d2c6444e7",
+      "readiness.yaml": "51b3f9a4b762936da2cc93c3fc4daba790bbc93ac853fd1675b94e1d11df45c5",
+      "traces.otlp.jsonl": "9cba8a3e8d8654734ade656da0e87f06cd2787b1e9a15ea8a099420ba0493a5a"
+    },
+    "log_sha256": "68fd017255d0c1f1a244185b2fd62e550a23fe2f635947ca2fb26e8a2747f100",
+    "reason": "runner exit 1",
+    "valid": false
+  },
+  "valid": true
+}

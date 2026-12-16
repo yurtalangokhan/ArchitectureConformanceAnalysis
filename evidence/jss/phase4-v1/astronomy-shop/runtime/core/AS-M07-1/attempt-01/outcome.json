@@ -1,0 +1,10 @@
+{
+  "ended": "2026-12-16T20:34:20.440249+00:00",
+  "hashes": {
+    "profile.yaml": "05b5b56bca4be151a42c734d5e0d6a5dbf7a2d1808ba9fb89010a1c8741bdaae",
+    "readiness.yaml": "c95db7b41806721a0bedc8276138787219ce5b02d26ec6fe155d5dfd8f00008d"
+  },
+  "log_sha256": "23f08af0e1ce5adbfd288ec1644012e592ad2ebdf187fd60991c87e38fe749d4",
+  "reason": "runner exit 1",
+  "valid": false
+}

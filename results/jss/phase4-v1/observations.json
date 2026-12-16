@@ -1,0 +1,455 @@
+{
+  "AS-M07": {
+    "1": {
+      "expected_additions_not_seen": [],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [
+        {
+          "observed": false,
+          "operation": "REMOVE_RELATION",
+          "relation": [
+            "frontend",
+            "CALLS",
+            "ad"
+          ]
+        }
+      ],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [
+        "frontend CALLS ad"
+      ],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [
+        "frontend CALLS ad"
+      ],
+      "only_in_mutant": []
+    }
+  },
+  "AS-M08": {
+    "1": {
+      "expected_additions_not_seen": [
+        "checkout CALLS quote"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "2": {
+      "expected_additions_not_seen": [
+        "checkout CALLS quote"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "3": {
+      "expected_additions_not_seen": [
+        "checkout CALLS quote"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": [
+        "checkout CALLS quote"
+      ]
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "AS-M09": {
+    "1": {
+      "expected_additions_not_seen": [
+        "frontend-proxy ROUTES_TO quote",
+        "quote EXPOSES_TO public-ingress"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "AS-M10": {
+    "1": {
+      "expected_additions_not_seen": [
+        "accounting PUBLISHES_TO kafka"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "AS-M11": {
+    "1": {
+      "expected_additions_not_seen": [
+        "recommendation CALLS currency"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": [
+        "recommendation CALLS currency"
+      ]
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "ES-M06": {
+    "1": {
+      "expected_additions_not_seen": [],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [
+        {
+          "observed": false,
+          "operation": "REMOVE_RELATION",
+          "relation": [
+            "webhooksclient",
+            "CALLS",
+            "webhooks-api"
+          ]
+        }
+      ],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [
+        "webhooksclient CALLS webhooks-api"
+      ],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "ES-M07": {
+    "1": {
+      "expected_additions_not_seen": [
+        "ordering-api READS_FROM redis"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "ES-M08": {
+    "1": {
+      "expected_additions_not_seen": [
+        "webapp READS_FROM redis"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "2": {
+      "expected_additions_not_seen": [
+        "webapp READS_FROM redis"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "3": {
+      "expected_additions_not_seen": [
+        "webapp READS_FROM redis"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "ES-M09": {
+    "1": {
+      "expected_additions_not_seen": [
+        "catalog-api EXPOSES_TO external-http"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "ES-M10": {
+    "1": {
+      "expected_additions_not_seen": [
+        "order-processor SUBSCRIBES_TO eventbus"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "ES-M11": {
+    "1": {
+      "expected_additions_not_seen": [
+        "webhooks-api CALLS catalog-api"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": [
+        "webhooks-api CALLS catalog-api"
+      ]
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "TS-M06": {
+    "1": {
+      "expected_additions_not_seen": [],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [
+        {
+          "observed": false,
+          "operation": "REMOVE_RELATION",
+          "relation": [
+            "image",
+            "DISCOVERS_VIA",
+            "registry"
+          ]
+        }
+      ],
+      "runtime_only_in_baseline": [
+        "image CALLS registry"
+      ],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [
+        "image DISCOVERS_VIA registry"
+      ],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "TS-M07": {
+    "1": {
+      "expected_additions_not_seen": [
+        "auth READS_FROM database"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": [
+        "auth CALLS db"
+      ]
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "TS-M08": {
+    "1": {
+      "expected_additions_not_seen": [
+        "image READS_FROM database"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": [
+        "image CALLS db"
+      ]
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "TS-M09": {
+    "1": {
+      "expected_additions_not_seen": [
+        "image EXPOSES_TO loopback-host"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  },
+  "TS-M10": {
+    "1": {
+      "expected_additions_not_seen": [],
+      "expected_additions_seen": [
+        "recommender CALLS image"
+      ],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": [
+        "recommender CALLS image"
+      ]
+    },
+    "2": {
+      "expected_additions_not_seen": [],
+      "expected_additions_seen": [
+        "recommender CALLS image"
+      ],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": [
+        "recommender CALLS image"
+      ]
+    },
+    "3": {
+      "expected_additions_not_seen": [],
+      "expected_additions_seen": [
+        "recommender CALLS image"
+      ],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": [
+        "recommender CALLS image"
+      ]
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    }
+  }
+}

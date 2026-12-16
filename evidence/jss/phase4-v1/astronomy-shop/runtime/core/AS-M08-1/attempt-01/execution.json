@@ -1,0 +1,60 @@
+{
+  "applied_diff_sha256": "9dd9338b32a410d084e5180a53fe53ae42b8a54c7e8488ff9d797b5d422535b3",
+  "baseline_commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+  "bindings": {
+    "checkout": {
+      "CURRENCY_ADDR": "currency:7001",
+      "OTEL_SERVICE_NAME": "checkout",
+      "QUOTE_ADDR": "http://quote:8090",
+      "SHIPPING_ADDR": "http://shipping:50050"
+    },
+    "frontend": {
+      "AD_ADDR": "ad:9555",
+      "CURRENCY_ADDR": "currency:7001",
+      "OTEL_SERVICE_NAME": "frontend",
+      "SHIPPING_ADDR": "http://shipping:50050"
+    },
+    "recommendation": {
+      "OTEL_SERVICE_NAME": "recommendation"
+    },
+    "shipping": {
+      "OTEL_SERVICE_NAME": "shipping",
+      "QUOTE_ADDR": "http://quote:8090"
+    }
+  },
+  "collector_sha256": "e4393f11494c362fbcc9dd2846a92309d04f8101a779240e3f69ccb562d1ddaf",
+  "compose": "core",
+  "execution_valid": true,
+  "images": {
+    "ad": "sha256:303575cfff46690111a17f0b66382e2b49430ef5ea5140ed2b78fa91c7201ff0",
+    "astronomy-db": "sha256:a1be1c8380f5c8ca80b4ad72f6be191f8a283e0ecb2e9496b1ee67dc0022d0f1",
+    "cart": "sha256:9f57ca1d1a6b3b95a609a0176d4b4f18940ec502e9b42690eac3d9adbb8e95e1",
+    "checkout": "sha256:ddc5baa8ed48898439b2230dac20a75cef1e947ffb60bc2b2ad64c18e37d83a1",
+    "currency": "sha256:3f9eb55b90d5ce04342359b5d2c7c1769bc5d355ff000b62ca1704bc7b2ee2b6",
+    "email": "sha256:364cf57eaa84e0a5accc1d179a098fcd09e9afe30c20e4e90b74ed5adad829bc",
+    "flagd": "sha256:94df37d449813b1984e2dd6600deaadb533ef8875aee644a8b34ec2b82f778f6",
+    "frontend": "sha256:b2052aa9b6184cfc453030428b3e372691cdf338ad665bbe734c2480d0532034",
+    "image-provider": "sha256:bfa41948f205aa09df609bd8e50a8e206c54813341036d6859e030d879333900",
+    "otel-collector": "sha256:5f92255513d9fcfe89bedd02c1a244717bcde223827465031744d5ffdd8f0b2d",
+    "payment": "sha256:f54d4206ef1201b3973dc7792becb34ee36c8ce913567de14bc7efe477b04af2",
+    "product-catalog": "sha256:7e3b0842fb21985877a10c2e4cc185e32677298914e49a68d77183dfb09f137d",
+    "quote": "sha256:3fa5f7ec69ad29390cb6968b4d5d6b9d3cb431549f28a752b9d61a903159f302",
+    "recommendation": "sha256:f3291e817f3c5471de822c839acc5461fe8080041fdc266edfb6551d43b93040",
+    "shipping": "sha256:928f09ea7f0ffe1447437f1175b2bca0b8a4b12675f8e8a939fa7db5c9741a53",
+    "valkey-cart": "sha256:40ab224f823ae96d9d05adfbb31d7068cbf96708be5d8b2691621b703a02de3d"
+  },
+  "mutation_id": "AS-M08",
+  "otlp_trace_file": "results/runtime/phase4-v1/core/AS-M08-1/attempt-01/raw/traces.otlp.json",
+  "output_directory": "results/runtime/phase4-v1/core/AS-M08-1/attempt-01/raw",
+  "patch_sha256": "dfa611b82768f6eeb429f4b4866f6cb16bc76042bd3eee8222ca86c53db014ff",
+  "raw_trace_sha256": "ca47a29967cf0ca9053e7756ad5b185c227e154e8e1669049c8204a4a7b27f58",
+  "records": 151,
+  "system_id": "astronomy-shop",
+  "trace_sha256": "4825fdc6afe00bf99a4224eee069e07915138ecbb3013748554d32872a209014",
+  "variant": "mutant",
+  "workload": {
+    "passed": true,
+    "scenario": "checkout"
+  },
+  "workspace": "workspaces/mutants/astronomy-shop/AS-M08"
+}

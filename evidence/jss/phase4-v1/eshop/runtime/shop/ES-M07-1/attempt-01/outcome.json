@@ -1,0 +1,17 @@
+{
+  "ended": "2026-12-15T20:01:06.140628+00:00",
+  "hashes": {
+    "aspire-resources.json": "536684f531d91ba40794dc784158309f6f187a84a1ddd96ddaa227152adc0b6f",
+    "aspire-spans.json": "0f10219e6dd01ef6adce4cc38ff1b67d1f77b2468940936f3be079dbe81f4520",
+    "aspire-start.json": "1b7434286de59e4199e3486a9b8795414237c6006ba0d7b5e8797f0f45f5bf1a",
+    "aspire-traces.json": "3b8e2f25ef8395c38af4aa1eeac1a91f7470b0775b6cafbbde41804d1764cc5d",
+    "basket-api-logs.json": "6fd197a552b6bc64a3326a4bab505abd78e1343d7df87df9213e344984824585",
+    "detector.json": "79854ca2dfcf4bdb0e17b29d5fbe005f6a5da78b4076946f723490017ba37356",
+    "execution.json": "4bba2f22949f8d189b2f5cd64a1832ac757e177a91f1b5f293be48656618dbfb",
+    "states.json": "d116826d1993b91cb87113ee47f2ed22c99bde37e3376ae1aada65f47fb1de4c",
+    "traces.otlp.json": "8ba32ecdcebcb7c1d1d79afcc178456d14d9993fb29b41dfd66ddbd3355b0604"
+  },
+  "log_sha256": "071b6aa4ab0f3929ea9adea7d26d9cf7c7f6935e83ef88cef1c65b647d190b35",
+  "reason": null,
+  "valid": true
+}

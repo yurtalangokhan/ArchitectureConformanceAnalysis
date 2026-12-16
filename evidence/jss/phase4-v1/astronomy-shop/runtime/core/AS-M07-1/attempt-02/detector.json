@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "REMOVE_RELATION",
+      "relation": [
+        "frontend",
+        "CALLS",
+        "ad"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "checkout",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "currency"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "email"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "payment"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "shipping"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "checkout"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "shipping",
+      "CALLS",
+      "quote"
+    ]
+  ],
+  "trace_sha256": "c335553bea87b86a1f733a4dba2ee7dfceafebcf7aee9e017133c46bdd5af970"
+}

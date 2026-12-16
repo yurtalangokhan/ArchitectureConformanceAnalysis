@@ -1,0 +1,75 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "frontend-proxy",
+        "ROUTES_TO",
+        "quote"
+      ]
+    },
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "quote",
+        "EXPOSES_TO",
+        "public-ingress"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "checkout",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "currency"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "email"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "payment"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "shipping"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "checkout"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "shipping",
+      "CALLS",
+      "quote"
+    ]
+  ],
+  "trace_sha256": "67c935cbc8554afea891ae1961930c9b5d5420904b84ade13d017da8699285db"
+}

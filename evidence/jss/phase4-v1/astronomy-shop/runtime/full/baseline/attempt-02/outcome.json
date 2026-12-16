@@ -1,0 +1,11 @@
+{
+  "ended": "2026-12-16T19:48:02.307060+00:00",
+  "hashes": {
+    "profile.yaml": "ed333088584ee9d3bf3a14b3ebd4fa050f411ef373879ffed909f46d2c6444e7",
+    "readiness.yaml": "51b3f9a4b762936da2cc93c3fc4daba790bbc93ac853fd1675b94e1d11df45c5",
+    "traces.otlp.jsonl": "9cba8a3e8d8654734ade656da0e87f06cd2787b1e9a15ea8a099420ba0493a5a"
+  },
+  "log_sha256": "68fd017255d0c1f1a244185b2fd62e550a23fe2f635947ca2fb26e8a2747f100",
+  "reason": "runner exit 1",
+  "valid": false
+}

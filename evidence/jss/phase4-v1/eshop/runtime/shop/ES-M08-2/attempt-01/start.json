@@ -1,0 +1,21 @@
+{
+  "baseline": "results/runtime/phase4-v1/shop/baseline/attempt-01/raw",
+  "baseline_sha256": "1320c8b78a0a6e4c5cbbd726aa100cbe6062597663b9ba9c6a5419fc013e6c90",
+  "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+  "environment": {
+    "compose": "2.27.0-desktop.2",
+    "docker": "26.1.1 linux/amd64",
+    "git": "git version 2.31.1.windows.1",
+    "python": "3.12.10"
+  },
+  "mutation": "ES-M08",
+  "patch_sha256": "820c57ba634a2fce62ae2136317daf6d4266f1a242d46fd2878331134b328770",
+  "profile": "shop",
+  "protocol_sha256": "4bcc128a3b103081fd568b45ff72dd517dc6d286ec47548bb8901a55cc2ac756",
+  "retry_reason": null,
+  "role": "mutant",
+  "run": 2,
+  "runner_sha256": "929035280355a70f58b183383ca69a06ce0477e4050ea95ad9ce5f58c4b688ee",
+  "started": "2026-12-16T19:33:55.498104+00:00",
+  "system": "eshop"
+}

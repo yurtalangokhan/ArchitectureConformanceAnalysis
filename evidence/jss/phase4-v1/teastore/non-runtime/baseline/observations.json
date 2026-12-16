@@ -1,0 +1,977 @@
+{
+  "schema_version": "1.0",
+  "system_id": "teastore",
+  "variant": "baseline",
+  "observations": [
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.auth",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "db",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.db",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.image",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.persistence",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.recommender",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.registry",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "NODE",
+      "endpoint": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.webui",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.auth.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.image.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.persistence.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "db",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.persistence.environment.DB_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.recommender.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "registry",
+        "type": "REGISTRY"
+      },
+      "interaction": "DISCOVERY",
+      "protocol": null,
+      "evidence": [
+        {
+          "type": "DEPLOYMENT_CONFIG",
+          "artifact": "scan/compose.resolved.json",
+          "locator": "services.webui.environment.REGISTRY_HOST",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthCartRest.java",
+          "locator": "line:60;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+          "locator": "line:96;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+          "locator": "line:106;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "auth",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+          "locator": "line:137;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+          "locator": "line:158;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+          "locator": "line:194;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+          "locator": "line:227;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "locator": "line:138;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "locator": "line:184;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "locator": "line:194;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "locator": "line:214;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+          "locator": "line:74;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+          "locator": "line:82;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+          "locator": "line:92;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "locator": "line:68;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "locator": "line:71;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "locator": "line:93;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "locator": "line:100;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java",
+          "locator": "line:67;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java",
+          "locator": "line:84;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java",
+          "locator": "line:61;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java",
+          "locator": "line:56;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java",
+          "locator": "line:55;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java",
+          "locator": "line:69;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+          "locator": "line:64;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+          "locator": "line:69;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+          "locator": "line:83;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+          "locator": "line:65;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+          "locator": "line:68;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+          "locator": "line:70;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "persistence",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+          "locator": "line:95;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "image",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+          "locator": "line:110;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    },
+    {
+      "kind": "RELATION",
+      "source": {
+        "id": "webui",
+        "type": "SERVICE"
+      },
+      "target": {
+        "id": "recommender",
+        "type": "SERVICE"
+      },
+      "interaction": "SERVICE_CALL",
+      "protocol": "http",
+      "evidence": [
+        {
+          "type": "SOURCE_CODE",
+          "artifact": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+          "locator": "line:129;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+          "observed_at": null,
+          "attributes": {}
+        }
+      ]
+    }
+  ]
+}

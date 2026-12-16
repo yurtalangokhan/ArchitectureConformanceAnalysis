@@ -1,0 +1,66 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "recommendation",
+        "CALLS",
+        "currency"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "checkout",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "currency"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "email"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "payment"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "checkout",
+      "CALLS",
+      "shipping"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "cart"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "checkout"
+    ],
+    [
+      "frontend",
+      "CALLS",
+      "product-catalog"
+    ],
+    [
+      "shipping",
+      "CALLS",
+      "quote"
+    ]
+  ],
+  "trace_sha256": "d008a46d9cfb79dd29dfe084170b45a22ed7153df03dc83f839e957f1ee88547"
+}

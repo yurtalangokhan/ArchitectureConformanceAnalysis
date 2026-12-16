@@ -1,0 +1,21 @@
+{
+  "baseline": null,
+  "baseline_sha256": null,
+  "commit": "b4a40872005d4bb29e5b1fa1ff7e244143d39215",
+  "environment": {
+    "compose": "2.27.0-desktop.2",
+    "docker": "26.1.1 linux/amd64",
+    "git": "git version 2.31.1.windows.1",
+    "python": "3.12.10"
+  },
+  "mutation": "ES-M06",
+  "patch_sha256": null,
+  "profile": "shop",
+  "protocol_sha256": "4bcc128a3b103081fd568b45ff72dd517dc6d286ec47548bb8901a55cc2ac756",
+  "retry_reason": null,
+  "role": "baseline",
+  "run": 0,
+  "runner_sha256": "6654664cfdebb37951b9ea1b4330fb6ccb8ddaedd638598f60e6d16f656fd022",
+  "started": "2026-12-15T19:30:18.523694+00:00",
+  "system": "eshop"
+}

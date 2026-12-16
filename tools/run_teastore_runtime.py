@@ -39,6 +39,7 @@ def command(args: Sequence[str], cwd: Path, *, capture: bool = False) -> str:
     return subprocess.run(
         args, cwd=cwd, check=True, text=True, encoding="utf-8",
         errors="replace", stdout=subprocess.PIPE if capture else None,
+        timeout=120 if "down" in args else 600,
     ).stdout or ""
 
 
@@ -68,17 +69,23 @@ def configure(
     if not agent.is_file():
         raise FileNotFoundError(agent)
     wars = {name: war_path(baseline, name) for name in SERVICES}
-    if variant == "mutant":
+    if variant == "mutant" and mutation not in {"TS-M06", "TS-M09"}:
         name = MUTATED_SERVICE[mutation]
         maven = shutil.which("mvn")
         if maven is None:
             raise RuntimeError("Maven is missing from PATH.")
         cache = root / "workspaces" / "tools" / "teastore-maven"
-        command([
-            maven, "-B", f"-Dmaven.repo.local={cache}", "-DskipTests",
-            "-Dcheckstyle.skip=true", "-Ddocker.skip=true",
-            "-pl", f"services/tools.descartes.teastore.{name}", "-am", "package",
-        ], workspace)
+        built = war_path(workspace, name)
+        stamp = built.with_suffix(".phase4.json")
+        key = {"patch": hash_file(root / f"mutations/patches/teastore/{mutation}.patch")}
+        if not (stamp.is_file() and built.is_file() and
+                json.loads(stamp.read_bytes()) == {**key, "war": hash_file(built)}):
+            command([
+                maven, "-B", "-o", f"-Dmaven.repo.local={cache}", "-DskipTests",
+                "-Dcheckstyle.skip=true", "-Ddocker.skip=true",
+                "-pl", f"services/tools.descartes.teastore.{name}", "-am", "package",
+            ], workspace)
+            stamp.write_text(json.dumps({**key, "war": hash_file(built)}), encoding="utf-8")
         wars[name] = war_path(workspace, name)
 
     document = yaml.safe_load((workspace / COMPOSE).read_bytes())
@@ -145,7 +152,7 @@ def configure(
     return {name: hash_file(path) for name, path in inputs.items()}
 
 
-def exercise(webui: str, recommender: str) -> list[dict[str, object]]:
+def exercise(webui: str, recommender: str, repeat_product: bool = False) -> list[dict[str, object]]:
     client = build_opener(HTTPCookieProcessor(CookieJar()))
     webapp = f"http://{webui}/tools.descartes.teastore.webui"
     login = Request(webapp + "/loginAction?" + urlencode({
@@ -172,6 +179,7 @@ def exercise(webui: str, recommender: str) -> list[dict[str, object]]:
     observations: list[dict[str, object]] = [login_observation]
     for label, request in (
         ("product", Request(webapp + "/product?id=7")),
+        *((("product", Request(webapp + "/product?id=7")),) if repeat_product else ()),
         ("recommend", Request(
             f"http://{recommender}/tools.descartes.teastore.recommender/rest/recommend?uid=1",
             data=b"[]", headers={"Content-Type": "application/json"}, method="POST",
@@ -229,7 +237,12 @@ def main() -> None:
     parser.add_argument("--variant", required=True, choices=("baseline", "mutant"))
     parser.add_argument("--base-image", required=True)
     parser.add_argument("--db-image", required=True)
+    parser.add_argument("--capture-dir", type=Path)
+    parser.add_argument("--repeat-product", action="store_true")
     args = parser.parse_args()
+    if args.capture_dir:
+        from execute_jss_phase4 import wait_for_slot
+        wait_for_slot(args.capture_dir)
     root = args.project_root.resolve()
     system = "teastore"
     require_fresh_case(root, system, args.mutation)
@@ -264,7 +277,9 @@ def main() -> None:
             raise ValueError("TeaStore mutant does not match its preparation record.")
         command(["git", "apply", "--reverse", "--check", str(patch)], workspace)
 
-    output = root / "results" / "runtime" / "raw" / system / args.mutation / args.variant
+    output = args.capture_dir or (
+        root / "results" / "runtime" / "raw" / system / args.mutation / args.variant
+    )
     record_path = output / "execution.json"
     if record_path.is_file():
         record = json.loads(record_path.read_bytes())
@@ -299,10 +314,14 @@ def main() -> None:
         recommender = command(
             [*compose, "port", "recommender", "8080"], workspace, capture=True,
         ).strip()
-        workload = exercise(webui, recommender)
+        workload = exercise(webui, recommender, args.repeat_product)
+        running = command([*compose, "ps", "--services", "--status", "running"],
+                          workspace, capture=True).splitlines()
+        if set(running) != {*SERVICES, "db", "otel"}:
+            raise ValueError(f"Incomplete TeaStore deployment: {running}")
         time.sleep(8)
     finally:
-        command([*compose, "down"], workspace)
+        command([*compose, "down", "--volumes"], workspace)
 
     merge_otlp_json_lines(source=output / "traces.otlp.jsonl", destination=trace)
     check_trace(trace)

@@ -1,0 +1,21 @@
+{
+  "baseline": "results/runtime/phase4-v1/core/baseline/attempt-03/raw",
+  "baseline_sha256": "fba70c447cadfadede53a3ececdc4f4d8de60c0fca0ff6d2dfe086ad79fc8e1c",
+  "commit": "6a89faba15c8097c4bd82bcc15d906ac70baccd9",
+  "environment": {
+    "compose": "2.27.0-desktop.2",
+    "docker": "26.1.1 linux/amd64",
+    "git": "git version 2.31.1.windows.1",
+    "python": "3.12.10"
+  },
+  "mutation": "AS-M08",
+  "patch_sha256": "dfa611b82768f6eeb429f4b4866f6cb16bc76042bd3eee8222ca86c53db014ff",
+  "profile": "core",
+  "protocol_sha256": "4bcc128a3b103081fd568b45ff72dd517dc6d286ec47548bb8901a55cc2ac756",
+  "retry_reason": null,
+  "role": "mutant",
+  "run": 3,
+  "runner_sha256": "34282238681b663ebe2ba5af269741f9436dd35a52f6bab24acc73d0e5d08175",
+  "started": "2026-12-16T20:50:57.084381+00:00",
+  "system": "astronomy-shop"
+}

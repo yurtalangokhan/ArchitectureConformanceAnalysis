@@ -1,0 +1,36 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "REMOVE_RELATION",
+      "relation": [
+        "image",
+        "DISCOVERS_VIA",
+        "registry"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "auth",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "persistence",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "recommender",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "webui",
+      "CALLS",
+      "registry"
+    ]
+  ],
+  "trace_sha256": "73c75682e5a6f000ba75ab5c5cfb22e11715f57a8746e2b54a0dd69012d10b43"
+}

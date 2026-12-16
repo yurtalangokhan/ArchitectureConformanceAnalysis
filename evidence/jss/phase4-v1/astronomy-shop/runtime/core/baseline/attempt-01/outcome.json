@@ -1,0 +1,10 @@
+{
+  "ended": "2026-12-15T19:57:15.273760+00:00",
+  "hashes": {
+    "profile.yaml": "ed333088584ee9d3bf3a14b3ebd4fa050f411ef373879ffed909f46d2c6444e7",
+    "traces.otlp.jsonl": "f15c2edad4c701a7c8f9d7242323172123360ae2d587db06c41793b5e09251be"
+  },
+  "log_sha256": "ad9c3bb208afc8f7c3adc85f5c33abbff965c44bb581c3060810ddc0a3a6d901",
+  "reason": "runner exit 1",
+  "valid": false
+}
