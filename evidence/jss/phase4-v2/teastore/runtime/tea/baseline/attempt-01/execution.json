@@ -1,0 +1,47 @@
+{
+  "baseline_commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+  "system_id": "teastore",
+  "mutation_id": "TS-M11",
+  "variant": "baseline",
+  "patch_sha256": "55e2a03c7d0f5d2ca22482efd04e4833a272915d61c94c44bd10d7b991787ed3",
+  "trace_sha256": "639d744f195d91118d8036a8c52a1589555409567f777b4f64e74c29d637fe9d",
+  "compose_sha256": "9024c956549f4927ef2eb18c2df5ad5478ef3ec76fa7ef886e20ddbfdcd778cd",
+  "inputs_sha256": {
+    "registry": "6f96fdea931241d4730272e038fbf3570e97fa5096e62dd12ebfe5472c30ba96",
+    "persistence": "99c0c75b0c8eb7e7d91522eec1d595874fc7c84cfbeaa35819813b10f45d6ad4",
+    "auth": "8783b4c1826a2e22c306a0d8a2876cfe9bedee9f8a858c8aa2c37c4a0855449a",
+    "image": "5efda8ac2161da5191c18b3b1207941826ffe288c94e8c05b0ec9b5a93d0def2",
+    "recommender": "24ce8f4a4d2ed48f2abd422213eb46d32ce4aa1d763cb8bde2bba83e54ecca10",
+    "webui": "cca627fe4fae4c85f4c9265bea53c66980ec77f575266be790593ec37b951a3b",
+    "javaagent": "da44154cea128257779c8a782b9651fd7c0c6aa177cd3810f9a867ac8509555d",
+    "startup_script": "1e4d0fffe69e4777ac530c5363284428c3b6faa9706325ff49e22e57280abc89",
+    "seed_data": "80599eef3375bba008bb4fef64a6d94a5c135afa25c59ca9ce6c27c2fe51c9f6"
+  },
+  "workload": [
+    {
+      "action": "login",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/"
+    },
+    {
+      "action": "product",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/product"
+    },
+    {
+      "action": "recommend",
+      "status": 200,
+      "path": "/tools.descartes.teastore.recommender/rest/recommend"
+    },
+    {
+      "action": "profile",
+      "status": 200,
+      "path": "/tools.descartes.teastore.webui/profile"
+    }
+  ],
+  "execution_valid": true,
+  "descriptor_sha256": "ab8c063d43aeb3b3e58ce8ae19e29b8bd35b365e26fa3b8c3e5915d4a4d2336a",
+  "image_id": "sha256:9d1145263aa587cbe26ee5c4b361fe817572e56f17d760bd2bc9287692675098",
+  "auth_addr": [],
+  "other_bindings_sha256": "1d62485b907d9e5d1b5eb8ac37d98c7263c70e4c480918e862549d14a2b384ff"
+}

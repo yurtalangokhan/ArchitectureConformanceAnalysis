@@ -1,0 +1,41 @@
+{
+  "checks": [
+    {
+      "observed": false,
+      "operation": "ADD_RELATION",
+      "relation": [
+        "image",
+        "CALLS",
+        "auth"
+      ]
+    }
+  ],
+  "observed": [
+    [
+      "auth",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "image",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "persistence",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "recommender",
+      "CALLS",
+      "registry"
+    ],
+    [
+      "webui",
+      "CALLS",
+      "registry"
+    ]
+  ],
+  "trace_sha256": "639d744f195d91118d8036a8c52a1589555409567f777b4f64e74c29d637fe9d"
+}

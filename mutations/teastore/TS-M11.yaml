@@ -1,0 +1,19 @@
+schema_version: '1.0'
+mutation_id: TS-M11
+system_id: teastore
+description: Configure the image service with a direct authentication endpoint.
+rationale: A deployment binding for authorization of image administration couples the image provider to authentication even before any handler consumes it.
+operations:
+- operation: ADD_RELATION
+  relation:
+    source: image
+    relation: CALLS
+    target: auth
+expected_delta:
+  added_relations:
+  - source: image
+    relation: CALLS
+    target: auth
+  removed_relations: []
+expected_violated_contracts:
+- TS-C011

@@ -1,0 +1,280 @@
+{
+  "TS-M11": {
+    "1": {
+      "expected_additions_not_seen": [
+        "image CALLS auth"
+      ],
+      "expected_additions_seen": [],
+      "other_new_observations": [],
+      "pre_existing": [],
+      "removal_checks": [],
+      "runtime_only_in_baseline": [],
+      "runtime_only_in_mutant": []
+    },
+    "DECLARED": {
+      "only_in_baseline": [],
+      "only_in_mutant": [
+        "image CALLS auth"
+      ]
+    },
+    "POTENTIAL": {
+      "only_in_baseline": [],
+      "only_in_mutant": []
+    },
+    "ecac": {
+      "baseline": {
+        "DECLARED": {
+          "contract_id": "TS-C011",
+          "gaps": [
+            {
+              "excluded": [],
+              "family": "DECLARED",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            }
+          ],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "DECLARED",
+            "scope_id": "TS-M11/baseline"
+          },
+          "reason": "INCOMPLETE_SCOPE",
+          "support": [],
+          "verdict": "UNKNOWN"
+        },
+        "OBSERVED": {
+          "contract_id": "TS-C011",
+          "gaps": [
+            {
+              "excluded": [],
+              "family": "OBSERVED",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            }
+          ],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "OBSERVED",
+            "scope_id": "TS-M11/baseline"
+          },
+          "reason": "INCOMPLETE_SCOPE",
+          "support": [],
+          "verdict": "UNKNOWN"
+        },
+        "POTENTIAL": {
+          "contract_id": "TS-C011",
+          "gaps": [
+            {
+              "excluded": [],
+              "family": "POTENTIAL",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            }
+          ],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "POTENTIAL",
+            "scope_id": "TS-M11/baseline"
+          },
+          "reason": "INCOMPLETE_SCOPE",
+          "support": [],
+          "verdict": "UNKNOWN"
+        },
+        "STRUCTURAL": {
+          "contract_id": "TS-C011",
+          "gaps": [
+            {
+              "excluded": [],
+              "family": "DECLARED",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            },
+            {
+              "excluded": [],
+              "family": "POTENTIAL",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            },
+            {
+              "excluded": [],
+              "family": "OBSERVED",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            }
+          ],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "STRUCTURAL",
+            "scope_id": "TS-M11/baseline"
+          },
+          "reason": "INCOMPLETE_SCOPE",
+          "support": [],
+          "verdict": "UNKNOWN"
+        }
+      },
+      "mutant": {
+        "DECLARED": {
+          "contract_id": "TS-C011",
+          "gaps": [],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "DECLARED",
+            "scope_id": "TS-M11/mutant"
+          },
+          "reason": "FORBIDDEN_PRESENT",
+          "support": [
+            "8f4fc4e47c586de49c13c158e6821a6c8b5e98c52bf494b8ddce609e30124736"
+          ],
+          "verdict": "VIOLATED"
+        },
+        "OBSERVED": {
+          "contract_id": "TS-C011",
+          "gaps": [
+            {
+              "excluded": [],
+              "family": "OBSERVED",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            }
+          ],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "OBSERVED",
+            "scope_id": "TS-M11/mutant"
+          },
+          "reason": "INCOMPLETE_SCOPE",
+          "support": [],
+          "verdict": "UNKNOWN"
+        },
+        "POTENTIAL": {
+          "contract_id": "TS-C011",
+          "gaps": [
+            {
+              "excluded": [],
+              "family": "POTENTIAL",
+              "reason": "INCOMPLETE_SCOPE",
+              "relation": "CALLS",
+              "source": "image",
+              "target": "auth"
+            }
+          ],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "POTENTIAL",
+            "scope_id": "TS-M11/mutant"
+          },
+          "reason": "INCOMPLETE_SCOPE",
+          "support": [],
+          "verdict": "UNKNOWN"
+        },
+        "STRUCTURAL": {
+          "contract_id": "TS-C011",
+          "gaps": [],
+          "missing_nodes": [],
+          "policy": {
+            "intent": "STRUCTURAL",
+            "scope_id": "TS-M11/mutant"
+          },
+          "reason": "FORBIDDEN_PRESENT",
+          "support": [
+            "8f4fc4e47c586de49c13c158e6821a6c8b5e98c52bf494b8ddce609e30124736"
+          ],
+          "verdict": "VIOLATED"
+        }
+      }
+    },
+    "paired": {
+      "fused": {
+        "added_nodes": [],
+        "added_relations": [
+          [
+            "image",
+            "CALLS",
+            "auth"
+          ]
+        ],
+        "comparable": true,
+        "confirmed_new_declarations": [
+          "TS-C011"
+        ],
+        "confirmed_relation_declarations": [
+          [
+            "image",
+            "CALLS",
+            "auth"
+          ]
+        ],
+        "newly_observed": [
+          "TS-C011"
+        ],
+        "nodes_no_longer_observed": [],
+        "persisting": [],
+        "pre_existing": [],
+        "relations_no_longer_observed": [],
+        "resolved_declarations": [],
+        "uncertain_introduction": [],
+        "uncertain_resolution": []
+      },
+      "non_runtime": {
+        "added_nodes": [],
+        "added_relations": [
+          [
+            "image",
+            "CALLS",
+            "auth"
+          ]
+        ],
+        "comparable": true,
+        "confirmed_new_declarations": [
+          "TS-C011"
+        ],
+        "confirmed_relation_declarations": [
+          [
+            "image",
+            "CALLS",
+            "auth"
+          ]
+        ],
+        "newly_observed": [
+          "TS-C011"
+        ],
+        "nodes_no_longer_observed": [],
+        "persisting": [],
+        "pre_existing": [],
+        "relations_no_longer_observed": [],
+        "resolved_declarations": [],
+        "uncertain_introduction": [],
+        "uncertain_resolution": []
+      },
+      "runtime": {
+        "added_nodes": [],
+        "added_relations": [],
+        "comparable": true,
+        "confirmed_new_declarations": [],
+        "confirmed_relation_declarations": [],
+        "newly_observed": [],
+        "nodes_no_longer_observed": [],
+        "persisting": [],
+        "pre_existing": [],
+        "relations_no_longer_observed": [],
+        "resolved_declarations": [],
+        "uncertain_introduction": [],
+        "uncertain_resolution": []
+      }
+    }
+  }
+}

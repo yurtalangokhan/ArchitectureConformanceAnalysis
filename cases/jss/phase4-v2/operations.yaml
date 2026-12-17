@@ -1,0 +1,6 @@
+exclusions: {}
+startup:
+  tea/baseline/attempt-01: >
+    The web UI logged a canceled HTTP operation during cold startup. The database
+    became ready after the web UI. The unmodified login loop made multiple requests
+    before success. The full captured interval, including startup traffic, is retained.

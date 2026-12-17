@@ -1,0 +1,1060 @@
+{
+  "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+  "deployment_observations": 14,
+  "descriptor": "examples/docker/docker-compose_default.yaml",
+  "descriptor_sha256": "d05e539aeade857669d97494caa96d40e2062f58f4e054790235a441e9ac8dbb",
+  "patch_sha256": "55e2a03c7d0f5d2ca22482efd04e4833a272915d61c94c44bd10d7b991787ed3",
+  "resolution": {
+    "results": [
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 60,
+          "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthCartRest.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 60,
+            "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthCartRest.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "auth",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 96,
+          "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 96,
+            "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "auth",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 106,
+          "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 106,
+            "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "auth",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 137,
+          "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 137,
+            "path": "services/tools.descartes.teastore.auth/src/main/java/tools/descartes/teastore/auth/rest/AuthUserActionsRest.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "auth",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 158,
+          "path": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 158,
+            "path": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "image",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 194,
+          "path": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 194,
+            "path": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "image",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 227,
+          "path": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 227,
+            "path": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "image",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 138,
+          "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 138,
+            "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "recommender",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 184,
+          "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 184,
+            "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "recommender",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 194,
+          "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 194,
+            "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "recommender",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 214,
+          "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.RECOMMENDER"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 214,
+            "path": "services/tools.descartes.teastore.recommender/src/main/java/tools/descartes/teastore/recommender/servlet/TrainingSynchronizer.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.RECOMMENDER"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "recommender",
+          "source_type": "SERVICE",
+          "target_service_id": "recommender",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 74,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 74,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 82,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 82,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 92,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 92,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CartServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 68,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 68,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 71,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 71,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 93,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 93,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 100,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 100,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/CategoryServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 67,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 67,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 84,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.RECOMMENDER"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 84,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/DataBaseActionServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.RECOMMENDER"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "recommender",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 61,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 61,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ErrorServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 56,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 56,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/IndexServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 55,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 55,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/LoginServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 69,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 69,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/OrderServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 64,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 64,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 69,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 69,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 83,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 83,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProductServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 65,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 65,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 68,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 68,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 70,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 70,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/ProfileServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 95,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.PERSISTENCE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 95,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.PERSISTENCE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "persistence",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 110,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.IMAGE"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 110,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.IMAGE"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "image",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      },
+      {
+        "finding": {
+          "engine": "semgrep",
+          "interaction": "SERVICE_CALL",
+          "line": 129,
+          "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+          "protocol": "http",
+          "rule_id": "archdrift.java.load-balanced-rest",
+          "target_expression": "Service.RECOMMENDER"
+        },
+        "reason": null,
+        "resolved": {
+          "environment_key": null,
+          "finding": {
+            "engine": "semgrep",
+            "interaction": "SERVICE_CALL",
+            "line": 129,
+            "path": "services/tools.descartes.teastore.webui/src/main/java/tools/descartes/teastore/webui/servlet/StatusServlet.java",
+            "protocol": "http",
+            "rule_id": "archdrift.java.load-balanced-rest",
+            "target_expression": "Service.RECOMMENDER"
+          },
+          "resolution_basis": "SERVICE_ENUM",
+          "source_service_id": "webui",
+          "source_type": "SERVICE",
+          "target_service_id": "recommender",
+          "target_type": "SERVICE"
+        },
+        "status": "RESOLVED"
+      }
+    ]
+  },
+  "scans": {
+    "services/tools.descartes.teastore.auth/src/main/java": {
+      "indexed_source_and_rules": "3a86679d2297b6ae948ccbf6f538bec2c68900e03c25b8d1db4301ded89a9aec",
+      "packs": {
+        "java-http": {
+          "files": 11,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "services/tools.descartes.teastore.image/src/main/java": {
+      "indexed_source_and_rules": "cb2c01320fdeb70d84d2727fbbe9b9a71cfe07067b469e7258f6019a36323bc4",
+      "packs": {
+        "java-http": {
+          "files": 38,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "services/tools.descartes.teastore.persistence/src/main/java": {
+      "indexed_source_and_rules": "e8afc9ee8c09ef946fbe4154c5b00458b0c24857c4d8db8a504805ab8d466ba7",
+      "packs": {
+        "java-http": {
+          "files": 26,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "services/tools.descartes.teastore.recommender/src/main/java": {
+      "indexed_source_and_rules": "b99204bef8262f44d21645ee023d9521bec7a026c194511eaf1b6ae75aa05b0d",
+      "packs": {
+        "java-http": {
+          "files": 17,
+          "version": "1.178.0"
+        }
+      }
+    },
+    "services/tools.descartes.teastore.webui/src/main/java": {
+      "indexed_source_and_rules": "96bf6f0d87522ab096f530dd1b47fb5e141c1286304c514588cb7082755607b2",
+      "packs": {
+        "java-http": {
+          "files": 18,
+          "version": "1.178.0"
+        }
+      }
+    }
+  },
+  "snapshot_sha256": "2dd1055330ad3a2c9a47a35e85fadb392153e2ea3a4cae0e2ded3e28aa3de65e",
+  "source_observations": 33,
+  "specifications_sha256": "0912309d5f228ae8cf1cf3b3add673f292eec8b1a837180604586d40ed2aec68",
+  "system_id": "teastore",
+  "variant": "TS-M11",
+  "verified_phase3_scans": {
+    "services/tools.descartes.teastore.auth/src/main/java": "evidence/jss/phase3-v1/teastore/baseline/acquisition.json",
+    "services/tools.descartes.teastore.image/src/main/java": "evidence/jss/phase3-v1/teastore/baseline/acquisition.json",
+    "services/tools.descartes.teastore.persistence/src/main/java": "evidence/jss/phase3-v1/teastore/baseline/acquisition.json",
+    "services/tools.descartes.teastore.recommender/src/main/java": "evidence/jss/phase3-v1/teastore/baseline/acquisition.json",
+    "services/tools.descartes.teastore.webui/src/main/java": "evidence/jss/phase3-v1/teastore/baseline/acquisition.json"
+  }
+}

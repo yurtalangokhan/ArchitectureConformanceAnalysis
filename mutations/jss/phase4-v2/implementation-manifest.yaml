@@ -1,0 +1,6 @@
+schema_version: '1.0'
+implementations:
+- mutation_id: TS-M11
+  system_id: teastore
+  oracle: mutations/teastore/TS-M11.yaml
+  patch: mutations/patches/teastore/TS-M11.patch

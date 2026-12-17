@@ -26,6 +26,7 @@ MUTATED_SERVICE = {
     "TS-M08": "image",
     "TS-M09": "image",
     "TS-M10": "recommender",
+    "TS-M11": "image",
 }
 COMPOSE = Path("examples/docker/docker-compose_default.yaml")
 COLLECTOR_IMAGE = (
@@ -69,7 +70,7 @@ def configure(
     if not agent.is_file():
         raise FileNotFoundError(agent)
     wars = {name: war_path(baseline, name) for name in SERVICES}
-    if variant == "mutant" and mutation not in {"TS-M06", "TS-M09"}:
+    if variant == "mutant" and mutation not in {"TS-M06", "TS-M09", "TS-M11"}:
         name = MUTATED_SERVICE[mutation]
         maven = shutil.which("mvn")
         if maven is None:
@@ -243,6 +244,8 @@ def main() -> None:
     if args.capture_dir:
         from execute_jss_phase4 import wait_for_slot
         wait_for_slot(args.capture_dir)
+    if args.mutation == "TS-M11" and args.repeat_product:
+        parser.error("TS-M11 uses the standard tea workload.")
     root = args.project_root.resolve()
     system = "teastore"
     require_fresh_case(root, system, args.mutation)
@@ -308,6 +311,7 @@ def main() -> None:
     )
     project = f"archdrift-{system}-{args.mutation.lower()}-{args.variant}"
     compose = ["docker", "compose", "-p", project, "-f", str(output / "compose.yaml")]
+    deployment: dict[str, object] = {}
     try:
         command([*compose, "up", "-d"], workspace)
         webui = command([*compose, "port", "webui", "8080"], workspace, capture=True).strip()
@@ -319,6 +323,20 @@ def main() -> None:
                           workspace, capture=True).splitlines()
         if set(running) != {*SERVICES, "db", "otel"}:
             raise ValueError(f"Incomplete TeaStore deployment: {running}")
+        if args.mutation == "TS-M11":
+            container = command([*compose, "ps", "-q", "image"], workspace, capture=True).strip()
+            inspected, = json.loads(command(
+                ["docker", "inspect", container], workspace, capture=True,
+            ))
+            bindings = sorted(inspected["Config"]["Env"])
+            deployment = {
+                "descriptor_sha256": hash_file(workspace / COMPOSE),
+                "image_id": inspected["Image"],
+                "auth_addr": [s for s in bindings if s.startswith("AUTH_ADDR=")],
+                "other_bindings_sha256": hashlib.sha256(json.dumps(
+                    [s for s in bindings if not s.startswith("AUTH_ADDR=")]
+                ).encode()).hexdigest(),
+            }
         time.sleep(8)
     finally:
         command([*compose, "down", "--volumes"], workspace)
@@ -331,6 +349,7 @@ def main() -> None:
             "variant": args.variant, "patch_sha256": hash_file(patch),
             "trace_sha256": hash_file(trace), "compose_sha256": hash_file(output / "compose.yaml"),
             "inputs_sha256": hashes, "workload": workload, "execution_valid": True,
+            **deployment,
         }, stream, indent=2)
         stream.write("\n")
     write_detector_outcome(root, trace, system, args.mutation)

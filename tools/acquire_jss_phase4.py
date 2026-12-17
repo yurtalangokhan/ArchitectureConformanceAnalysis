@@ -1,5 +1,6 @@
 """Collect the frozen expanded non-runtime profile independently of runtime validity."""
 
+import argparse
 import hashlib
 import json
 import os
@@ -9,11 +10,17 @@ from tempfile import TemporaryDirectory
 from acquire_jss_baselines import freeze
 from acquire_jss_phase3 import SourceScans, git
 
-from archdrift.experiments.corpus import FREEZE, PROFILE, extension_ids
+from archdrift.experiments.corpus import (
+    FREEZE,
+    PROFILE,
+    SUPPLEMENT_LOCK,
+    extension_ids,
+    validate_supplement,
+)
 from archdrift.experiments.evidence_snapshot import NormalizedObservationSnapshot
 from archdrift.experiments.non_runtime import NonRuntimeEvidenceRunner
 from archdrift.experiments.paired import LOCK
-from archdrift.experiments.phase4 import verify_inputs
+from archdrift.experiments.phase4 import EVIDENCE, SUPPLEMENT_EVIDENCE, verify_inputs
 from archdrift.experiments.static_profile import load_non_runtime_evidence_profile
 from archdrift.experiments.static_runner import StaticScanResult
 from archdrift.experiments.subjects import load_subject_lock, verify_subjects
@@ -49,12 +56,19 @@ def seed_cache(root: Path, system: str, commit: str, scans: SourceScans) -> dict
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--supplement", action="store_true", help="Acquire only TS-M11")
+    supplement = parser.parse_args().supplement
     root = Path(__file__).resolve().parents[1]
     verify_inputs(root)
+    if supplement:
+        validate_supplement(root)
     lock = load_subject_lock(root / LOCK)
     verify_subjects(lock=lock, destination_root=root / "subjects")
     os.environ.update(SEMGREP_SEND_METRICS="off", SEMGREP_ENABLE_VERSION_CHECK="0")
     for subject in lock.subjects:
+        if supplement and subject.id != "teastore":
+            continue
         profile = load_non_runtime_evidence_profile(root / PROFILE, subject_id=subject.id)
         scans = SourceScans()
         cached = (
@@ -63,8 +77,12 @@ def main() -> None:
             else {}
         )
         runner = NonRuntimeEvidenceRunner(static_runner=scans)
-        for variant in ("baseline", "benign", *extension_ids(root, subject.id)):
-            folder = root / "evidence/jss/phase4-v1" / subject.id / "non-runtime" / variant
+        variants = (
+            ("TS-M11",) if supplement else ("baseline", "benign", *extension_ids(root, subject.id))
+        )
+        evidence = SUPPLEMENT_EVIDENCE if supplement else EVIDENCE
+        for variant in variants:
+            folder = root / evidence / subject.id / "non-runtime" / variant
             record = folder / "acquisition.json"
             snapshot = folder / "observations.json"
             patch = (
@@ -76,7 +94,7 @@ def main() -> None:
                 "system_id": subject.id,
                 "variant": variant,
                 "commit": subject.commit,
-                "specifications_sha256": digest(root / FREEZE),
+                "specifications_sha256": digest(root / (SUPPLEMENT_LOCK if supplement else FREEZE)),
                 "patch_sha256": digest(patch) if patch else None,
             }
             if record.exists():

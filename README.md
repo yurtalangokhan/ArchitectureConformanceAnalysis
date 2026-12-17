@@ -4,6 +4,19 @@ ArchitectureDrift is a Python research prototype for **multi-evidence architectu
 
 The [JSS Phase 1 report](results/jss/phase1-v1/empirical-validity-report.md) reanalyses the original 16 mutations in Astronomy Shop, eShop and TeaStore. Fused evidence shows 13 newly observed oracle matches. Six have a confirmed new declaration within the acquisition profile. The remaining seven depend on observations from finite runtime traces. The [historical ICSA results](results/real-experiments/master/) retain their original pooled evidence and metrics.
 
+## JSS Phase 4
+
+The [current suite](cases/jss/phase4-v2/master-suite.yaml) has **33 unique mutations**, 11 each for OpenTelemetry Astronomy Shop, .NET eShop and TeaStore. The [inventory](results/jss/phase4-v2/inventory.csv) preserves all 32 cases from the [first release](results/jss/phase4-v1/report.md) and adds [TS-M11](cases/jss/phase4-v2/teastore/TS-M11.yaml). Baselines, repetitions, retries and controls are separate from this count.
+
+Like AS-M11 and ES-M11, TS-M11 introduces a service endpoint through deployment configuration. The [protocol](cases/jss/phase4-v2/protocol.yaml) specifies one fresh unpatched TeaStore execution and one mutant execution under the standard workload. The [report](results/jss/phase4-v2/report.md) separates the declared dependency from source and runtime observations.
+
+Verify both releases and recompute the TS-M11 comparison offline from the repository root. The verification uses the frozen artifacts and requires no Docker daemon or subject checkout.
+
+```powershell
+.\.venv\Scripts\python.exe tools/freeze_jss_phase4_v2.py
+Get-Content results/jss/phase4-v2/report.md -Encoding utf8
+```
+
 ## JSS Phase 3
 
 The [versioned roster](results/jss/phase3-v1/corpus.csv) links 32 specifications to patches and pinned subjects. The [offline ablation report](results/jss/phase3-v1/ablations.md) scores the 16 historical pairs. The [16 new designs](mutations/jss/phase3-v1/implementation-manifest.yaml) have separate reference graphs and contracts. Their [review records](cases/jss/phase3-v1/ground-truth-review.yaml) identify the intended claim, source locations, proposed validation and remaining uncertainty. No execution outcome is assigned to these designs.

@@ -9,7 +9,16 @@ import yaml
 
 from archdrift.analysis.static_observation import static_interactions_to_observations
 from archdrift.experiments.capture_review import validate_capture
-from archdrift.experiments.corpus import FREEZE, PROFILE, extension_ids, reviews, validate_plan
+from archdrift.experiments.corpus import (
+    FREEZE,
+    PROFILE,
+    REVIEW,
+    SUPPLEMENT_LOCK,
+    SUPPLEMENT_PLAN,
+    extension_ids,
+    reviews,
+    validate_plan,
+)
 from archdrift.experiments.evidence_snapshot import load_observation_snapshot
 from archdrift.experiments.paired import LOCK
 from archdrift.experiments.static_profile import load_non_runtime_evidence_profile
@@ -19,6 +28,8 @@ from archdrift.model.source_static import StaticResolutionSet
 DESIGN = Path("cases/jss/phase4-v1")
 EVIDENCE = Path("evidence/jss/phase4-v1")
 REPORT = Path("results/jss/phase4-v1")
+SUPPLEMENT_EVIDENCE = Path("evidence/jss/phase4-v2")
+SUPPLEMENT_REPORT = Path("results/jss/phase4-v2")
 PROTOCOL = DESIGN / "protocol.yaml"
 SERVICE = {"teastore": "webui", "eshop": "basket-api", "astronomy-shop": "checkout"}
 TRACE = "traces.otlp.json"
@@ -49,7 +60,8 @@ def verify_inputs(root: Path) -> dict[str, str]:
 
 
 def check_snapshot(root: Path, system: str, variant: str, pin: str) -> Path:
-    folder = EVIDENCE / system / "non-runtime" / variant
+    supplement = (system, variant) == ("teastore", "TS-M11")
+    folder = (SUPPLEMENT_EVIDENCE if supplement else EVIDENCE) / system / "non-runtime" / variant
     meta = json.loads((root / folder / "acquisition.json").read_bytes())
     path = folder / "observations.json"
     snapshot = load_observation_snapshot(root / path)
@@ -74,7 +86,7 @@ def check_snapshot(root: Path, system: str, variant: str, pin: str) -> Path:
         or meta["variant"] != variant
         or meta["commit"] != pin
         or meta["patch_sha256"] != patch
-        or meta["specifications_sha256"] != sha(root / FREEZE)
+        or meta["specifications_sha256"] != sha(root / (SUPPLEMENT_LOCK if supplement else FREEZE))
         or set(scans) != {s.path for s in profile.source_roots}
         or any(set(scans[s.path]["packs"]) != set(s.rule_packs) for s in profile.source_roots)
         or any(
@@ -125,13 +137,14 @@ def verify_execution(
     system, mid = start["system"], start["mutation"]
     profile = start["profile"]
     pins = {s.id: s.commit for s in load_subject_lock(root / LOCK).subjects}
-    if mid not in extension_ids(root, system):
+    supplement = (system, mid) == ("teastore", "TS-M11")
+    if not supplement and mid not in extension_ids(root, system):
         raise ValueError(f"Unexpected intervention {mid}")
     record: dict[str, Any] = json.loads((folder / "execution.json").read_bytes())
     patch = sha(root / "mutations/patches" / system / f"{mid}.patch")
     digest = validate_capture(folder / TRACE, SERVICE[system])
     if (
-        start["protocol_sha256"] != sha(root / PROTOCOL)
+        start["protocol_sha256"] != sha(root / (SUPPLEMENT_PLAN if supplement else PROTOCOL))
         or record["system_id"] != system
         or record["mutation_id"] != mid
         or record["baseline_commit"] != pins[system]
@@ -147,7 +160,25 @@ def verify_execution(
         or any(hashes[k] != v for k, v in record.get("artifacts_sha256", {}).items())
     ):
         raise ValueError(f"Execution provenance mismatch {folder}")
-    check_workload(system, profile, record, reviews(root)[mid].workload)
+    check_workload(
+        system,
+        profile,
+        record,
+        reviews(root, SUPPLEMENT_PLAN if supplement else REVIEW)[mid].workload,
+    )
+    if supplement:
+        variant = mid if start["run"] else "baseline"
+        snapshot = check_snapshot(root, system, variant, pins[system])
+        acquisition = json.loads((root / snapshot.with_name("acquisition.json")).read_bytes())
+        if (
+            profile != "tea"
+            or start["run"] not in (0, 1)
+            or record["descriptor_sha256"] != acquisition["descriptor_sha256"]
+            or record["image_id"]
+            != start["environment"]["images"]["archdrift-teastore-base:34b37f7"]
+            or record["auth_addr"] != (["AUTH_ADDR=http://auth:8080"] if start["run"] else [])
+        ):
+            raise ValueError("Invalid TS-M11 deployment")
     if system == "teastore" and record["compose_sha256"] != hashes["compose.yaml"]:
         raise ValueError("Unverified TeaStore deployment")
     if system == "astronomy-shop" and (
@@ -177,6 +208,11 @@ def check_pair(
     ):
         raise ValueError("Incompatible baseline")
     if start["system"] == "teastore":
+        if start["mutation"] == "TS-M11" and (
+            base_start["mutation"] != start["mutation"]
+            or record["other_bindings_sha256"] != baseline["other_bindings_sha256"]
+        ):
+            raise ValueError("Unexpected change in image environment")
         changed = {"TS-M07": "auth", "TS-M08": "image", "TS-M10": "recommender"}.get(
             start["mutation"]
         )

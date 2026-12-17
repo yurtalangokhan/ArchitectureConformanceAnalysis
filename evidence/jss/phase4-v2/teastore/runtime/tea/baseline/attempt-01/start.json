@@ -1,0 +1,31 @@
+{
+  "baseline": null,
+  "baseline_sha256": null,
+  "commit": "34b37f7e7be433ce72d5f9455e66922a13116749",
+  "environment": {
+    "compose": "2.27.0-desktop.2",
+    "docker": "26.1.1 linux/amd64",
+    "git": "git version 2.31.1.windows.1",
+    "images": {
+      "archdrift-teastore-base:34b37f7": "sha256:9d1145263aa587cbe26ee5c4b361fe817572e56f17d760bd2bc9287692675098",
+      "archdrift-teastore-db:34b37f7": "sha256:32ccfb89456fe8fa8a04f6a7973591d30f0dba66100a6324d6cdea12b26dd16f",
+      "ghcr.io/open-telemetry/opentelemetry-collector-releases/opentelemetry-collector-contrib:0.160.0": "sha256:5f92255513d9fcfe89bedd02c1a244717bcde223827465031744d5ffdd8f0b2d"
+    },
+    "maven_java": [
+      "Apache Maven 3.9.16 (2bdd9fddda4b155ebf8000e807eb73fd829a51d5)",
+      "Maven home: C:\\Users\\yurta\\Tools\\apache-maven-3.9.16",
+      "Java version: 19.0.1, vendor: Oracle Corporation, runtime: E:\\tools\\jdk-19.0.1"
+    ],
+    "python": "3.12.10"
+  },
+  "mutation": "TS-M11",
+  "patch_sha256": null,
+  "profile": "tea",
+  "protocol_sha256": "bbdd9e8f150ee13407b06080663831d73d3572c5ad3ff9ab2c150a65469492d8",
+  "retry_reason": null,
+  "role": "baseline",
+  "run": 0,
+  "runner_sha256": "eb45cacbeed197882d3e825a18f1798301031d576b13c638a32e4b16f244a76b",
+  "started": "2026-12-17T09:57:39.580156+00:00",
+  "system": "teastore"
+}

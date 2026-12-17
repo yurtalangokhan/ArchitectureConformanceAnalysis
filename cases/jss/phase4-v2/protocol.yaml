@@ -1,0 +1,39 @@
+version: phase4-v2
+extends: cases/jss/phase4-v1/master-suite.yaml
+selection: >
+  Extend TeaStore with a declared service endpoint, matching the intervention family
+  of AS-M11 and ES-M11. The prior 32 outcomes were already available at selection.
+profiles:
+  tea: [TS-M11]
+repetitions: {}
+time_limits_seconds:
+  command: 600
+  runtime: 1500
+  cleanup: 120
+retry_policy: >
+  Retain each attempt. Retry only after diagnosing a build, infrastructure, startup,
+  workload or capture failure. Never retry a valid capture on detector results.
+baseline: >
+  Use the verified expanded baseline snapshot at the same pin. Acquire a fresh
+  unpatched runtime baseline and one mutant with the standard tea workload.
+cases:
+  TS-M11:
+    contract: TS-C011
+    intent: DECLARED
+    profile: expanded-v1
+    workload: login, product 7, recommend, profile
+    source_checks:
+    - path: examples/docker/docker-compose_default.yaml
+      contains: 'HOST_NAME: "auth"'
+    - path: examples/docker/docker-compose_default.yaml
+      contains: 'HOST_NAME: "image"'
+    - path: services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/rest/ImageProviderEndpoint.java
+      contains: '@Path("regenerateImages")'
+    validation: >
+      Compare the Compose descriptors and live image container bindings. Only the
+      mutant sets AUTH_ADDR to http://auth:8080. Require identical WARs, images,
+      agent, seed, collector and startup inputs, four successful workload steps,
+      correlated webui and auth login spans, and disjoint captures.
+    unresolved: >
+      The policy is experimental. The application code is unchanged. The workload
+      does not exercise image administration. The binding alone establishes no request.

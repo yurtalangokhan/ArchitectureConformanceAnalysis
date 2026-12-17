@@ -14,7 +14,14 @@ import yaml
 
 from archdrift.analysis.ecac import FAMILY, Intent, Policy, assess_document
 from archdrift.analysis.normalize import CanonicalRelationCandidate, canonicalize_observation
-from archdrift.experiments.corpus import COUNTS, extension_ids, planned_case, reviews
+from archdrift.experiments.corpus import (
+    COUNTS,
+    SUPPLEMENT_LOCK,
+    SUPPLEMENT_PLAN,
+    extension_ids,
+    planned_case,
+    reviews,
+)
 from archdrift.experiments.evidence_snapshot import load_observation_snapshot
 from archdrift.experiments.paired import LOCK, audit_suite
 from archdrift.experiments.phase4 import (
@@ -22,6 +29,7 @@ from archdrift.experiments.phase4 import (
     EVIDENCE,
     PROTOCOL,
     REPORT,
+    SUPPLEMENT_EVIDENCE,
     TRACE,
     attempt_outcome,
     check_pair,
@@ -65,16 +73,16 @@ def dump(path: Path, data: object) -> None:
     put(path, (json.dumps(data, sort_keys=True, indent=2) + "\n").encode())
 
 
-def table(name: str, rows: list[Row]) -> None:
+def table(name: str, rows: list[Row], report_dir: Path = REPORT) -> None:
     stream = io.StringIO()
     writer = csv.DictWriter(stream, fieldnames=list(rows[0]), lineterminator="\n")
     writer.writeheader()
     writer.writerows(rows)
-    put(REPORT / name, stream.getvalue().encode())
+    put(report_dir / name, stream.getvalue().encode())
 
 
-def design(case: CaseDefinition) -> str:
-    path = DESIGN / case.system_id / f"{case.variant}.yaml"
+def design(case: CaseDefinition, folder: Path = DESIGN) -> str:
+    path = folder / case.system_id / f"{case.variant}.yaml"
     put(path, yaml.safe_dump(case.model_dump(mode="json"), sort_keys=False).encode())
     return path.as_posix()
 
@@ -116,7 +124,7 @@ def teastore_deployment(raw: Path) -> Row:
                 key: value
                 for key, value in settings.get("environment", {}).items()
                 if key.startswith("OTEL_")
-                or key in {"REGISTRY_HOST", "DB_HOST", "JAVA_TOOL_OPTIONS"}
+                or key in {"REGISTRY_HOST", "DB_HOST", "JAVA_TOOL_OPTIONS", "AUTH_ADDR"}
             },
             "image": settings["image"],
             "ports": settings.get("ports", []),
@@ -125,18 +133,26 @@ def teastore_deployment(raw: Path) -> Row:
     }
 
 
-def collect(progress: bool) -> tuple[list[Row], dict[tuple[str, str], Row]]:
-    roster = jobs()
+def collect(
+    progress: bool, *, supplement: bool = False
+) -> tuple[list[Row], dict[tuple[str, str], Row]]:
+    if supplement:
+        roster = {("tea", "baseline"): ("TS-M11", 0), ("tea", "TS-M11-1"): ("TS-M11", 1)}
+        plan, evidence_dir = SUPPLEMENT_PLAN, SUPPLEMENT_EVIDENCE
+    else:
+        roster = jobs()
+        plan, evidence_dir = PROTOCOL, EVIDENCE
+    local = ROOT / LOCAL.with_name(plan.parent.name)
     entries = []
     valid: dict[tuple[str, str], Row] = {}
     seen: set[tuple[str, str]] = set()
-    operations = yaml.safe_load((ROOT / DESIGN / "operations.yaml").read_bytes())
+    operations = yaml.safe_load((ROOT / plan.parent / "operations.yaml").read_bytes())
     exclusions = operations["exclusions"]
     for attempt in sorted(
-        (ROOT / LOCAL).glob("*/*/attempt-*"),
+        local.glob("*/*/attempt-*"),
         key=lambda p: (p.parent.name != "baseline", p.as_posix()),
     ):
-        profile, job, label = attempt.relative_to(ROOT / LOCAL).parts
+        profile, job, label = attempt.relative_to(local).parts
         key = profile, job
         mid, index = roster[key]
         if not (attempt / "outcome.json").is_file():
@@ -145,7 +161,7 @@ def collect(progress: bool) -> tuple[list[Row], dict[tuple[str, str], Row]]:
             raise ValueError(f"Pending attempt {attempt}")
         start, outcome = read(attempt / "start.json"), attempt_outcome(attempt)
         log = (attempt / "run.log").read_bytes()
-        late = operations.get("appended_logs", {}).get(attempt.relative_to(ROOT / LOCAL).as_posix())
+        late = operations.get("appended_logs", {}).get(attempt.relative_to(local).as_posix())
         if late:
             if outcome["valid"] or hashlib.sha256(log).hexdigest() != late["final_sha256"]:
                 raise ValueError(f"Invalid appended log {attempt}")
@@ -156,16 +172,16 @@ def collect(progress: bool) -> tuple[list[Row], dict[tuple[str, str], Row]]:
             start["mutation"] != mid
             or start["profile"] != profile
             or index != start["run"]
-            or start["protocol_sha256"] != sha(ROOT / PROTOCOL)
+            or start["protocol_sha256"] != sha(ROOT / plan)
             or key in valid
             or bool(start["retry_reason"]) != (label != "attempt-01")
             or hashes != outcome["hashes"]
             or hashlib.sha256(log).hexdigest() != outcome["log_sha256"]
         ):
             raise ValueError(f"Attempt mismatch {attempt}")
-        dest = EVIDENCE / start["system"] / "runtime" / profile / job / label
+        dest = evidence_dir / start["system"] / "runtime" / profile / job / label
         relative = attempt.relative_to(ROOT)
-        reason = exclusions.get(attempt.relative_to(ROOT / LOCAL).as_posix())
+        reason = exclusions.get(attempt.relative_to(local).as_posix())
         row: Row = {
             "source": relative.as_posix(),
             "path": dest.as_posix(),
@@ -226,6 +242,8 @@ def collect(progress: bool) -> tuple[list[Row], dict[tuple[str, str], Row]]:
                         expected[target]["environment"]["DB_HOST"] = "db"
                     elif mid == "TS-M09":
                         expected["image"]["ports"] = ["127.0.0.1::8080"]
+                    elif mid == "TS-M11":
+                        expected["image"]["environment"]["AUTH_ADDR"] = "http://auth:8080"
                     if expected != row["deployment"]:
                         raise ValueError(f"Incompatible TeaStore deployment {mid}")
                 if start["system"] == "eshop" and (
@@ -404,9 +422,11 @@ def make_case(system: str, mid: str, base: Row, initial: Row) -> CaseDefinition:
     references = [
         before.with_name("acquisition.json"),
         after.with_name("acquisition.json"),
-        PROTOCOL,
+        SUPPLEMENT_PLAN if mid == "TS-M11" else PROTOCOL,
         Path(f"mutations/patches/{system}/{mid}.patch"),
     ]
+    if mid == "TS-M11":
+        references.append(SUPPLEMENT_LOCK)
     references.extend(
         p / file for p in runtime for file in ("start.json", "outcome.json", "execution.json")
     )
@@ -519,7 +539,7 @@ def publish(entries: list[Row], valid: dict[tuple[str, str], Row]) -> None:
     if len(historical) != 16 or any(c.missing for c in audit.cases):
         raise ValueError("Incomplete historical suite")
     paths = {c.variant: design(c) for c in historical}
-    roster = load_corpus_manifest(ROOT)
+    roster = load_corpus_manifest(ROOT, include_supplement=False)
     inventory: list[Row] = []
     baselines: list[Row] = []
     robustness: list[Row] = []
@@ -629,42 +649,51 @@ def publish(entries: list[Row], valid: dict[tuple[str, str], Row]) -> None:
     )
 
 
+def verify_frozen(design_dir: Path, report_dir: Path) -> list[Row]:
+    hashes = read(report_dir / "hashes.json")
+    for path, digest in hashes.items():
+        if sha(ROOT / path) != digest:
+            raise ValueError(f"Changed frozen artifact {path}")
+    attempts: list[Row] = json.loads((ROOT / report_dir / "attempts.json").read_bytes())
+    for row in attempts:
+        if row["outcome"]["valid"]:
+            verify_execution(ROOT, ROOT / row["path"], row["start"], row["outcome"]["hashes"])
+    suite = load_suite_definition(ROOT / design_dir / "master-suite.yaml")
+    current = [
+        build_case_input_manifest(root=ROOT, case_file=path).model_dump(mode="json")
+        for path in suite.cases
+    ]
+    if current != json.loads((ROOT / report_dir / "suite-manifest.json").read_bytes()):
+        raise ValueError("Frozen suite inputs changed")
+    print(f"Verified {len(current)} empirical cases and {len(hashes)} {design_dir.name} artifacts")
+    return attempts
+
+
+def freeze_hashes(design_dir: Path, evidence_dir: Path, report_dir: Path) -> None:
+    paths = [
+        p
+        for folder in (design_dir, evidence_dir, report_dir)
+        for p in (ROOT / folder).rglob("*")
+        if p.is_file() and p.name != "hashes.json"
+    ]
+    dump(report_dir / "hashes.json", {p.relative_to(ROOT).as_posix(): sha(p) for p in paths})
+
+
 def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--progress", action="store_true")
     parser.add_argument("--verify", action="store_true")
     args = parser.parse_args()
     verify_inputs(ROOT)
-    lock = REPORT / "hashes.json"
-    if args.verify or (ROOT / lock).is_file():
-        for path, digest in read(lock).items():
-            if sha(ROOT / path) != digest:
-                raise ValueError(f"Changed frozen artifact {path}")
-        attempts: list[Row] = json.loads((ROOT / REPORT / "attempts.json").read_bytes())
-        for row in attempts:
-            if row["outcome"]["valid"]:
-                verify_execution(ROOT, ROOT / row["path"], row["start"], row["outcome"]["hashes"])
-        suite = load_suite_definition(ROOT / DESIGN / "master-suite.yaml")
-        current = [
-            build_case_input_manifest(root=ROOT, case_file=path).model_dump(mode="json")
-            for path in suite.cases
-        ]
-        if current != json.loads((ROOT / REPORT / "suite-manifest.json").read_bytes()):
-            raise ValueError("Frozen suite inputs changed")
-        print(f"Verified {len(current)} empirical cases and {len(read(lock))} Phase 4 artifacts")
+    if args.verify or (ROOT / REPORT / "hashes.json").is_file():
+        verify_frozen(DESIGN, REPORT)
         return
     entries, valid = collect(args.progress)
     if args.progress:
         print(f"{len(valid)} valid slots from {len(entries)} completed attempts")
         return
     publish(entries, valid)
-    paths = [
-        p
-        for folder in (DESIGN, EVIDENCE, REPORT)
-        for p in (ROOT / folder).rglob("*")
-        if p.is_file() and p.name != "hashes.json"
-    ]
-    dump(lock, {p.relative_to(ROOT).as_posix(): sha(p) for p in paths})
+    freeze_hashes(DESIGN, EVIDENCE, REPORT)
 
 
 if __name__ == "__main__":

@@ -1,0 +1,9 @@
+schema_version: '1.0'
+system_id: teastore
+contracts:
+- id: TS-C011
+  type: FORBIDDEN_RELATION
+  source: image
+  relation: CALLS
+  target: auth
+  description: Keep the image provider independent of a directly configured authentication endpoint.

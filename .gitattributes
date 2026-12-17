@@ -1,5 +1,6 @@
 # Preserve the byte-level fingerprints of the published experiment inputs.
 /src/archdrift/**/*.py text eol=crlf
+/tools/run_teastore_runtime.py text eol=lf
 /pyproject.toml text eol=crlf
 /cases/real/astronomy-shop/*.yaml text eol=crlf
 /cases/real/astronomy-suite.yaml text eol=crlf
@@ -20,6 +21,7 @@
 /cases/jss/** text eol=lf
 /evidence/jss/** text eol=lf
 /evidence/jss/phase4-v1/*/runtime/** -text
+/evidence/jss/phase4-v2/*/runtime/** -text
 /results/jss/** text eol=lf
 /results/real-experiments/master/suite-manifest.json text eol=crlf
 /results/real-experiments/master/suite-summary.csv text eol=crlf

@@ -1,0 +1,16 @@
+{
+  "ended": "2026-12-17T10:08:25.509236+00:00",
+  "hashes": {
+    "collector.yaml": "b449cff9e15e33b811345a055f8ca665b869cd579bdb1cda2ef6f7c90483b629",
+    "compose.yaml": "744ec0ead56f18dc6180ab46462866eeb89b5bf92423c70b0afa4f7d8318e2cd",
+    "detector.json": "a7dcbab400697b1024fa46f7dc1dcfe9e7a8ed64d3c225dc3dbf40846fa2ec51",
+    "execution.json": "ba095d84bece5a6345315410c793852b843fbdc1c935928239defcd69899cf9d",
+    "teastore-seed.sql": "80599eef3375bba008bb4fef64a6d94a5c135afa25c59ca9ce6c27c2fe51c9f6",
+    "teastore-start.sh": "1e4d0fffe69e4777ac530c5363284428c3b6faa9706325ff49e22e57280abc89",
+    "traces.otlp.json": "97a4d28dee7b40b1e53adab98c97ead540a99bbe07a692cdad62248d21f49098",
+    "traces.otlp.jsonl": "a45ba76752c6485764b7a576bc523f2ce79506d826e712e48a152ba0ccd1e334"
+  },
+  "log_sha256": "bbb3f680a907cdec881f99e6e32068a27d50af58b93349a7504dadd4d84d452a",
+  "reason": null,
+  "valid": true
+}

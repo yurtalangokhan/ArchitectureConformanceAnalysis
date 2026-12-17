@@ -28,7 +28,7 @@ def _edges(edges: Iterable[RelationIdentity]) -> str:
 
 def _roster(root: Path, truths: dict[str, GroundTruth]) -> list[Row]:
     review = reviews(root)
-    manifest = load_corpus_manifest(root)
+    manifest = load_corpus_manifest(root, include_supplement=False)
     pins = {s.id: s.commit for s in load_subject_lock(root / LOCK).subjects}
     rows = []
     for mid, truth in sorted(truths.items()):

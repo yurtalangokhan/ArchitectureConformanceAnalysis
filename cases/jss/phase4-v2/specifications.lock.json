@@ -1,0 +1,9 @@
+{
+  "cases/jss/phase3-v1/specifications.lock.json": "76ebf71edbc269c6df8f24fc1d217d5e8b1ed78809a51c9aacc85c0bb355a5a6",
+  "cases/jss/phase4-v2/protocol.yaml": "bbdd9e8f150ee13407b06080663831d73d3572c5ad3ff9ab2c150a65469492d8",
+  "cases/jss/phase4-v2/teastore/contracts.yaml": "e4b59d32da0d1dfa9d6552701567fecfa7e095f12f205279793e1a51ad2dd447",
+  "mutations/jss/phase4-v2/implementation-manifest.yaml": "7a0fa77156a39ad0eb827c4bad35d711bbab7faab7db9d8758b408eb5b449e65",
+  "mutations/patches/teastore/TS-M11.patch": "55e2a03c7d0f5d2ca22482efd04e4833a272915d61c94c44bd10d7b991787ed3",
+  "mutations/teastore/TS-M11.yaml": "beba5fc7303c393894c305e0cf7a29714f367560a69f90be18648d9359b2412d",
+  "results/jss/phase4-v1/hashes.json": "1338889b35728a41ee177d353467a0b1a7e124531f494783cff722befc2ba1be"
+}

@@ -12,7 +12,7 @@ from typing import Any
 
 import yaml
 
-from archdrift.experiments.corpus import extension_ids
+from archdrift.experiments.corpus import SUPPLEMENT_PLAN, extension_ids, require_fresh_case, reviews
 from archdrift.experiments.phase4 import REPORT, attempt_outcome, sha, verify_inputs
 from archdrift.experiments.subjects import load_subject_lock
 
@@ -52,7 +52,7 @@ def wait_for_slot(raw: Path) -> None:
     while True:
         pending = [
             p
-            for p in LOCAL.glob("*/*/attempt-*/start.json")
+            for p in LOCAL.parent.glob("phase4-v*/*/*/attempt-*/start.json")
             if not p.with_name("outcome.json").exists()
         ]
         if (
@@ -111,9 +111,16 @@ def run(
     prefix = mid[:2]
     system = SYSTEMS[prefix]
     role = "mutant" if run_id else "baseline"
-    if mid not in extension_ids(ROOT, system):
+    plan, local = PLAN, LOCAL
+    if mid == "TS-M11":
+        require_fresh_case(ROOT, system, mid)
+        if profile != "tea" or run_id not in (0, 1):
+            raise ValueError("Unexpected TS-M11 slot")
+        plan = ROOT / SUPPLEMENT_PLAN
+        local = LOCAL.with_name(plan.parent.name)
+    elif mid not in extension_ids(ROOT, system):
         raise ValueError(mid)
-    job = LOCAL / profile / (f"{mid}-{run_id}" if run_id else "baseline")
+    job = local / profile / (f"{mid}-{run_id}" if run_id else "baseline")
     patch = ROOT / f"mutations/patches/{system}/{mid}.patch"
     commit = next(
         s.commit
@@ -128,7 +135,7 @@ def run(
         "run": run_id,
         "commit": commit,
         "patch_sha256": sha(patch) if run_id else None,
-        "protocol_sha256": sha(PLAN),
+        "protocol_sha256": sha(plan),
         "environment": env,
         "baseline": baseline.relative_to(ROOT).as_posix() if baseline else None,
         "baseline_sha256": sha(baseline / "traces.otlp.json") if baseline else None,
@@ -191,7 +198,7 @@ def run(
                 stdout=stream,
                 stderr=subprocess.STDOUT,
                 cwd=ROOT,
-                timeout=CONFIG["time_limits_seconds"]["runtime"],
+                timeout=yaml.safe_load(plan.read_bytes())["time_limits_seconds"]["runtime"],
             )
         if process.returncode:
             reason = f"runner exit {process.returncode}"
@@ -230,13 +237,24 @@ def main() -> None:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("profile", choices=[*CONFIG["profiles"], "tea-extra"])
     parser.add_argument("--only", nargs="+")
+    parser.add_argument("--supplement", action="store_true", help="Only the TS-M11 pair")
     parser.add_argument("--retry", help="Document the resolved operational failure")
     args = parser.parse_args()
-    if (ROOT / REPORT / "hashes.json").is_file():
+    if args.supplement:
+        if args.profile != "tea":
+            parser.error("The supplement uses only the tea profile")
+        require_fresh_case(ROOT, "teastore", "TS-M11")
+        for anchor in reviews(ROOT, SUPPLEMENT_PLAN)["TS-M11"].source_checks:
+            if anchor.contains not in (ROOT / "subjects/teastore" / anchor.path).read_text(
+                encoding="utf-8"
+            ):
+                raise ValueError(f"Source anchor mismatch in {anchor.path}")
+    elif (ROOT / REPORT / "hashes.json").is_file():
         parser.error("Phase 4 has been frozen. Use freeze_jss_phase4.py --verify.")
     verify_inputs(ROOT)
     profile = args.profile
-    cases = ["TS-M10"] if profile == "tea-extra" else CONFIG["profiles"][profile]
+    config = yaml.safe_load((ROOT / SUPPLEMENT_PLAN).read_bytes()) if args.supplement else CONFIG
+    cases = ["TS-M10"] if profile == "tea-extra" else config["profiles"][profile]
     prefix = cases[0][:2]
     if args.only and not set(args.only) <= set(cases):
         parser.error("Case outside this profile")
@@ -252,7 +270,7 @@ def main() -> None:
         indexes = [1]
         if profile == "tea-extra":
             indexes = [3]
-        elif mid in CONFIG["repetitions"]:
+        elif mid in config["repetitions"]:
             indexes = [1, 2] if mid == "TS-M10" else [1, 2, 3]
         for index in indexes:
             if run(profile, mid, index, env, baseline, args.retry) is None:

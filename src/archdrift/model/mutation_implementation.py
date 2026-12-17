@@ -208,12 +208,17 @@ def load_mutation_implementation_manifest(
     )
 
 
-def load_corpus_manifest(root: Path) -> MutationImplementationManifest:
-    """Combine the immutable historical manifest with the JSS extension."""
+def load_corpus_manifest(
+    root: Path, *, include_supplement: bool = True
+) -> MutationImplementationManifest:
+    """Preserve the Phase 3 roster for replay and include the supplement for new work."""
+    folders = ["mutations", "mutations/jss/phase3-v1"]
+    if include_supplement:
+        folders.append("mutations/jss/phase4-v2")
     return MutationImplementationManifest(
         implementations=tuple(
             entry
-            for folder in ("mutations", "mutations/jss/phase3-v1")
+            for folder in folders
             for entry in load_mutation_implementation_manifest(
                 root / folder / "implementation-manifest.yaml"
             ).implementations
