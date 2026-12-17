@@ -2,6 +2,7 @@
 
 import csv
 import json
+import subprocess
 from pathlib import Path
 
 import pytest
@@ -27,6 +28,28 @@ from archdrift.experiments.subjects import load_subject_lock
 from archdrift.experiments.suite import load_suite_definition
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_collector_checkout_preserves_capture_hash_on_lf_hosts(tmp_path: Path) -> None:
+    """Start with the normalized Git blob, independent of the developer's checkout."""
+    collector = Path("runtime/astronomy/otelcol-capture.yml")
+    (tmp_path / ".gitattributes").write_bytes((ROOT / ".gitattributes").read_bytes())
+    (tmp_path / collector).parent.mkdir(parents=True)
+    (tmp_path / collector).write_bytes((ROOT / collector).read_bytes().replace(b"\r\n", b"\n"))
+    git = ["git", "-c", "core.autocrlf=false", "-c", "core.eol=lf"]
+    subprocess.run([*git, "init", "--quiet"], cwd=tmp_path, check=True)
+    subprocess.run([*git, "add", "--", collector.as_posix()], cwd=tmp_path, check=True)
+    subprocess.run(
+        [*git, "checkout-index", "--prefix=checkout/", "--", collector.as_posix()],
+        cwd=tmp_path,
+        check=True,
+    )
+    captures = ROOT / "evidence/jss/phase4-v1/astronomy-shop/runtime"
+    expected = {
+        json.loads(path.read_bytes())["collector_sha256"]
+        for path in captures.rglob("execution.json")
+    }
+    assert {sha(tmp_path / "checkout" / collector)} == expected
 
 
 def test_only_new_interventions_and_all_offline_controls() -> None:

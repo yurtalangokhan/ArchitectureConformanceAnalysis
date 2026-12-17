@@ -24,7 +24,7 @@ def paper_results(result: ExperimentSuiteResult) -> str:
     }
     expected = {case.mutation_id for case in result.cases}
     lines = [
-        "# ICSA 2027 Results and Discussion",
+        "# Pooled evidence in the original cohort",
         "",
         "## Results",
         "",
@@ -164,7 +164,7 @@ def main() -> None:
     )
     parser.add_argument("--project-root", type=Path, default=Path.cwd())
     parser.add_argument(
-        "--paper", action="store_true", help="Write the ICSA Results and Discussion package.",
+        "--paper", action="store_true", help="Write the original pooled analysis and discussion.",
     )
     args = parser.parse_args()
     root = args.project_root.resolve()
@@ -174,7 +174,7 @@ def main() -> None:
     output = root / "results/experiment-suite/legacy"
     print(write_suite_reports(result=result, output_dir=output))
     if args.paper:
-        (output / "icsa-2027-results-discussion.md").write_text(
+        (output / "pooled-results-discussion.md").write_text(
             paper_results(result), encoding="utf-8",
         )
 

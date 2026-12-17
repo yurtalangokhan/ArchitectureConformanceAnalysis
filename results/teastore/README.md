@@ -1,10 +1,10 @@
 # TeaStore
 
-[All experiments](../README.md) · [Download the combined CSV](mutations.csv) · [Historical report](../real-experiments/teastore/suite-report.md) · [Current report](../jss/phase5-v1/report.md)
+[Study report](../report.md) · [All experiments](../README.md) · [Download the combined CSV](mutations.csv) · [Original cohort](../real-experiments/teastore/suite-report.md)
 
 Each row represents one controlled mutation. Select its ID to inspect the case, or its change to read the oracle. A dash means the mutation was outside that release.
 
-| Mutation | Intended change | ICSA | JSS 1 | JSS 3 | JSS 5 Union | JSS 5 ECAC |
+| Mutation | Intended change | Pooled | Paired | Expanded source | Naive Union | ECAC |
 |---|---|---|---|---|---|---|
 | [TS-M01](../../cases/jss/phase4-v1/teastore/TS-M01.yaml) | [Add auth CALLS recommender](../../mutations/teastore/TS-M01.yaml) | Hit | Hit | Hit | Hit | Hit |
 | [TS-M02](../../cases/jss/phase4-v1/teastore/TS-M02.yaml) | [Add auth CALLS image](../../mutations/teastore/TS-M02.yaml) | Hit | Hit | Hit | Hit | Hit |
@@ -18,6 +18,6 @@ Each row represents one controlled mutation. Select its ID to inspect the case, 
 | [TS-M10](../../cases/jss/phase4-v1/teastore/TS-M10.yaml) | [Add recommender CALLS image](../../mutations/teastore/TS-M10.yaml) | — | — | — | Hit | Hit |
 | [TS-M11](../../cases/jss/phase4-v2/teastore/TS-M11.yaml) | [Add image CALLS auth](../../mutations/teastore/TS-M11.yaml) | — | — | — | Hit | Hit |
 
-ICSA used pooled evidence. JSS 1 compared paired observations. JSS 3 shows the expanded source profile. JSS 5 requires all expected edits and newly observed target violations in the full view. A hit alone cannot confirm an introduction.
+The first three columns of outcomes cover the original cohort. They show pooled target matches, paired changes and paired changes with expanded source analysis. The last two columns cover all mutations. Both methods require every expected edit and every target violation newly observed relative to baseline.
 
-The CSV separates reference matches, paired hits and confirmed declarations for both methods. It also lists repository paths for patches and both trace roles. See the [release guide](../README.md) for scoring rules and intermediate analyses.
+The CSV separates reference matches, paired hits and confirmed declarations for both methods. It also lists repository paths for patches and both trace roles. See the [data guide](../README.md) for scoring rules and supporting analyses.

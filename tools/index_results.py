@@ -52,7 +52,7 @@ def join_releases() -> dict[str, list[Row]]:
     if not original == pooled.keys() == paired.keys() == expanded.keys():
         raise ValueError("Historical cohorts disagree")
     if any(data.keys() != catalog.keys() for data in (baseline, mutant, union, ecac)):
-        raise ValueError("Missing or extra Phase 5 cases")
+        raise ValueError("Missing or extra paired cases")
     groups: dict[str, list[Row]] = {system: [] for system in SYSTEMS}
     for mid, spec in sorted(catalog.items()):
         system = spec["system"]
@@ -66,9 +66,9 @@ def join_releases() -> dict[str, list[Row]]:
             additions=spec["additions"],
             removals=spec["removals"],
             targets=spec["violations"],
-            icsa_fused="",
-            phase1_paired="",
-            phase3_expanded="",
+            pooled_fused="",
+            paired_original="",
+            paired_expanded="",
         )
         if mid in original:
             old = pooled[mid]
@@ -82,9 +82,9 @@ def join_releases() -> dict[str, list[Row]]:
             ):
                 raise ValueError(f"Incompatible historical entry for {mid}")
             row.update(
-                icsa_fused=str(expected <= set(old["detected_violations"].split(";"))),
-                phase1_paired=paired[mid]["observed_match"],
-                phase3_expanded=expanded[mid]["detected"],
+                pooled_fused=str(expected <= set(old["detected_violations"].split(";"))),
+                paired_original=paired[mid]["observed_match"],
+                paired_expanded=expanded[mid]["detected"],
             )
         for name, record in (("naive_union", a), ("ecac", b)):
             for field in (
@@ -94,7 +94,7 @@ def join_releases() -> dict[str, list[Row]]:
                 "definitive",
                 "total",
             ):
-                row[f"phase5_{name}_{field}"] = record[field]
+                row[f"{name}_{field}"] = record[field]
         row.update(
             case=spec["case"],
             oracle=spec["oracle"],
@@ -110,22 +110,22 @@ def page(system: str, rows: list[Row]) -> str:
     lines = [
         f"# {SYSTEMS[system]}",
         "",
-        "[All experiments](../README.md) · [Download the combined CSV](mutations.csv) · "
-        f"[Historical report](../real-experiments/{system}/suite-report.md) · "
-        f"[Current report](../{CURRENT}/report.md)",
+        "[Study report](../report.md) · [All experiments](../README.md) · "
+        "[Download the combined CSV](mutations.csv) · "
+        f"[Original cohort](../real-experiments/{system}/suite-report.md)",
         "",
         "Each row represents one controlled mutation. Select its ID to inspect the case, "
         "or its change to read the oracle. A dash means the mutation was outside that release.",
         "",
-        "| Mutation | Intended change | ICSA | JSS 1 | JSS 3 | JSS 5 Union | JSS 5 ECAC |",
+        "| Mutation | Intended change | Pooled | Paired | Expanded source | Naive Union | ECAC |",
         "|---|---|---|---|---|---|---|",
     ]
     fields = (
-        "icsa_fused",
-        "phase1_paired",
-        "phase3_expanded",
-        "phase5_naive_union_detected",
-        "phase5_ecac_detected",
+        "pooled_fused",
+        "paired_original",
+        "paired_expanded",
+        "naive_union_detected",
+        "ecac_detected",
     )
     for r in rows:
         operation = "Add" if r["additions"] else "Remove"
@@ -139,13 +139,14 @@ def page(system: str, rows: list[Row]) -> str:
     lines.extend(
         [
             "",
-            "ICSA used pooled evidence. JSS 1 compared paired observations. JSS 3 shows the "
-            "expanded source profile. JSS 5 requires all expected edits and newly observed "
-            "target violations in the full view. A hit alone cannot confirm an introduction.",
+            "The first three columns of outcomes cover the original cohort. They show pooled "
+            "target matches, paired changes and paired changes with expanded source analysis. "
+            "The last two columns cover all mutations. Both methods require every expected "
+            "edit and every target violation newly observed relative to baseline.",
             "",
             "The CSV separates reference matches, paired hits and confirmed declarations for "
             "both methods. It also lists repository paths for patches and both trace roles. "
-            "See the [release guide](../README.md) for scoring rules and intermediate analyses.",
+            "See the [data guide](../README.md) for scoring rules and supporting analyses.",
             "",
         ]
     )

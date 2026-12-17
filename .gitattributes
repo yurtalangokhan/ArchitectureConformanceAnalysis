@@ -1,6 +1,7 @@
 # Preserve the byte-level fingerprints of the published experiment inputs.
 /src/archdrift/**/*.py text eol=crlf
 /tools/run_teastore_runtime.py text eol=lf
+/runtime/astronomy/otelcol-capture.yml text eol=crlf
 /pyproject.toml text eol=crlf
 /cases/real/astronomy-shop/*.yaml text eol=crlf
 /cases/real/astronomy-suite.yaml text eol=crlf
