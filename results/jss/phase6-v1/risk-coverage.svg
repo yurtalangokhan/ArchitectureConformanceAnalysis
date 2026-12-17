@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img">
+<title>Selective risk and decision coverage</title><desc>Full view · 173 mutant checks · Identical points share a marker</desc>
+<rect width="960" height="530" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36.00" y="43.00" font-size="25" fill="#152b40" text-anchor="start">Selective risk and decision coverage</text>
+<text x="36.00" y="74.00" font-size="16" fill="#456078" text-anchor="start">Full view · 173 mutant checks · Identical points share a marker</text>
+<path d="M90 440.0H880 M90.0 120V440" fill="none" stroke="#d7dfe5"/>
+<text x="79.00" y="445.00" font-size="15" fill="#152b40" text-anchor="end">0%</text>
+<text x="90.00" y="467.00" font-size="15" fill="#152b40" text-anchor="middle">0%</text>
+<path d="M90 376.0H880 M248.0 120V440" fill="none" stroke="#d7dfe5"/>
+<text x="79.00" y="381.00" font-size="15" fill="#152b40" text-anchor="end">3%</text>
+<text x="248.00" y="467.00" font-size="15" fill="#152b40" text-anchor="middle">20%</text>
+<path d="M90 312.0H880 M406.0 120V440" fill="none" stroke="#d7dfe5"/>
+<text x="79.00" y="317.00" font-size="15" fill="#152b40" text-anchor="end">6%</text>
+<text x="406.00" y="467.00" font-size="15" fill="#152b40" text-anchor="middle">40%</text>
+<path d="M90 248.0H880 M564.0 120V440" fill="none" stroke="#d7dfe5"/>
+<text x="79.00" y="253.00" font-size="15" fill="#152b40" text-anchor="end">9%</text>
+<text x="564.00" y="467.00" font-size="15" fill="#152b40" text-anchor="middle">60%</text>
+<path d="M90 184.0H880 M722.0 120V440" fill="none" stroke="#d7dfe5"/>
+<text x="79.00" y="189.00" font-size="15" fill="#152b40" text-anchor="end">12%</text>
+<text x="722.00" y="467.00" font-size="15" fill="#152b40" text-anchor="middle">80%</text>
+<path d="M90 120.0H880 M880.0 120V440" fill="none" stroke="#d7dfe5"/>
+<text x="79.00" y="125.00" font-size="15" fill="#152b40" text-anchor="end">15%</text>
+<text x="880.00" y="467.00" font-size="15" fill="#152b40" text-anchor="middle">100%</text>
+<text x="32.00" y="106.00" font-size="15" fill="#152b40" text-anchor="start">Risk among definitive decisions</text>
+<text x="483.00" y="507.00" font-size="17" fill="#152b40" text-anchor="middle">Decision coverage</text>
+<circle cx="806.94" cy="209.00" r="8" fill="#20518b"/>
+<text x="790.94" y="214.00" font-size="17" fill="#20518b" text-anchor="end">Naive Union</text>
+<text x="790.94" y="238.00" font-size="17" fill="#20518b" text-anchor="end">90.8% coverage, 10.8% risk</text>
+<circle cx="245.26" cy="251.76" r="8" fill="#00695c"/>
+<text x="261.26" y="256.76" font-size="17" fill="#00695c" text-anchor="start">Witness-Only Union</text>
+<text x="261.26" y="280.76" font-size="17" fill="#00695c" text-anchor="start">ECAC</text>
+<text x="261.26" y="304.76" font-size="17" fill="#00695c" text-anchor="start">ECAC with certificates</text>
+<text x="261.26" y="328.76" font-size="17" fill="#00695c" text-anchor="start">19.7% coverage, 8.8% risk</text>
+</g></svg>

@@ -1,0 +1,8 @@
+View,Baseline,Mutant
+Deployment,173/173,173/173
+Deployment+Runtime,173/173,173/173
+Runtime,173/173,173/173
+Source,173/173,173/173
+Source+Deployment,173/173,173/173
+Source+Deployment+Runtime,173/173,173/173
+Source+Runtime,173/173,173/173

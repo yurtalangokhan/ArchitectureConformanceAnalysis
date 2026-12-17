@@ -1,0 +1,33 @@
+release: phase6-v1
+parent: results/jss/phase5-v1/manifest.json
+design: Retrospective offline analysis. Earlier results and proposed equivalence were known.
+question: Can scoped completeness resolve architectural decisions beyond witness-based abstention?
+primary:
+  suite: cases/jss/phase5-v1/master-suite.yaml
+  profile: expanded-v1
+  outcome: All expected structural edits and newly observed target violations. No inferred removals.
+  scoring: Preserve the mutant structural labels. Baseline agreements are descriptive.
+  replication: One primary pair per mutation, views and methods repeated within that unit.
+declaration:
+  population: Phase 4 role snapshots with verified descriptor hashes and the expanded profile.
+  targets: The bounded language includes service-to-service endpoints and explicit registry discovery.
+  scopes:
+    astronomy-shop: Direct Compose service address imports under pinned host defaults.
+    eshop: Direct unconditional project references in AddProject initializer chains in Program.cs.
+    teastore: Explicit Compose service address and registry bindings in the default file.
+  exclusion: No global DECLARED, STRUCTURAL, source, runtime, port exposure or ownership closure.
+  partial: Withhold every mutant certificate, retaining baseline certificates. Simulate a role outage.
+  scoring: Only the independently anchored target checks in declaration-review.yaml.
+  interpretation: A changed declaration does not prove removal of executable behavior.
+controls: Synthetic two-node controls are disjoint from all empirical denominators.
+hypothetical_costs:
+  Equal cost: [1, 1, 1]
+  Governance-oriented: [10, 3, 1]
+  Security-oriented: [20, 5, 1]
+  Safety-oriented sensitivity: [50, 10, 1]
+  High manual review cost: [10, 3, 5]
+grid:
+  false_satisfaction: [0, 1, 2, 5, 10, 15, 20, 30, 40, 50, 75, 100]
+  false_violation: [0, 1, 3, 5, 10, 20]
+  unknown: [1, 2, 5]
+review: Independent experts pending. Compute agreement only for matched categorical responses.

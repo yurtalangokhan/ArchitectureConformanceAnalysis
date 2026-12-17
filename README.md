@@ -2,7 +2,13 @@
 
 ArchitectureDrift checks microservice architecture contracts using deployment descriptors, source code and OpenTelemetry traces. It compares **Naive Union** with **evidence-completeness-aware conformance (ECAC)**, which can leave a decision unknown when evidence is insufficient.
 
-**[Browse all results](results/README.md)** · [Study protocol](cases/jss/phase5-v1/method.md) · [Reproduction guide](docs/reproduction.md) · [Evidence map](evidence/README.md)
+**[Browse all results](results/README.md)** · [Scoped completeness](results/jss/phase6-v1/report.md) · [Reproduction guide](docs/reproduction.md) · [Evidence map](evidence/README.md)
+
+## JSS Phase 6
+
+The [completeness study](results/jss/phase6-v1/report.md) compares ECAC with Witness-Only Union on the same paired inputs. Without certificates their verdicts agree on every expanded structural view. For separately bounded declarations, verified inventories resolve additional decisions, including the three [required binding removals](results/jss/phase6-v1/removal-analysis.md). The structural endpoint is unchanged.
+
+Read the [risk and coverage analysis](results/jss/phase6-v1/break-even-analysis.md) alongside the [publication assessment](results/jss/phase6-v1/publication-readiness.md). Independent expert review is pending. After installation run `python tools/run_jss_phase6.py --verify` for offline validation.
 
 ## Experiments by system
 

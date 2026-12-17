@@ -1,0 +1,23 @@
+view,role,method,population,total,before,after,coverage_before,coverage_after,coverage_change,unknown_to_sat,unknown_to_viol,conflicts,differs_from_witness,changed_correct,changed_incorrect,changed_unlabelled
+Source,baseline,ECAC with certificates,all,173,11,11,0.06358381502890173,0.06358381502890173,0.0,0,0,0,0,0,0,0
+Deployment,baseline,ECAC with certificates,all,173,16,16,0.09248554913294797,0.09248554913294797,0.0,0,0,0,0,0,0,0
+Runtime,baseline,ECAC with certificates,all,173,2,2,0.011560693641618497,0.011560693641618497,0.0,0,0,0,0,0,0,0
+Source+Deployment,baseline,ECAC with certificates,all,173,16,16,0.09248554913294797,0.09248554913294797,0.0,0,0,0,0,0,0,0
+Source+Runtime,baseline,ECAC with certificates,all,173,13,13,0.07514450867052024,0.07514450867052024,0.0,0,0,0,0,0,0,0
+Deployment+Runtime,baseline,ECAC with certificates,all,173,18,18,0.10404624277456648,0.10404624277456648,0.0,0,0,0,0,0,0,0
+Source+Deployment+Runtime,baseline,ECAC with certificates,all,173,18,18,0.10404624277456648,0.10404624277456648,0.0,0,0,0,0,0,0,0
+Source,mutant,ECAC with certificates,all,173,11,11,0.06358381502890173,0.06358381502890173,0.0,0,0,0,0,0,0,0
+Deployment,mutant,ECAC with certificates,all,173,23,23,0.1329479768786127,0.1329479768786127,0.0,0,0,0,0,0,0,0
+Runtime,mutant,ECAC with certificates,all,173,13,13,0.07514450867052024,0.07514450867052024,0.0,0,0,0,0,0,0,0
+Source+Deployment,mutant,ECAC with certificates,all,173,24,24,0.13872832369942195,0.13872832369942195,0.0,0,0,0,0,0,0,0
+Source+Runtime,mutant,ECAC with certificates,all,173,23,23,0.1329479768786127,0.1329479768786127,0.0,0,0,0,0,0,0,0
+Deployment+Runtime,mutant,ECAC with certificates,all,173,33,33,0.1907514450867052,0.1907514450867052,0.0,0,0,0,0,0,0,0
+Source+Deployment+Runtime,mutant,ECAC with certificates,all,173,34,34,0.19653179190751446,0.19653179190751446,0.0,0,0,0,0,0,0,0
+Bounded,baseline,ECAC with certificates,all,38,16,38,0.42105263157894735,1.0,0.5789473684210527,22,0,0,22,4,0,18
+Bounded,baseline,ECAC with certificates,reviewed targets,7,3,7,0.42857142857142855,1.0,0.5714285714285714,4,0,0,4,4,0,0
+Bounded,baseline,ECAC with mutant outage,all,38,16,38,0.42105263157894735,1.0,0.5789473684210527,22,0,0,22,4,0,18
+Bounded,baseline,ECAC with mutant outage,reviewed targets,7,3,7,0.42857142857142855,1.0,0.5714285714285714,4,0,0,4,4,0,0
+Bounded,mutant,ECAC with certificates,all,38,17,38,0.4473684210526316,1.0,0.5526315789473685,18,3,0,21,3,0,18
+Bounded,mutant,ECAC with certificates,reviewed targets,7,4,7,0.5714285714285714,1.0,0.42857142857142855,0,3,0,3,3,0,0
+Bounded,mutant,ECAC with mutant outage,all,38,17,17,0.4473684210526316,0.4473684210526316,0.0,0,0,0,0,0,0,0
+Bounded,mutant,ECAC with mutant outage,reviewed targets,7,4,4,0.5714285714285714,0.5714285714285714,0.0,0,0,0,0,0,0,0

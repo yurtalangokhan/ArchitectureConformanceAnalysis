@@ -1,0 +1,120 @@
+{
+  "records": {
+    "20921dae77775319e07fa0c7b70dba6d90098e57e49b8f3e4ff00488ff7ab023": {
+      "artifact": "src/frontend/gateways/rpc/Ad.gateway.ts",
+      "attributes": {},
+      "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:AD_ADDR",
+      "type": "SOURCE_CODE"
+    },
+    "23e47a2d3a6a2c4cf4c916004e7a1e2929fbd22a2b54724890eacdf6cae946d7": {
+      "artifact": "scan/compose.resolved.json",
+      "attributes": {},
+      "locator": "services.frontend.environment.AD_ADDR",
+      "type": "DEPLOYMENT_CONFIG"
+    },
+    "25f6a906507bfd5bcd6073cd9553167cd9cafc4e9673820f16f1a9c5c40bc206": {
+      "artifact": "evidence/jss/phase6-v1/teastore/TS-M06/docker-compose_default.yaml",
+      "attributes": {
+        "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M06/acquisition.json",
+        "boundary": [
+          "registry"
+        ],
+        "inventory": {},
+        "scope": "declarations-v1-40624a1a7eb2821d0f3e8bfef56469c1ddc57fa3f4867f9732cf62ee81e72451",
+        "sha256": "8a0ff04afd98da084cc804a1426f831e3518e49987eedf4f259c0b0f62676e83"
+      },
+      "locator": "services.image.environment.REGISTRY_HOST",
+      "type": "DEPLOYMENT_CONFIG"
+    },
+    "cd8f2ec1ea346f9820343940612d8d998adeb91ecc60653d21eb8c9c24731ad2": {
+      "artifact": "scan/compose.resolved.json",
+      "attributes": {},
+      "locator": "services.image.environment.REGISTRY_HOST",
+      "type": "DEPLOYMENT_CONFIG"
+    },
+    "d4f63a31a1448448a552897ba3658b09c80b49019394d386148da77e1f3b0436": {
+      "artifact": "evidence/jss/phase6-v1/eshop/ES-M06/Program.cs",
+      "attributes": {
+        "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M06/acquisition.json",
+        "boundary": [
+          "basket-api",
+          "catalog-api",
+          "identity-api",
+          "order-processor",
+          "ordering-api",
+          "payment-processor",
+          "webapp",
+          "webhooks-api"
+        ],
+        "inventory": {},
+        "scope": "declarations-v1-fbefc786c8ba7d97ce3f7a4d085d80dafec2b9b1561d11c8e3b26e5fe5abb96e",
+        "sha256": "4acf0cfda12d9320b06c219fbe501a130021c192f88ca86fb12048aff793b3e3"
+      },
+      "locator": "AddProject/webhooksclient/initializer/WithReference(project)",
+      "type": "REPOSITORY_CONFIG"
+    },
+    "df0a081d8df2407e985f000ede18d9b108fcc1cc0807f22312a189ed94db9902": {
+      "artifact": "src/WebhookClient/Extensions/Extensions.cs",
+      "attributes": {},
+      "locator": "line:19;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+      "type": "SOURCE_CODE"
+    },
+    "e9f734d357199f5aa9937ec26d4c578f1e84759c41a24980c7c20befd342b23f": {
+      "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M07/compose.yaml",
+      "attributes": {
+        "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M07/acquisition.json",
+        "boundary": [
+          "accounting",
+          "ad",
+          "cart",
+          "checkout",
+          "currency",
+          "email",
+          "payment",
+          "product-catalog",
+          "quote",
+          "recommendation",
+          "shipping"
+        ],
+        "inventory": {
+          "cart": "services.frontend.environment.CART_ADDR",
+          "checkout": "services.frontend.environment.CHECKOUT_ADDR",
+          "currency": "services.frontend.environment.CURRENCY_ADDR",
+          "product-catalog": "services.frontend.environment.PRODUCT_CATALOG_ADDR",
+          "recommendation": "services.frontend.environment.RECOMMENDATION_ADDR",
+          "shipping": "services.frontend.environment.SHIPPING_ADDR"
+        },
+        "scope": "declarations-v1-a284ef775b3a6eef58b0f09e7e19ded0c9b6d249f984f753701414337385bdbc",
+        "sha256": "96a6cf14036eb56e4e74341641eb0dc5a83dbf7065e0ae65543503e9e53336fe"
+      },
+      "locator": "services.frontend.environment.<service>_ADDR",
+      "type": "DEPLOYMENT_CONFIG"
+    },
+    "fd641f62ef2ebc580b12bb94486174f692da73b2bcbab04e52f7dcb248a3207f": {
+      "artifact": "src/eShop.AppHost/Program.cs",
+      "attributes": {},
+      "locator": "line:67:WithReference",
+      "type": "REPOSITORY_CONFIG"
+    }
+  },
+  "review": {
+    "AS-M07": {
+      "contract": "AS-C007",
+      "edit": "-      - AD_ADDR",
+      "observation": "frontend loses its ad address import and startup dependency. The gateway code also changes.",
+      "required": true
+    },
+    "ES-M06": {
+      "contract": "ES-C006",
+      "edit": "-    .WithReference(webHooksApi)",
+      "observation": "webhooksClient loses its explicit webHooksApi reference. The source client registration remains.",
+      "required": true
+    },
+    "TS-M06": {
+      "contract": "TS-C006",
+      "edit": "-      REGISTRY_HOST: \"registry\"",
+      "observation": "image loses the explicit registry binding. A process default is outside this query.",
+      "required": true
+    }
+  }
+}

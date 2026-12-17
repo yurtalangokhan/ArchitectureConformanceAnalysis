@@ -1,0 +1,2505 @@
+{
+  "0022088e47296856b5344505fc8436f35559989fcd24d9607d70f135f5198cf8": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:65fcb2f82afd57c6fc0c6334a6cb2b55/span:6d21fdd83a85325c",
+    "observed_at": "2026-12-16T19:32:57.301662Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "0103442b4d1cffdbee9e1aa4164e6ebeb623af5e23f4dedbd8def0c19e91f904": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:4b3cd39f495f0cb6418f045da22b273a/span:342db65572fb2a38",
+    "observed_at": "2026-12-16T19:14:06.545956Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "01460c1f87fcf756b3e2b61d1c85d114bcf6d6f604ef6be671349de1b72b8871": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:1e8c73ed89c30d5a83cdea8f56e327b8/span:22b7c9d0ed0a7cd7",
+    "observed_at": "2026-12-09T20:36:06.309087Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "017af9036981651de66adc97a12cf8217bab76e9d1ff6a5c45601020aff8d7a7": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M08-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1a2739ca7321b18778533822a023b356/span:1a16a536236a2961",
+    "observed_at": "2026-12-16T20:40:44.652439Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "01f9d1defc63b3f6f84fe01de25629ced0a676edae428d2fa8a10f4552c7f40c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f21f441cdf1390a7590e95b08376b291/span:395323e455d5f0d8",
+    "observed_at": "2026-12-15T19:46:27.441444Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "03d1429ad199afb54943cc6b33258aed06a10bd22ff5de6f101d6f3c1b42b2fc": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M08-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1a2739ca7321b18778533822a023b356/span:c6fb1df444c779e8",
+    "observed_at": "2026-12-16T20:40:44.654708Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "051de50e459c31149a835ceb7000cf77407b119b7e385b5d6d1ea7c9d24eb25c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:218ca985a173f89fb873e0386417bcde/span:fe71f89168fd5b7d",
+    "observed_at": "2026-12-15T19:46:18.266284Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "07489032f63932290e2f775796a9b61612990d6d501fcbe1af89360d2532464d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:be14315ba5401d3e402c21fa31c132fe/span:888169a1d82c123a",
+    "observed_at": "2026-12-15T19:38:11.472302Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "07df62d88b8b04cced0ed15fdcaea0033e3bb14d5120c96a125de4fece45d0d4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:411c70d1b20f5a20328d662b36c1d822/span:44e9c20af1d3e37a",
+    "observed_at": "2026-12-16T18:53:04.827372Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "0824c281b0ea1efadad812eec1e7cc84174cfe9489720e741631e53b4146db12": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fb5b6ef5503dea4003eef5325916725b/span:082de9e1ac24bcab",
+    "observed_at": "2026-12-15T19:59:55.832346Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "084260b9d855238ba5cdfb0c295d3b605f7f810ea524e8e438c768f165dec617": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8405f5fb9e12c391080682dd258ef317/span:5e8977ee9e7a33ba",
+    "observed_at": "2026-12-15T19:46:25.863015Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "093b67e24199913fc16ad1704433a9a26a0db5d087859e9b3daa1de41933d519": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5931e6bf1f8979397d7ba6e824b3c585/span:16a432de32b3e073",
+    "observed_at": "2026-12-15T19:38:18.410436Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "09a759d2ba5a4e993d7f7eb9988d91fdec87326598fc973ece96090123e956e0": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:637c03a6155d5c6f7f0c13a2046314c9/span:1f2f4f386f79a142",
+    "observed_at": "2026-12-09T20:36:07.598388Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "09b6999d98036deb646340709f597a1d44b10c5b2c098bf6af128d779b474973": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f5d1628456201857334d0a99a4977207/span:a0bdf6e46910860b",
+    "observed_at": "2026-12-15T19:46:25.176020Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "09ca7a3995a94f14e8064325f9b35a9f8585b66d7ede1585da41f2a09046e595": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:4ef4fc490eca86e6d3bff25001790594/span:1e9e29b3858bf54e",
+    "observed_at": "2026-12-15T19:46:24.978770Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "09e32d343fdc992dd361d1e2ef4b43d8275ab8f3f0189147e6c5fce08199cc78": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:96d39fd86e875266cc978fd713822092/span:4e3748c803522cef",
+    "observed_at": "2026-12-16T19:32:55.711204Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "0a99a3d778d98c3a9495d06cbb79d185aee80bd208ed7c6f18b6a0d918bfe9c7": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M02/non-runtime/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.payment.environment.SHIPPING_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "0ac9b56129b37b7f40edb388fdfd50ffbfc2543297d5c0227c5bf442ba0ff8b2": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:275f443707e52876e66a7173e6b2b947/span:d90645dd03600c45",
+    "observed_at": "2026-12-15T19:38:19.003269Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "0bc3b9752f75101cd291e6abefd2837a280e36e34d37c67fb3a1e2d76b04b115": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/baseline/attempt-03/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:01439f8b1eae452464f282f6342fec9c/span:6518e7352d107e52",
+    "observed_at": "2026-12-16T20:19:29.873835Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "0db1120af3017fc5e18635787d63eceb06a2c587ab1b4acf997e18811c980646": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5638e7ad563fbfa14ec3a23545a7eeac/span:348c69d7a91602c8",
+    "observed_at": "2026-12-15T19:59:54.773582Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "0e8f3e5cbbb6c4ceb21336ac9fbb1134e348ee588750159c2d590ea714d6276d": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.checkout.environment.SHIPPING_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "0f292ae51bee1386cb82a299648c6933dca1e20c800066eb759a3534e6595af8": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:68:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "101a3f06f26571b39df65ed3953b9f67a32a3cbb6c26a2b15661d6bcc527fb79": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:351c3e5a03cf0776614407df6c32fb3d/span:74cffdcc54076bce",
+    "observed_at": "2026-12-15T19:59:52.343169Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "1170d958878645c0efbb550cc6685f8060dd7e1edeab2c2ff80d93782b12acdf": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:71fa2337125f670cc8b2dfddd6633468/span:2f90205358fb6b8e",
+    "observed_at": "2026-12-16T18:53:05.788841Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "14eb89256c8177e27c21635239288706ea045e35589479aee49c9eb55b6bc061": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3ea888a78e01b73ac7f8b442adaa7195/span:27f5647975fee07a",
+    "observed_at": "2026-12-16T19:14:06.023437Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "15cd14a237743a0e474d30a7f3eb89e3c0bfb9716fb42f8ab5509a6f183d8ccd": {
+    "artifact": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+    "attributes": {},
+    "locator": "line:194;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+    "type": "SOURCE_CODE"
+  },
+  "15d173dd101303f579afcabf804cfd8bcb7e2bc0fac4ff90dd94f716b78a86d5": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:bca09a22528c49850fce9b48492a9b6e/span:1ed1500ed9a3d6af",
+    "observed_at": "2026-12-16T20:05:29.194586Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "17305dec7f126b6e7b738baad5d30841bf82de2af37ea0e18d90141dce1e304e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fec4399dc18842f38eb7c8ef47bcf343/span:5aaa1c7f5e3020df",
+    "observed_at": "2026-12-16T19:32:57.670026Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "176dbe6133761308f27653101a581798217bd2b62bc6f148aa282c20ca1d191b": {
+    "artifact": "evidence/real/experiments/teastore/TS-M05/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:6fdef35507e89d4f9c1303978b94cd6a/span:f346808e83f82b3b",
+    "observed_at": "2026-12-13T18:50:25.688321Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "18cfd421b537163a65265abd78f5ac5cf05460b76ffe085026b8402d2a2397fc": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/baseline/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M10/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "checkout",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "shipping"
+      ],
+      "inventory": {
+        "product-catalog": "services.recommendation.environment.PRODUCT_CATALOG_ADDR"
+      },
+      "scope": "declarations-v1-b8060c3076ffa8c28582f6be76ca4e0a6e78f9c9e992c45de7963c8ef3cd34fa",
+      "sha256": "501d4eb31d2c972bf4bcdbedcfa185d4728d3db87d5d56a51f5fc855cea01a29"
+    },
+    "locator": "services.recommendation.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "1914e495c8cf36833c59ced61f10e850dbbcabc9a02a731117c56380416f1cd1": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:894fdcb8a957e590b802d65c5e03004a/span:be018c3da810a6fe",
+    "observed_at": "2026-12-16T18:53:04.812497Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "19e563e1d9cc358c24733260af70c9b318ac2c5f64c18dae461b0f7dea560473": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a32980279c939a4074968b73b6d0545e/span:9597073d7c24d2aa",
+    "observed_at": "2026-12-15T19:38:21.489471Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "1a8871c418dd06c88244749ac86f7b3d8043601c7ab2d58fefd5fe7d6b91acdd": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:9688cec943787d284b23db0212b095a2/span:6542ec653d8773f5",
+    "observed_at": "2026-12-15T19:46:30.514949Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "1f28cfdac94ecab1b3d04b136c3fb0fe56f17221817e62fbc0f3399b9df4c193": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:74:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "20921dae77775319e07fa0c7b70dba6d90098e57e49b8f3e4ff00488ff7ab023": {
+    "artifact": "src/frontend/gateways/rpc/Ad.gateway.ts",
+    "attributes": {},
+    "locator": "line:9;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:AD_ADDR",
+    "type": "SOURCE_CODE"
+  },
+  "22104596fcdc4b74dda276180cd0fc5389e02fa630805c92705e164920ff44ca": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:e338f6717bc322d9de764b6a5826de16/span:1dae9e1f8587cedc",
+    "observed_at": "2026-11-10T12:11:48.611000Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "22512fdf0baa62031641b06868e88d66f492c28f7a372ad94e6f60f13e2230c5": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/baseline.otlp.json",
+    "attributes": {},
+    "locator": "trace:1c4bac9b6d5affe7965da04947b0c1fd/span:cfca12f44d7288f8",
+    "observed_at": "2026-11-03T20:34:51.218245Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "2393e4385c830c2d98432a4b02d78dd45d70425d5ac4d788a221de8d5dcb72f3": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:9ab1978739f209dab9bae0ecb6d8d118/span:41d80115683ddd16",
+    "observed_at": "2026-12-15T19:38:17.554774Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "23e47a2d3a6a2c4cf4c916004e7a1e2929fbd22a2b54724890eacdf6cae946d7": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.frontend.environment.AD_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "249b9f387155fc56ffaea5ba2cf5e1e41008951b2a5a0f449279948476a05f45": {
+    "artifact": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:b55b38244528700d92237017bb94e674/span:624cdea282eca3a0",
+    "observed_at": "2026-12-13T18:44:17.653381Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "25f6a906507bfd5bcd6073cd9553167cd9cafc4e9673820f16f1a9c5c40bc206": {
+    "artifact": "evidence/jss/phase6-v1/teastore/TS-M06/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M06/acquisition.json",
+      "boundary": [
+        "registry"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-40624a1a7eb2821d0f3e8bfef56469c1ddc57fa3f4867f9732cf62ee81e72451",
+      "sha256": "8a0ff04afd98da084cc804a1426f831e3518e49987eedf4f259c0b0f62676e83"
+    },
+    "locator": "services.image.environment.REGISTRY_HOST",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "2654720cf764f6d4a9c39247f132b2a5581cd2d7c65d3c5a7c494d09fd24043e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8ccc0a32d9709a1017c766faa209b02b/span:db7cdd4d3ed63b41",
+    "observed_at": "2026-12-16T18:53:03.942784Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "291987ab869c9ea0f8fc2456e9e7dd55e07aae80677bf9ab5b3c59acdfed4a9a": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:64109b5b80104ee760f0c90962b16f04/span:960dbdefa7356032",
+    "observed_at": "2026-12-16T19:45:24.131400Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "2956e9f5d9d190a2bc2c73f47cf1c2720e2835c41f57d0d5829312eaf111e72f": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/baseline/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/baseline/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "recommendation",
+        "shipping"
+      ],
+      "inventory": {
+        "cart": "services.checkout.environment.CART_ADDR",
+        "currency": "services.checkout.environment.CURRENCY_ADDR",
+        "email": "services.checkout.environment.EMAIL_ADDR",
+        "payment": "services.checkout.environment.PAYMENT_ADDR",
+        "product-catalog": "services.checkout.environment.PRODUCT_CATALOG_ADDR",
+        "shipping": "services.checkout.environment.SHIPPING_ADDR"
+      },
+      "scope": "declarations-v1-68c3963617525255f7cd670f22b502e15c14d660dd192f6768deb6a47ca18175",
+      "sha256": "501d4eb31d2c972bf4bcdbedcfa185d4728d3db87d5d56a51f5fc855cea01a29"
+    },
+    "locator": "services.checkout.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "2a4cb58a3961c5365af13dcfd926a9f1f17840e3658511dab19ce3cb07895621": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:dda1a7060a3ec7d182d00a32063f8a4b/span:a9ba61ef3274fc08",
+    "observed_at": "2026-12-15T19:59:56.507872Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "2bec6bd41a8a7717fabd1bf88fb32fd900d11a5bc6a1ca8604179865f9f176c1": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:23baaccb61287d1e2dcd926377d24ee8/span:0766f85a05a16b1a",
+    "observed_at": "2026-12-16T18:52:58.507956Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "2c3551094faf55666e50ff544db70d49f62465ad181f73198a55f897f09415e9": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:9d6ad2e294ad775bcef3e6d9195044b0/span:17da5aacf0f53329",
+    "observed_at": "2026-12-09T20:36:07.507834Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "2eb6e9b3e707394b0363af33bb8378b9ab1f8e822b4cc7d0d915d1f6cb4a84a5": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:23baaccb61287d1e2dcd926377d24ee8/span:c4dd2cf8a75685fc",
+    "observed_at": "2026-12-16T18:52:58.457758Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "2eff577f1d6825c04a206b429ff750438fb8c9fae534eb7045d0dfce01fc31e4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:ccd7e5dd6ca49b3dce9cb05f29f646f6/span:fa6c457a476a766b",
+    "observed_at": "2026-12-16T19:32:59.386204Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3110009f61a575e2ff87917c7ad16dd2ac18b714523118d82411d7e4fee7f833": {
+    "artifact": "evidence/jss/phase6-v1/eshop/ES-M09/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M09/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooksclient"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-6b0d7d89dc42c951f2b53d1fbaed0089ff5b8af4571e52b658ff96076a1b4e07",
+      "sha256": "37d45a6fa93a8e8935e2e13017c0a64ac398c19567e16957911763ac0d7bbf83"
+    },
+    "locator": "AddProject/webhooks-api/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "3184d32081b1e99d6f9efedb4959c44a693db06febaf27490b7b4cf2492a3cb6": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fe05e895d02b969cd716cf5aad5309fa/span:1cacb0ed2b3ff2e3",
+    "observed_at": "2026-12-16T19:32:54.738122Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3252594cc4ce111df893a5a57c408de6b836f5a076320c56ac85edacbe2d342e": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:e338f6717bc322d9de764b6a5826de16/span:178e3bc101b85e0c",
+    "observed_at": "2026-11-10T12:11:44.796209Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "32f0a31fa76c4ce48fd5abef71de17af1ed839904a3270ded1ab01cd55201656": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:af24b6f0ea84e2e177880bff7a82b9dc/span:3cf9d3ff4e942d32",
+    "observed_at": "2026-12-16T18:53:08.432679Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "33c0ee8280dc818e75b2e20257fdaa719e5ad73d1bc777bee75893d6daab46e6": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:2673fc3e7a1ccda7257ca77faa30613e/span:f31571af1758b099",
+    "observed_at": "2026-12-16T18:53:00.499731Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "34120e051a29f4367d4d11562e0c68b212b21b94678917c20b49b5c47d082157": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:4bbf6c488174c568b58ffa423a56ae8b/span:d5d271e816cd5cc2",
+    "observed_at": "2026-12-15T19:38:16.732768Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "364dd00b34fc3e38ac6267d8870e5bdec0fadb473f23870e2c91786bfe49fccd": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M07-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3de07e0e5168378e32bcb0bcbb0eabb1/span:8ebad10dc150799d",
+    "observed_at": "2026-12-16T20:46:18.242647Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "368e0fcc03d62164a2a7578a401899d32e96da999b59b67037dc5e14cefb185a": {
+    "artifact": "evidence/jss/phase6-v1/eshop/baseline/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/baseline/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooksclient"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-b849406ebdcad7587173a24788c19885b89d303edefdbc8058992ed6c6743ba0",
+      "sha256": "e4a75b56a283458c8a961fe65f03cd00b82e9a2d2c42a21add4d946cbaa17c5a"
+    },
+    "locator": "AddProject/webhooks-api/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "369666b508cd0400cbd3a8a3b1b03abf6a98f15588f90be99fdea685c5e466be": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8405f5fb9e12c391080682dd258ef317/span:ca4477ef965b351b",
+    "observed_at": "2026-12-15T19:46:25.863224Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3766a845acfd28f995179ab6f4da7bb8d9b51104dcb03f756c49d6d8add54577": {
+    "artifact": "evidence/real/experiments/teastore/TS-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:7fb4c970dc5f30af521d897aa25b019e/span:2ba1121fc4fa1c52",
+    "observed_at": "2026-12-13T18:44:19.828214Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3776392c17dbebd9ff969781949fb4e6fd6cda1fba598cf47981f3fd32c19527": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3987b66ed9b6229e6a5549c15c5194fd/span:f8ca0ff8a28d2795",
+    "observed_at": "2026-12-16T19:32:57.365320Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "38e6cf63fe059c5345584d58f3525da26ad3ac9ea28a14cd3626769752ac84b8": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8daa5084a936d1863b61c60513255367/span:7e4e16684894713a",
+    "observed_at": "2026-12-16T19:14:08.171717Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "395d570afa770ff1c7089176e6aef584a60c31ff575a793c5e6c3d040029d777": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:c6993790df82079d3ab93e4b887fb2da/span:3e19e30d0e164005",
+    "observed_at": "2026-12-16T19:14:02.696905Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3b48656512d129616e85008c175d0aaf09a72121aa23729225623f58d5f5e6f3": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/AS-M09-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a7c618b14e606e52423fd9576a8ea0cd/span:10d9806c48ceecf5",
+    "observed_at": "2026-12-16T20:22:57.191437Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3bf3a4b4299e7e6cf7351a7e6f28176dde4276f96b7a3fb43190ea3cdf06a51e": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/baseline/attempt-03/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:144ce706ebcc341c48c81f6eb1c3d225/span:ad85a322f715dcca",
+    "observed_at": "2026-12-16T20:19:40.885197Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3c797337c73901e63c3da8a2c01ef8e4369d24ea029a88d1d1dba6ba1199ce8b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e6605fba94c5b307c52e729226b13452/span:34806ea9e82d2996",
+    "observed_at": "2026-12-16T20:05:32.664679Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3cb5e7bd7240c8a31ec81bf0f5f5c32d57a07a184e6d9578ec7a14d757f1ca92": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3d35dd2ee55a7923a51948fa5d76ac3a/span:cb88578960f668ab",
+    "observed_at": "2026-12-16T19:59:59.747015Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3d3bd317664f8ff09bc551656dfda44c3d0c2385be18728ff87870eadedfdbec": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:dda1a7060a3ec7d182d00a32063f8a4b/span:17b462463b891139",
+    "observed_at": "2026-12-15T19:59:56.507596Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "3f79fd8ef4304d9fb43288b7184f75e4863b72a671d9148a87590b43bef14b7f": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5eaffd8dc3556ee91807c2c71990e048/span:34b713265f36a369",
+    "observed_at": "2026-12-16T19:14:05.655097Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "40f4e0865efe7b6c662ea94b655030986c6f716491019d0432007a934eea58d1": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M08-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a1edd227ef5a9654e5b407562636b259/span:34d1a11e0b2c3f55",
+    "observed_at": "2026-12-16T20:40:34.200021Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "40f5ea9d807cf0bf66a14e7a1116d30392bc5c030ebf57585f30acbf3ca7a8f3": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:381f7b7e3d292da658ff8e6c1e913c6a/span:e679923f44cba956",
+    "observed_at": "2026-12-16T18:53:04.135208Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "410afc3571a41f47f53e8d3b0d9726b4e145675975eae3b55cffb75acdb30110": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8bd34e07d877c00feee072dca57f8f4f/span:6f9b7feb5e534e40",
+    "observed_at": "2026-12-16T20:05:35.608127Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "4162fd46f8d0e6a844f9790f4601f5c6107edba9fb77ad34170abfd2cbd9657a": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:65fcb2f82afd57c6fc0c6334a6cb2b55/span:09bf26b620d5cc54",
+    "observed_at": "2026-12-16T19:32:57.302215Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "41d9e3991972d18bfdb75649c08d944d542fb92328696f6f1a7f9d36dce915ff": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1d6762bc05726c4aacec4969f7409ebd/span:7589a7a61d97dc7c",
+    "observed_at": "2026-12-16T21:01:22.416810Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "44fd502fc42b7038310f48c3e243f5fbb6749cfdc096edc524cb3e6800a03332": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M02/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:d97e78701859cdf8e674c63481dc4575/span:96517f933088691e",
+    "observed_at": "2026-11-03T20:41:10.188413Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "4609dc855f837f5aacfcbff14388af562460b9db4405a18f3a8184a33c18515c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3ea888a78e01b73ac7f8b442adaa7195/span:3096fece093374f9",
+    "observed_at": "2026-12-16T19:14:06.023876Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "471dd28ba392e808ec614c51ac37512ea0b5cc38699a651dee60c285648ee14a": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:411c70d1b20f5a20328d662b36c1d822/span:0771ac14278fae34",
+    "observed_at": "2026-12-16T18:53:04.875548Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "4754041f5cd90a0430a578b6c7d1430e2718aa3db7c16fc8b8bf34f028a2f73e": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:c6e67239e8a09359a52a4cf2236bf96f/span:f49e986a1ff69e01",
+    "observed_at": "2026-12-09T20:36:07.614221Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "47965982c43ef77af33119eca617b520496738b6e08d45a3d3e296709b7ca5b9": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:d749b34cc17ab9624eef44b1a078865f/span:cbf2ce87fedd546e",
+    "observed_at": "2026-12-16T19:45:44.800161Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "489336ceea554013b7354ea2f9a8a280a7b70501fd2b14fac4b021a6bbec2205": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.shipping.environment.QUOTE_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "4a469e39891c4844bcf2911534c7b040663e402732f9c3748f8040a2c5e503b9": {
+    "artifact": "src/frontend/gateways/rpc/Payment.gateway.ts",
+    "attributes": {},
+    "locator": "line:17;rule:archdrift.typescript.grpc-client;resolution:CONFIGURATION_BINDING;env:PAYMENT_ADDR",
+    "type": "SOURCE_CODE"
+  },
+  "4a9b3c25a40d8ba3542a18662d04989aeb46d88d61b21766d2e0baaa92fa3a8c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e5d066a40cc5febdaa0d8cd990946c00/span:cfca429a7b148362",
+    "observed_at": "2026-12-16T19:14:05.885944Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "4ad4e4945a6c30537a0c1c4e4cf6193d57833d322b86d3696b249d6bc6b8ff5d": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/baseline/attempt-03/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:144ce706ebcc341c48c81f6eb1c3d225/span:5066ee628fe9786f",
+    "observed_at": "2026-12-16T20:19:40.878613Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "4dea88599cf0a223903c8a6d0bbe65711e8d225aad9d0d333c81ed9f6e1cda4a": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/AS-M09-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5f52a3249522a896e0204e5408692efa/span:9c04893a75906bee",
+    "observed_at": "2026-12-16T20:23:08.200693Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "4fe23d2baca9880b035d039e1fd919701452cfcdd962edc420dbc935d906506e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3300dd6a038d183b790ded31af2fb861/span:743d2afc2246e388",
+    "observed_at": "2026-12-16T18:53:01.779258Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "515b5a5cc86d40a7c7d5d55e848231d4c45e9d1813ad5a576da7cdcc5bbdfa73": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f51cc2fc973b908cb8261b39d6b6b976/span:b4f969cd058fb970",
+    "observed_at": "2026-12-16T20:05:32.548953Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "51785f3d54c7609b3feb33c5927b626ede655a820defa7537526b8e31fe72de0": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:39d9816f4918865a2f05983c4d74d878/span:a5df0356a69914e6",
+    "observed_at": "2026-12-15T19:59:54.575605Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "51cfbe70dbe0d97f3bfe47a050e0386041e7f0ae015e3790b018e970fc27559e": {
+    "artifact": "evidence/real/experiments/eshop/ES-M05/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:87a2d776614ec80859b22bc27b2705b2/span:0d2dbc87d0080873",
+    "observed_at": "2026-12-09T21:21:20.993644Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5210b0ce26062f879f10b3b4d83f186cf4bc2b99d4252194a7d1f32aa4bda0d5": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3d35dd2ee55a7923a51948fa5d76ac3a/span:375af6ae682a0fca",
+    "observed_at": "2026-12-16T19:59:51.121212Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "552402c7337d11c4af17e6823a607f41bf2b0b82b869d2dd2fbaa00660472df4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:bc7057c2118b1c822d586b7b1b39c03f/span:46999f439b48218d",
+    "observed_at": "2026-12-15T19:38:18.202420Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "55c3989b3990e81dc21ff781fafc5bb3295d62f79ab313ed2c67cce7466c2e9e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a19d07842a6948c0c7808bfe8f4568fc/span:6482c8d1c9915ab4",
+    "observed_at": "2026-12-15T19:59:50.052855Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5660f4e2190a5b3dbd46471b965b86ee36dcb178e5b0d5a7fbb65865f59f7f48": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b5cc148fb9c965e0eec986acef319ba0/span:7378ae815c9481ad",
+    "observed_at": "2026-12-16T19:14:05.669249Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5786f27fda49a19c22043800223133e01d14b82c9ed270cc42dec809e60cb31e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:0d85d136d2a0c2adddfc7f42439d208c/span:11397beea14fd696",
+    "observed_at": "2026-12-15T19:38:18.179014Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5a9ed4ac84a08627e3f7c6252223d973727f2d33c2c5bb8d03e922c9b01d0410": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8c0f08a587b79f34341706884de88770/span:33ee75e4705c6eef",
+    "observed_at": "2026-12-16T19:14:08.161091Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5ad08c1d8d820193330f9a871347b215a3200d5183d36e8c2ee915876226d9cd": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f3420f88e11aeb556f4fbb6a7f5df7bf/span:62cfe96d4f9b5fbc",
+    "observed_at": "2026-12-15T19:46:20.256150Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5adf288c1d0429971302cd737f774c2f4f4e74125e5f894dd1ad2ba85b66c5a7": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M11/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M11/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "recommendation",
+        "shipping"
+      ],
+      "inventory": {
+        "cart": "services.checkout.environment.CART_ADDR",
+        "currency": "services.checkout.environment.CURRENCY_ADDR",
+        "email": "services.checkout.environment.EMAIL_ADDR",
+        "payment": "services.checkout.environment.PAYMENT_ADDR",
+        "product-catalog": "services.checkout.environment.PRODUCT_CATALOG_ADDR",
+        "shipping": "services.checkout.environment.SHIPPING_ADDR"
+      },
+      "scope": "declarations-v1-608745a722e882de64440e3f419151db7bd2d00beac7d0156380e1d15a9a3920",
+      "sha256": "700acf21c117766ac6cb35bd1a802fee2f953475f2c87ae1eb633c5fd63db286"
+    },
+    "locator": "services.checkout.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "5d75d314d35e06f0f3c63d5949238ed82d6b3777c0074bb0df1960f99be16e49": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e340477d74f2a41a4429d094de6605df/span:3c9a6aee7f559de2",
+    "observed_at": "2026-12-15T19:38:21.468868Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5dc06ab1bfea18cd7e9dcdd40344ccf97126deb9a5735b1c1d1bf309ee5a93bf": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/baseline/attempt-03/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:01439f8b1eae452464f282f6342fec9c/span:17b0cc5ace5ece93",
+    "observed_at": "2026-12-16T20:19:29.868467Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5dc5c4e27695e28053c55557463a21ec9a0e679b165d012d383d3cd4bdd476cb": {
+    "artifact": "evidence/jss/phase6-v1/eshop/ES-M06/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M06/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooksclient"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-fbefc786c8ba7d97ce3f7a4d085d80dafec2b9b1561d11c8e3b26e5fe5abb96e",
+      "sha256": "4acf0cfda12d9320b06c219fbe501a130021c192f88ca86fb12048aff793b3e3"
+    },
+    "locator": "AddProject/webhooks-api/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "5dc696bca376c26d99936d2285af8bb73cf23386f01360fa326a403d359adfda": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:0d1a562aced3987a2d6e482a2de4a98d/span:af26fa3d63bc1909",
+    "observed_at": "2026-12-16T20:05:31.738373Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5e9d8344d70b6b8cada94f47bd53f3bf27058683234459882657c0e17c97afbb": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:98f4b7d7e47b6b2bc2fff6843149380a/span:044d91a417cadd3a",
+    "observed_at": "2026-12-16T19:32:56.374937Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "5f08053c54052002b407b83f02f94d0e62fbdbc8f1353e07dc53d19c83da43cc": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M07/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M07/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "recommendation",
+        "shipping"
+      ],
+      "inventory": {
+        "cart": "services.checkout.environment.CART_ADDR",
+        "currency": "services.checkout.environment.CURRENCY_ADDR",
+        "email": "services.checkout.environment.EMAIL_ADDR",
+        "payment": "services.checkout.environment.PAYMENT_ADDR",
+        "product-catalog": "services.checkout.environment.PRODUCT_CATALOG_ADDR",
+        "shipping": "services.checkout.environment.SHIPPING_ADDR"
+      },
+      "scope": "declarations-v1-a284ef775b3a6eef58b0f09e7e19ded0c9b6d249f984f753701414337385bdbc",
+      "sha256": "96a6cf14036eb56e4e74341641eb0dc5a83dbf7065e0ae65543503e9e53336fe"
+    },
+    "locator": "services.checkout.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "5fc9c5dc36ef89ffba47f66afddc250027b2fcd23c3fd5100d0057de88f64caa": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:593debd0794a29d6871ee41f77e34f14/span:59fbf66a17fdea36",
+    "observed_at": "2026-12-16T19:32:58.297113Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6000d1bc57c4ff16e92304a7db49f742128ce2b47d024dbf950d6c55f2deb69a": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:dc72af0d369beccf884540c52362a13b/span:a6d3431315de8bd2",
+    "observed_at": "2026-11-11T08:45:10.951640Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "617793c1497116ce9a3aa1c92b52f2ec65f7b22d2ce3fd0689751d41ef37c223": {
+    "artifact": "evidence/jss/phase4-v1/teastore/runtime/tea/TS-M10-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:49ca48654db51d88f0f764c176db28d8/span:121b70b6c7224521",
+    "observed_at": "2026-12-16T19:27:06.161410Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6329df883af318f4e665bc8322b178952478e07e9f5b90ea97ba534ef142c3b0": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M05/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:57d12dd5943c6a2cd0935c2650118229/span:a0470a91b0147e5f",
+    "observed_at": "2026-11-11T14:00:59.779000Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "637287b472a484c0e6acee73b1820e0566162509c726f0e21f1d3356551cda0f": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:6404404a431dd5a3efadc73359b9879a/span:254a0de395d2b3d2",
+    "observed_at": "2026-12-16T20:05:30.656450Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "637de3598a67f268cddef9d6d5b8bfb9306dc449511d7ba467dea9ee5a0f64b7": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:aa1555fdfbade1143f505c916e3790bb/span:806bd7a302469d9a",
+    "observed_at": "2026-12-16T20:05:35.618826Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "63e42c0f6fe565f35f76ccdd648d8036792aa39deed1bdf27d52c649ee5f55ea": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:70f5704456ec3f500c16143d1696bc5c/span:fbf712f3f9522b82",
+    "observed_at": "2026-12-09T20:36:07.528411Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6495d01adb35dde2171845193d7119e13b12d0120efb706248c35b60e2b9958d": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/baseline.otlp.json",
+    "attributes": {},
+    "locator": "trace:2ca7d3a5af77c14fd2ca4acaf24aab15/span:95895bb82d972a59",
+    "observed_at": "2026-11-10T11:15:32.759301Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "655ab7d39f79e5572f72ea9fb43edc8183e42c005cef84205c898f62eb9b5377": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e5d066a40cc5febdaa0d8cd990946c00/span:81ba92f3c46122ae",
+    "observed_at": "2026-12-16T19:14:05.885648Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "65a8fc250f493fd58de884fbcadf69bb7a89ce14b87a69f59b371ec89bb55c21": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:43f0c9f419dbd1b1a22d71f42da34172/span:27c600b068c053c5",
+    "observed_at": "2026-12-16T20:05:22.199308Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "661e1d0c5d1f0350aec7bd9e292e6adad3ee45e1763925b2b27a54e811b455ea": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:805c97d083f5b22f0954ff59f61de2fc/span:62cff0a3aae9be3d",
+    "observed_at": "2026-12-16T20:05:31.645282Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "664b8fc4e7fef5573f3768a30e623d58c83bc786755358bf36f69ea3241a0960": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f5d1628456201857334d0a99a4977207/span:74c843b643a43d35",
+    "observed_at": "2026-12-15T19:46:25.176609Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "666619c5a05fb0ecb43f75b724a8ae2804a7461cf3f56922213c5eed5958b92c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:ea88511950ae8ef04b1f2e0f23c95c0d/span:02f36b66ed9458c8",
+    "observed_at": "2026-12-16T20:05:31.027283Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "683a4638e0bfc92f0cc033483578fe99f5a7eb7d7f059bc421056d584d11fb0c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:bca09a22528c49850fce9b48492a9b6e/span:74e72683fdd466db",
+    "observed_at": "2026-12-16T20:05:29.194777Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "69cc5f5e91b0d3fb5d1325be5ec8ce9da4a49c0f86d94e72105f42b4dc7e3dcc": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:bc7057c2118b1c822d586b7b1b39c03f/span:7855c5effebf9b4a",
+    "observed_at": "2026-12-15T19:38:18.202659Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "69e0633de4341f88e34e6407d8fa9eca34a000baa2675e940ca1a0ab9e1d860b": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:58d09510b02a228a45dc8f5aa56e44a1/span:cc316b8c478e4d09",
+    "observed_at": "2026-12-16T20:00:02.196339Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6b3ded6b140d30e8c6b92894ef9d3c82d027b0b8559e1d8216a6c03297fbccff": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1d6762bc05726c4aacec4969f7409ebd/span:4cfed856b3095a74",
+    "observed_at": "2026-12-16T21:01:22.418802Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6b5fbc6b657e5631da3dfefcac31ba8a44165d26644a5abf19584fe78f4a7c61": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b5cc148fb9c965e0eec986acef319ba0/span:afe4f9d7d726ecc1",
+    "observed_at": "2026-12-16T19:14:05.668994Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6c039c89f1cd54549d5e966c508a6fee63d6712438da72f15542c9f33c867a13": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:a140ae0a33b4c131e6eeb4a9da8e6c1b/span:71301dcd6e22fa7b",
+    "observed_at": "2026-12-09T20:36:05.839242Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6c4d9efe90947b32655c4b029156c180e12ad1679d318ec0089779b7112ef247": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.checkout.environment.QUOTE_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "6c5a09bf75bf5dd30f543c037d2eb48a9d78a548003811623f23c26ae828f674": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fa54cedc34f794d18e16ec7fc9223003/span:87756681f1f4a50f",
+    "observed_at": "2026-12-15T19:59:58.192798Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6c942b1a4ca85f980b1f50f2e4629ac456c56664ca0aef27d66dd3f6d8a517a5": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3987b66ed9b6229e6a5549c15c5194fd/span:786891432423da10",
+    "observed_at": "2026-12-16T19:32:57.315150Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "6ed2a8f9ac1487f6c95ac9f7f27c90681af5f59a41996bbdd213c067118b9c59": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:c4300676917e5be0a924aa185f836ac8/span:402455fcf15f5924",
+    "observed_at": "2026-12-15T19:59:58.181499Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7019365fb46b2b9afc5945b20d0dd8dcd1e4ed11828e8a574b3a02a6afc02d4f": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:58d09510b02a228a45dc8f5aa56e44a1/span:169ef3cebbbc8c40",
+    "observed_at": "2026-12-16T20:00:02.119108Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "70b6ca9b7adb5bfbcf968b9b2c58d315a3fbebce05f0271cba1894a1b943263f": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b5cc148fb9c965e0eec986acef319ba0/span:09fdfbf5ba0c41a3",
+    "observed_at": "2026-12-16T19:14:05.718714Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "71035ae48d4c21c70ed5eec8c5d9ea98417c5239ad9c57202dd9eb5cbf46067c": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/baseline/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M10/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "recommendation",
+        "shipping"
+      ],
+      "inventory": {
+        "cart": "services.checkout.environment.CART_ADDR",
+        "currency": "services.checkout.environment.CURRENCY_ADDR",
+        "email": "services.checkout.environment.EMAIL_ADDR",
+        "payment": "services.checkout.environment.PAYMENT_ADDR",
+        "product-catalog": "services.checkout.environment.PRODUCT_CATALOG_ADDR",
+        "shipping": "services.checkout.environment.SHIPPING_ADDR"
+      },
+      "scope": "declarations-v1-b8060c3076ffa8c28582f6be76ca4e0a6e78f9c9e992c45de7963c8ef3cd34fa",
+      "sha256": "501d4eb31d2c972bf4bcdbedcfa185d4728d3db87d5d56a51f5fc855cea01a29"
+    },
+    "locator": "services.checkout.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "71a4510619c3542907ca9c7782960d372b3ed87859f37451ead71dceefa3169b": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3d35dd2ee55a7923a51948fa5d76ac3a/span:617e9824b8dc13be",
+    "observed_at": "2026-12-16T19:59:51.122757Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "740905555b2afb974969e990094d231a0648bb8913e9cf83f62ddf1835212a5d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:73b3c1652250dcd24d2adde727ea45ed/span:3be107c044b85867",
+    "observed_at": "2026-12-15T19:46:26.663075Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7514817a71858537a52eef87f38937a8248cee0b89762b22826b01843dd401ed": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:71fa2337125f670cc8b2dfddd6633468/span:63d2cdd58e5895d3",
+    "observed_at": "2026-12-16T18:53:05.788473Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "75764cb9eca11e911ab29501e12938b8bb26bebd2af40fe6db5768c97e33c2db": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:db5fff715275492d06d65021595d933e/span:38fd25fb2f359cb4",
+    "observed_at": "2026-12-15T19:46:30.500829Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "75c9e35f74a0dd8f76d34c9c80a0b7b460b860340a9ad16276c0b06a6b91392c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b5cc148fb9c965e0eec986acef319ba0/span:33806426f2be2b4e",
+    "observed_at": "2026-12-16T19:14:05.718527Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "75db5323c73781ae373dee355cf315503cc851fda8ffd414439c4f5226df0c7b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3987b66ed9b6229e6a5549c15c5194fd/span:9c1d41394e8bf2c8",
+    "observed_at": "2026-12-16T19:32:57.365819Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "75e0b7c013bc9234d51c82ac1ebca00b38e57009c29b6086ec77bd9eca751e9d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8405f5fb9e12c391080682dd258ef317/span:0244af0506913a32",
+    "observed_at": "2026-12-15T19:46:25.817663Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "760150d7db989795d630acc25bc9c1fe800c210cfa039996e1f8a0f613ebd7fb": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:6c436c746c1cfac9a7b441adc0c528ac/span:e6ab9160e9c4d6cf",
+    "observed_at": "2026-12-16T18:53:08.447300Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7755a410ccb7b86b61f60ea99c43b58e983a0b5f5eac4815deadef9415b341e0": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:236cc54af3587484384755668a807497/span:5924fad40eb0f92f",
+    "observed_at": "2026-12-15T19:59:55.480984Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "777ab2321e760bbd0c8bfe7e413496aad4cdd225433c8d9d7ba5e2a186ae96aa": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:4ef4fc490eca86e6d3bff25001790594/span:7776f3120159be72",
+    "observed_at": "2026-12-15T19:46:24.978631Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "779fef6961d7bc41a551ef3cd0450c6c5768bca044a4ada05e3709e26cd8d49a": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:275f443707e52876e66a7173e6b2b947/span:aed63152026e9c19",
+    "observed_at": "2026-12-15T19:38:19.003007Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "78dae242d376096278ecdef1ed0740d1855086fb8e9a670aa30dab135fa281e8": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f154d46dd5bf994dc5bdcea670ab126b/span:738d2c861d24d929",
+    "observed_at": "2026-12-16T19:32:59.375681Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "78fc7abe478c6b5f35c376cd109628a7862bcb0bbeeb5d6f655d2073089f9983": {
+    "artifact": "evidence/jss/phase6-v1/teastore/baseline/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/baseline/acquisition.json",
+      "boundary": [
+        "auth",
+        "image",
+        "persistence",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-fb90ab61d8b5c0638e7863854bbb871100daac98467b20e1093a622a4955e18c",
+      "sha256": "ab8c063d43aeb3b3e58ce8ae19e29b8bd35b365e26fa3b8c3e5915d4a4d2336a"
+    },
+    "locator": "services.recommender.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "791e47c2171eab61b58e1492833e34242a9801a0f2ef063866737167eb21f034": {
+    "artifact": "evidence/jss/phase4-v1/teastore/runtime/tea/TS-M10-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:98f0ac9f3cf2e4249091e6f59fd55bd8/span:e902a244b2917aed",
+    "observed_at": "2026-12-16T19:27:07.772478Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "794f5ebf2e41b816a7e9dda0fdaaa75dd5ed34407c25b38b92110f45df0f1a77": {
+    "artifact": "evidence/jss/phase6-v1/teastore/baseline/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M10/acquisition.json",
+      "boundary": [
+        "auth",
+        "image",
+        "persistence",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-4950ad08555666b003180d86a2e2114f696a66fa2dbfedfee6950556f8268a5c",
+      "sha256": "ab8c063d43aeb3b3e58ce8ae19e29b8bd35b365e26fa3b8c3e5915d4a4d2336a"
+    },
+    "locator": "services.recommender.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "79b46aa24a5fafb8e8c979eb0e25c22e46bcdb5cff0a1a5f4fcef879d4f43c1b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:ccd7e5dd6ca49b3dce9cb05f29f646f6/span:563a44ff4005f61b",
+    "observed_at": "2026-12-16T19:32:59.386110Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7a1591613077036fa3e72d94b3efe2f13f3959a2fc22eab0e75726831f3545dc": {
+    "artifact": "evidence/jss/phase6-v1/eshop/baseline/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M10/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooksclient"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-6b257650b68cd3bce345807ad5854d58db9a976e5c5a9a154a6e255a710d354f",
+      "sha256": "e4a75b56a283458c8a961fe65f03cd00b82e9a2d2c42a21add4d946cbaa17c5a"
+    },
+    "locator": "AddProject/webhooks-api/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "7b2b42d511a8d9c831e56b014336b9e9e24b8077f659071046d58564fb540284": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M09/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M09/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "checkout",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "shipping"
+      ],
+      "inventory": {
+        "product-catalog": "services.recommendation.environment.PRODUCT_CATALOG_ADDR"
+      },
+      "scope": "declarations-v1-5b36994f7e94ab20f5085f0b56d7f2803169588a568595a8d91497850a6c6344",
+      "sha256": "343149b0fbcaa0d340c0a9013b0524e50b934c1419ef67c14c89f60a33726c9a"
+    },
+    "locator": "services.recommendation.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "7b6a8952a7c31f12a20617c6f0bbb0d42abfc16a8b5979f5d668a46966de6565": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:0d1a562aced3987a2d6e482a2de4a98d/span:35ea81a726fe16ce",
+    "observed_at": "2026-12-16T20:05:31.737839Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7c2ddfdbe4f439f3886e20556557483aba8df4b7c60910403d1800c2fec6c72b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:95960117e672f3a2e600bd9fefbd4869/span:384d6bfff5953020",
+    "observed_at": "2026-12-16T20:05:33.156275Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7cdae5fc14f72a2d92e2cc9209391ee1068074341af25241fc9b07bd36a33754": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a32980279c939a4074968b73b6d0545e/span:d852c1cb3e43da82",
+    "observed_at": "2026-12-15T19:38:21.489995Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7d8b4f8af26e83467e267586af27e9a1c2e89888ae41bcc73c8d7a13468616a2": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:ea88511950ae8ef04b1f2e0f23c95c0d/span:0733877d5840e946",
+    "observed_at": "2026-12-16T20:05:31.026911Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7ded60824d63b4c75e6f05e99291355d692dc632c5f7db270f1f7d99eca6db3c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f413a03b90207c47ad4109624b9d6e2a/span:0cb48d77fc373c2c",
+    "observed_at": "2026-12-16T19:32:51.770539Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "7f7aab9fb3569d2e7ce3dbe92e02c3c3f121bc56c606693af01013767445f32f": {
+    "artifact": "evidence/real/experiments/teastore/TS-M02/non-runtime/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.auth.environment.IMAGE_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "81f6fa1adda5a1ec30199226733f3b98b2660d611588375779fb3b325a234c22": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:af24b6f0ea84e2e177880bff7a82b9dc/span:99f6494a9049f43d",
+    "observed_at": "2026-12-16T18:53:08.432523Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8213cf7d72266bc88367bc03b817f58a458d3fd92cf52aedbcef81ef6cf58a54": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:c40d3ab0c392cccf2c4263f0df03e4f7/span:148bab78f33f2c12",
+    "observed_at": "2026-12-16T19:14:03.773758Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "82269cc89d71226c8e1602a1a62c602b1cf250e992d8b411e278fbcbbbe55b6a": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:658f07a0b886608239ab64cfd2083bb0/span:93a21b3cd738364e",
+    "observed_at": "2026-12-15T19:59:53.401826Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8255d56c2cd69f17029d37ca5c739233fee8081d177a3df499dd990bbaef14a1": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.recommendation.environment.CURRENCY_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "83145602fb8b1c3d1b4520868438a6e3bf225820fb09a40cf91fc15bcbf61bef": {
+    "artifact": "evidence/jss/phase6-v1/eshop/ES-M08/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M08/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooksclient"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-137eeb69c817675390548688e34fb00cdbe452576fce5fd789be76e1c8b65c78",
+      "sha256": "d79697d14e22110498870e1ab8a089900680c6cd6f0c95f8af60f2a4e77df466"
+    },
+    "locator": "AddProject/webhooks-api/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "8377e3b714e60fa7c4bb56fdf524a617c9d8872ae5cb05e020c2d4d7a7c20ba1": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fe05e895d02b969cd716cf5aad5309fa/span:d80012a5ef3ed189",
+    "observed_at": "2026-12-16T19:32:54.737784Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "87d94afd31114f6a16da6dc830edda55b9b80615a7dd398e741cf370bc146d24": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:9688cec943787d284b23db0212b095a2/span:0708fc291067d456",
+    "observed_at": "2026-12-15T19:46:30.514794Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "885d2666f0421656f575350c10c82c80e00f0afb33022b53b43ea4b3c5cdbf49": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f413a03b90207c47ad4109624b9d6e2a/span:dfa5aff15389f39f",
+    "observed_at": "2026-12-16T19:32:51.795836Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8a1f458a6b55ad275b3b4fd9b60fde3c02408c7a37670332976beb525a4ba823": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:58d09510b02a228a45dc8f5aa56e44a1/span:8e143a872e26a64c",
+    "observed_at": "2026-12-16T20:00:02.119602Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8a27f4729cfa068fc12041a1adbf719f02e2ae5a73cfd19ba91b3efbe8bf1b82": {
+    "artifact": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+    "attributes": {},
+    "locator": "line:158;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+    "type": "SOURCE_CODE"
+  },
+  "8bd4b3d66221d9f99e8b6d37742adada7a8a320380e1b91813bbadc73a921a27": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:90b4771c51ba92780fe5d17b2a3a58bc/span:3565c3149edeb8cd",
+    "observed_at": "2026-12-09T20:36:05.839202Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8bfd719b02ea3709cf2bffd641ad5528e9d1f7d9248cecdeda72b50131991bfd": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f51cc2fc973b908cb8261b39d6b6b976/span:f14432d4110798d8",
+    "observed_at": "2026-12-16T20:05:32.549161Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8c9bed8bf97deaca763c5f87ac3a470c6ff65535d19f8901cd574ff54e424f60": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8ccc0a32d9709a1017c766faa209b02b/span:5bcc0c4e58416dd5",
+    "observed_at": "2026-12-16T18:53:03.943009Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8e003f884bc4450319af7d63393d9675f950872580b69fc7f41133bf937dc9e1": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/baseline/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/baseline/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "checkout",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "shipping"
+      ],
+      "inventory": {
+        "product-catalog": "services.recommendation.environment.PRODUCT_CATALOG_ADDR"
+      },
+      "scope": "declarations-v1-68c3963617525255f7cd670f22b502e15c14d660dd192f6768deb6a47ca18175",
+      "sha256": "501d4eb31d2c972bf4bcdbedcfa185d4728d3db87d5d56a51f5fc855cea01a29"
+    },
+    "locator": "services.recommendation.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "8e8aa70c0c9757f65cf5ac77ecc6983d6606aa5699349e747481197c2838c4c5": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:351c3e5a03cf0776614407df6c32fb3d/span:4e84fe0f55a3d13c",
+    "observed_at": "2026-12-15T19:59:52.343498Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "8f4fc4e47c586de49c13c158e6821a6c8b5e98c52bf494b8ddce609e30124736": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.image.environment.AUTH_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "90e5042c4f7d46a1bbbf9510246f60826d076be8188286ef4841c5cc4409a824": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1e7b2d41fa7d880db66bf70f5ded42f2/span:664c84afae41e568",
+    "observed_at": "2026-12-16T18:53:06.281815Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "90f9345862fd471c099fc7d21e61622ea5245deedc3f5770f9f6cf37e5dcd2a9": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5c5560d169181d6fbed1e3df027f6437/span:d9d6bc96e0de8eb4",
+    "observed_at": "2026-12-15T19:38:17.399600Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "916fdb27aff3b36eb694d7a4ec410f2577ac9d11ca788dbab501b26fbd43ea49": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fa54cedc34f794d18e16ec7fc9223003/span:49260f0bbca2b7a3",
+    "observed_at": "2026-12-15T19:59:58.192878Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "91a75f77d146db318ec257d361de1826a295a03b57f3d7a42c241bc7ae76a68b": {
+    "artifact": "evidence/jss/phase6-v1/teastore/TS-M07/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M07/acquisition.json",
+      "boundary": [
+        "auth",
+        "image",
+        "persistence",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-2408330d54e93f0f100514c3747b90c5d89040e66a78b7b046449238d46102dc",
+      "sha256": "25066e7e678c0c1963ae80c1b07017c29ccdb4bd7c9d5d0f07263d55fae286fa"
+    },
+    "locator": "services.recommender.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "91f5033f3f0ba8b27895770af4dc43f0dd38027bb39a91643668a0459a2c9928": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:6404404a431dd5a3efadc73359b9879a/span:498d715efe33300e",
+    "observed_at": "2026-12-16T20:05:30.656258Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "94759faa6c01e76bcfcdc6dcf1cc5322602b2e8ae537f957df4f76d8dd567506": {
+    "artifact": "evidence/real/experiments/teastore/TS-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:21ca1cf74859d94d71d7bf1738d5af38/span:2592eea1cb1d3e76",
+    "observed_at": "2026-12-13T18:33:34.656218Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "948b86b48a554a2be7ac0e644875194f45204e707822d8b81c8dc3db1cfa6a79": {
+    "artifact": "evidence/real/experiments/teastore/TS-M03/non-runtime/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.recommender.environment.AUTH_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "94a6931a66ede980c8414d709b20e27145fa083391d308b0d199689e5c805357": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M09/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M09/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "recommendation",
+        "shipping"
+      ],
+      "inventory": {
+        "cart": "services.checkout.environment.CART_ADDR",
+        "currency": "services.checkout.environment.CURRENCY_ADDR",
+        "email": "services.checkout.environment.EMAIL_ADDR",
+        "payment": "services.checkout.environment.PAYMENT_ADDR",
+        "product-catalog": "services.checkout.environment.PRODUCT_CATALOG_ADDR",
+        "shipping": "services.checkout.environment.SHIPPING_ADDR"
+      },
+      "scope": "declarations-v1-5b36994f7e94ab20f5085f0b56d7f2803169588a568595a8d91497850a6c6344",
+      "sha256": "343149b0fbcaa0d340c0a9013b0524e50b934c1419ef67c14c89f60a33726c9a"
+    },
+    "locator": "services.checkout.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "94ab03a46f469b57b95fc104e6fc0b1ddf1643e979e6bf5b6b9af7be326eb266": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:12ded85c11e660e7318af57648bd819b/span:a7aa33848a4db556",
+    "observed_at": "2026-12-15T19:38:13.905302Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "94d1e9252d17d6d1abd39498a4f3b2873223df3a9723a8cda6053ce5a417c2f2": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f3420f88e11aeb556f4fbb6a7f5df7bf/span:ef28e968529ed4e5",
+    "observed_at": "2026-12-15T19:46:20.256466Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "96f5a8777d83e6cf127d9d0ed9ca2d5d52a91e1e1d4ed6699af247a38ef283dc": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:39d9816f4918865a2f05983c4d74d878/span:99339e672d46f4d4",
+    "observed_at": "2026-12-15T19:59:54.575800Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "973c49515bf0e2e532d696cea6e01555720be0e50341c2d25bddd4da4c38720c": {
+    "artifact": "evidence/jss/phase6-v1/teastore/TS-M08/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M08/acquisition.json",
+      "boundary": [
+        "auth",
+        "image",
+        "persistence",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-ef1169f012ac170e133cdfbaa2ae46dea20431f2e85ca120a63d320da06d3c2f",
+      "sha256": "7d8a49fd137025ec3484c08de9fbd8308de7f75723d59d33c305008c16db93f6"
+    },
+    "locator": "services.recommender.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "9742c86f49dd3963a271d6f1b20597dc5355472cd85f6dc34cea778108e29062": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:2317952ec20d1a3eaf30169a683188e1/span:427bfa5de2b21aba",
+    "observed_at": "2026-12-09T20:36:07.370415Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "97c322d473e8b0a0476b289416d26f593d13b78120d04cb8043832b4e631cc41": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:4bbf6c488174c568b58ffa423a56ae8b/span:d1841e82bf39ee26",
+    "observed_at": "2026-12-15T19:38:16.732639Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "97ea75659a741fe07602274840288258dc7cc506959b212964daa49f9510905e": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M07-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3de07e0e5168378e32bcb0bcbb0eabb1/span:8b06e0e7233d4a26",
+    "observed_at": "2026-12-16T20:46:17.476384Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "989e0c424d2b820abb5c30bd144547a77c17157fa556f41018512a994509e8f7": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:593debd0794a29d6871ee41f77e34f14/span:6c921085b3d14f78",
+    "observed_at": "2026-12-16T19:32:58.296703Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "9c47312edca6af33cc9cbd4e35115e20a72157a1148e3cead4ddc0ad73d8e930": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5fe5e581f15c107ed842a473ae1f4929/span:4e9103430da2b64d",
+    "observed_at": "2026-12-16T19:32:53.509648Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "9ca7f68033aa4a21ebf001df29402fad7be36d9224f040ba6c57088e78fca0ba": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1a3162c97de64ae0221cc63ab051c7dc/span:5f67e16ecc4ca6b2",
+    "observed_at": "2026-12-16T20:05:24.457177Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "9d064f11c32523c93d1bf150b6ff0523afc08bd5191fdf0ac9b405cd854144bd": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:44:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "9ded65fa0334139c00a7b71b4eac164c7aa276524394f9f4cc5cb8c1ebfab33b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fb5b6ef5503dea4003eef5325916725b/span:962042c45bd3d8ab",
+    "observed_at": "2026-12-15T19:59:55.832492Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "9ff2450324499a41f0dd7312f0fcf220935c3b017db23fbad45ca729f562931c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e4969b49e60e7f618f7f56702d4a0dd8/span:8877585b99b3eabe",
+    "observed_at": "2026-12-15T19:59:55.546074Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a079973ffe9154652d8a974ef273f4913b8f843d3f2b2567bcbb673a16444033": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:0d1a562aced3987a2d6e482a2de4a98d/span:a6f195572b8f837d",
+    "observed_at": "2026-12-16T20:05:31.663482Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a1623363ae5f98935b9687eef5feea83280c45fc5ed5a224d3a9f523ab52332f": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:f892ccba6a8d7bb8e9e480ed43ae7ee8/span:3212cc61a7189809",
+    "observed_at": "2026-11-10T12:11:55.892000Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a17a29d457edc7d27c31c01a3b3bd6eef83f045cbc15c779573d250735980b3d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:411c70d1b20f5a20328d662b36c1d822/span:71394e137fd1e830",
+    "observed_at": "2026-12-16T18:53:04.826904Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a5cee3618a0a05ddd75009e9e2a1110200b65fb8bbea23011117c20bb35d4078": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8c0f08a587b79f34341706884de88770/span:2cc07d548aff407b",
+    "observed_at": "2026-12-16T19:14:08.160917Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a5fb2910bb5c92572a267f2d74d6c93984b6bf7060e83638d9efbfa223b86069": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:71c352c9c9a3b40e044271cac541b99b/span:d0c8aa9efdbb6902",
+    "observed_at": "2026-12-09T20:36:07.070703Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a65433f6936a82291a5f104bfa6a7dc34ec24c5512d7ae3e6792ffdc33f16f51": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:bc7057c2118b1c822d586b7b1b39c03f/span:3d7b2dc9ca9af47f",
+    "observed_at": "2026-12-15T19:38:18.250509Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a70628ef9b4e40830400dac7ae8dbf46a4e4092c83725a05541890b834eab2a0": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8bd34e07d877c00feee072dca57f8f4f/span:4b29d4d5cd88258e",
+    "observed_at": "2026-12-16T20:05:35.607975Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a751ed42c3228e6ae04fac360d5b2664dca5e82124ca4f33b6ee48d36097c838": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M08-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a1edd227ef5a9654e5b407562636b259/span:fb2e1069215d203d",
+    "observed_at": "2026-12-16T20:40:32.876179Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "a9b74e91da42678c5e29c087df0ed363402511b3435dc89ea62e83dab977812a": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fec4399dc18842f38eb7c8ef47bcf343/span:4cb493ca5a81ee42",
+    "observed_at": "2026-12-16T19:32:57.669832Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "aac913f73963f191e3ce182a41756576e2beddb6c51fea68741bc036ef8120ba": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/baseline/attempt-03/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:144ce706ebcc341c48c81f6eb1c3d225/span:9f3a3185e871ab8b",
+    "observed_at": "2026-12-16T20:19:40.878309Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "acf7f6045ec7dc998367d588ccdfdce9927c8b8d7aa4d1a1673005e10e395276": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:64109b5b80104ee760f0c90962b16f04/span:6e7d7c3ca15dd7ee",
+    "observed_at": "2026-12-16T19:45:24.238023Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ad36b2f42806db72ea9ae1e3d72fb6e34ff0424363e304ba357e43c184de0dee": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5d812afb3562d3cd92df53f689567146/span:30a4e19720ee9612",
+    "observed_at": "2026-12-16T19:14:01.313542Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ad4ee73c45dd8f093e6024c66758352ec06371393575e19c007780a73aa92486": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:2e8e62a38a4a084628d2dd18a4052a0d/span:1f0867a44aa2f3c8",
+    "observed_at": "2026-12-16T20:16:46.372777Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b0164fc8825f4514ee2045bc0757875e054d48091a8a6ccb51b6bec653a3a859": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M08/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M08/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "checkout",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "shipping"
+      ],
+      "inventory": {
+        "product-catalog": "services.recommendation.environment.PRODUCT_CATALOG_ADDR"
+      },
+      "scope": "declarations-v1-4a7d378fa2268fad7770fa3e3e9ad1da823419f325ea93b01a02081bb3dde36a",
+      "sha256": "5b0cc0a6297b874e38b91d3efa83485fea1aefd8c6b8e5d45f619f94c73c515e"
+    },
+    "locator": "services.recommendation.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "b49cf949793cd82add0dbf6529d1a462b877b81e4d23d8417f108dea694866c4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:d358258e82a43fffe35228603e94a440/span:880c4c070a2fd492",
+    "observed_at": "2026-12-16T19:14:04.939580Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b4a49e43ab2a5fbcf36c6c4721c5922a3163548425bb6b2c8ff6e9bf26587c28": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:063a9db9276109a2ae6c1f689cecdfb4/span:de5109c133d568ae",
+    "observed_at": "2026-12-16T19:14:04.678271Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b4ecbe489abc427ecab3970ebe560ed19875982f328ed9a7c0898c09ace6fb8d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:db5fff715275492d06d65021595d933e/span:d6c2096b27d6d40a",
+    "observed_at": "2026-12-15T19:46:30.501005Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b53fcc489960d369348170d062e8b4ae89471d5eb4f29c07deb49dd0ff73a3a0": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:7db82d9f92ee03dba6f87a933ba35e1f/span:8407fd33be72eca8",
+    "observed_at": "2026-12-16T20:16:43.465139Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b5d0b6910603b2e0899a1877c46e105168099c6c358924b498b045383c23e8ab": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e4969b49e60e7f618f7f56702d4a0dd8/span:7c1e28dfada7cc5c",
+    "observed_at": "2026-12-15T19:59:55.497003Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b6b846486c23714cebb02b4d83662a174e2a1b77d8ce54dfcc615dd52357f592": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:4b3cd39f495f0cb6418f045da22b273a/span:3078365bcf155b0d",
+    "observed_at": "2026-12-16T19:14:06.546660Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b75e0ce88c5c85bf19eb9811c3d4c3a68eb4938e12da90006c4e6fdc3b27f12b": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M08-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1a2739ca7321b18778533822a023b356/span:3414a927e25191e9",
+    "observed_at": "2026-12-16T20:40:45.001922Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b9676cbf80961694edbd0f962fdd0548b19f36aa1a3f1d63e93660352430bab6": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M07-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3de07e0e5168378e32bcb0bcbb0eabb1/span:66e038abb1d44277",
+    "observed_at": "2026-12-16T20:46:17.478823Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "b9795b1b49c9d74ca29fc5b8c3c9620db25ff7c6760dcfbb5e4d7d9c43fce2dc": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e340477d74f2a41a4429d094de6605df/span:896c1ba4c63cb964",
+    "observed_at": "2026-12-15T19:38:21.469173Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "bad29abe270be5a0f372cb97cebe8840156eb7f6850e9c6e26758ceef8df09be": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b600ae1ab377a95e1830a931d6330ca2/span:fddcf5e1facea57a",
+    "observed_at": "2026-12-15T19:38:18.519219Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "bb920895945d0f3974b17d7b114aeedc0ee2a1073317082cad394d4b16b3a74a": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M03/non-runtime/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.frontend.environment.PAYMENT_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "bbab81a0de305d4c813d4b20627dfe79aa7a5f7ed52745d31b9d1c313401c282": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:2e8e62a38a4a084628d2dd18a4052a0d/span:4e35dca8507ee0dd",
+    "observed_at": "2026-12-16T20:16:46.380655Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "bbaee86bc7221ef0f6b5b07ec06fa9027d1a07c84417aded5d194475d506483e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1e7b2d41fa7d880db66bf70f5ded42f2/span:187da25f9e504aa9",
+    "observed_at": "2026-12-16T18:53:06.281639Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "bcf06dab24d35a6e90489958e66dca7d30c961f08059335550db699b221dceb3": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/AS-M09-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a7c618b14e606e52423fd9576a8ea0cd/span:dd338cdb6c978b9d",
+    "observed_at": "2026-12-16T20:22:57.190381Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "bd2a3cb1d26c3232d68f012a0af1e14e3a5b9ad0e70492b5fc89e92a0feaf9df": {
+    "artifact": "evidence/jss/phase6-v1/eshop/ES-M07/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M07/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooksclient"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-1bd3c6eae105d8634b168b09f5ef119f034267c4d9e21d685b711f2503f182ac",
+      "sha256": "c2279b70b0a587b710dda88f29ddd510121e9824fa9af37c5c6090f466eacf71"
+    },
+    "locator": "AddProject/webhooks-api/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "bfb245a805f443ec6f3e4c817e201e0e2302e9e7c3ae25fbce0155a0a9d87aa2": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f154d46dd5bf994dc5bdcea670ab126b/span:0f8cf3cab311092f",
+    "observed_at": "2026-12-16T19:32:59.375510Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c07c7e8391d41042094bb5309fcd238330913f0f719ed27d47f88aa1780a5293": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5638e7ad563fbfa14ec3a23545a7eeac/span:3aae338ca77fc1e1",
+    "observed_at": "2026-12-15T19:59:54.773719Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c29216a523ebf47d4338f9a91aa305d5a5cac2973c402e02f0271663408d1723": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/AS-M09-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5f52a3249522a896e0204e5408692efa/span:983c9303305b1868",
+    "observed_at": "2026-12-16T20:23:08.200987Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c2c2fe9520a89d9eb4090daa52a07886355430383007bd78bb7a4fd1a306a3db": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:f892ccba6a8d7bb8e9e480ed43ae7ee8/span:a5524b1993ba23e4",
+    "observed_at": "2026-11-10T12:11:54.672147Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c2f3af681942bbe8b255ec4c90fa98af84e0aa2f6b299477d5870d8d57aba03f": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:be14315ba5401d3e402c21fa31c132fe/span:051a5578ded5c033",
+    "observed_at": "2026-12-15T19:38:11.406092Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c2f6c2e635c6f5b01c2e441c100ca36731e5449a5ebed024e3cfa65009167bce": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:063a9db9276109a2ae6c1f689cecdfb4/span:2222dcb0d305f134",
+    "observed_at": "2026-12-16T19:14:04.678060Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c4a506c93ac7e59b41815092d891b589b1e81828a10f003cb9268c4eddf96241": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:96d39fd86e875266cc978fd713822092/span:bc18d98df747d174",
+    "observed_at": "2026-12-16T19:32:55.710874Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c57091528921d0b36f5890c615f22ae1628359f1f16b38ca44a2c431f01cc272": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:112892065643133d02baa1139b72c91c/span:763f40332bbeb55b",
+    "observed_at": "2026-12-15T19:46:26.838580Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c58fac49b7801336f2614939f427423537e11ec6de0df05fbdc88d66861ac2b3": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:d358258e82a43fffe35228603e94a440/span:e1dc0a8d1b609b50",
+    "observed_at": "2026-12-16T19:14:04.939782Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c5d97be9ba3b9a1d7486ea3b35bf901f60079137939014afc8e5825359865d25": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:394d85279779c9d3896cbd98e85f6a1f/span:3879aebbee41ae79",
+    "observed_at": "2026-12-15T19:59:56.007468Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c6fa64133e6527dede4d2776586ec7141b0ad43a56d79b2a2acb2aec28d9507d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8a21a06c3e3ac2cd9b69a28791461bc4/span:2c896edf3f1bc5cd",
+    "observed_at": "2026-12-15T19:46:23.224747Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c7483adb3d47a449dea12dfe3b606e4bcca88f6a1203b6796dc7f7fcc2350892": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:411c70d1b20f5a20328d662b36c1d822/span:068338bc93c49e86",
+    "observed_at": "2026-12-16T18:53:04.875872Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "c8e148861c4a3738b8516cd349ba24d3119bf65316291bf80d63978c0b21ccf3": {
+    "artifact": "evidence/jss/phase6-v1/teastore/TS-M09/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M09/acquisition.json",
+      "boundary": [
+        "auth",
+        "image",
+        "persistence",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-027a3df496df067b2e8828fa03b89778409981d80cf93298db792ccb243bebe6",
+      "sha256": "dbfbdcba5725b1210e3be42180938e261c7e5e14a18e2dfc4d7b6daba12d69e5"
+    },
+    "locator": "services.recommender.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "c9c8912cc9637cbc07e96a2f3810845a76ef650f68de16ad5d2d6f00a77948bc": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:0d85d136d2a0c2adddfc7f42439d208c/span:ec9d81d64bd3d99a",
+    "observed_at": "2026-12-15T19:38:18.178823Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ca7a95b2b58bffac4334e6fe3d08cd73d58e2498c14601ebffe46e59202df912": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5c5560d169181d6fbed1e3df027f6437/span:e52fa50626272477",
+    "observed_at": "2026-12-15T19:38:17.399478Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "caa278fa085125c024d4ae3c94ae06a98b1c96db0279d4fc89d1976f8fa03948": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fc7749deea44efc66b0720c339df7365/span:d6366e0ec25cb71d",
+    "observed_at": "2026-12-15T19:46:25.801485Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "cc057cd9eb3898156123bb5b9704568cad66fdcd0c7e3200b76ba256edcce425": {
+    "artifact": "evidence/jss/phase6-v1/teastore/TS-M06/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/TS-M06/acquisition.json",
+      "boundary": [
+        "auth",
+        "image",
+        "persistence",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-40624a1a7eb2821d0f3e8bfef56469c1ddc57fa3f4867f9732cf62ee81e72451",
+      "sha256": "8a0ff04afd98da084cc804a1426f831e3518e49987eedf4f259c0b0f62676e83"
+    },
+    "locator": "services.recommender.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "cc887eaa59d9e5992a7fb90b041026c5c385c9e3c9bb6917481c18b1faa94f67": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:fc7749deea44efc66b0720c339df7365/span:76cdf72b840accbb",
+    "observed_at": "2026-12-15T19:46:25.801210Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "cd8f2ec1ea346f9820343940612d8d998adeb91ecc60653d21eb8c9c24731ad2": {
+    "artifact": "scan/compose.resolved.json",
+    "attributes": {},
+    "locator": "services.image.environment.REGISTRY_HOST",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "ce2dd563781bc8b4ab944d115bdd66c3f1dd1f8ac4c6f5da6f68fbade8ee16d1": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/AS-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1d6762bc05726c4aacec4969f7409ebd/span:409394d3772a2f0d",
+    "observed_at": "2026-12-16T21:01:22.686019Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ce495fcdaafd81950415f47eee19722510605ccad580982c1171134628d5af4b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b5f72f7a784041f17be92eab2efe636b/span:e3b1036f95a4212b",
+    "observed_at": "2026-12-16T19:32:57.806331Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "cf2ba1b9f8360dd93ee3d0e54dfc72bf95d450291874a1afd46c5b90cd563ede": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:73b3c1652250dcd24d2adde727ea45ed/span:d7ff5f3bdb335d2c",
+    "observed_at": "2026-12-15T19:46:26.662808Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "cfa59119ccadfc94f3785ebd2c6b809a2046e1bd324abccdbf79c47b32d7304e": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b5f72f7a784041f17be92eab2efe636b/span:09d20176a93cde4a",
+    "observed_at": "2026-12-16T19:32:57.806089Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "cfb0301a04a1e0b6f8a1502d8f1b02ea92e873040fb3fbeceb0e017b4d2ff1c3": {
+    "artifact": "services/tools.descartes.teastore.image/src/main/java/tools/descartes/teastore/image/setup/SetupController.java",
+    "attributes": {},
+    "locator": "line:227;rule:archdrift.java.load-balanced-rest;resolution:SERVICE_ENUM",
+    "type": "SOURCE_CODE"
+  },
+  "d032c3ab4b0c6b5603274670dec581b245a75e7e215ba63bf937f59ae4fdaf73": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/AS-M09-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5f52a3249522a896e0204e5408692efa/span:4ca4cf45ba23e9e5",
+    "observed_at": "2026-12-16T20:23:08.208347Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d34dbfbdf09ecf1a4c33133dd98877144b2f896ad685a18b108cacd2f6d2ba18": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:2673fc3e7a1ccda7257ca77faa30613e/span:a2640a81cd9f95e3",
+    "observed_at": "2026-12-16T18:53:00.500148Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d3ea24587e52bce3f0a2909277696f6cd3a07754a16d4a66a36945807952ce8b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:98f4b7d7e47b6b2bc2fff6843149380a/span:51af6e6192f47144",
+    "observed_at": "2026-12-16T19:32:56.375207Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d41d8945b3e77ac95b53fea31e733d8dbda1b26d5927f8e3cc8a7fb16c93ba8a": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:fa4b7c23bb08f2a10600c5e91d258f79/span:77b32aac52becbe0",
+    "observed_at": "2026-12-09T20:36:06.128992Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d4a5653efc62c23aae69c2a7569d76d3cfc016b749002b467e2195eb6f28c5c8": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:58:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "d4f63a31a1448448a552897ba3658b09c80b49019394d386148da77e1f3b0436": {
+    "artifact": "evidence/jss/phase6-v1/eshop/ES-M06/Program.cs",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/eshop/non-runtime/ES-M06/acquisition.json",
+      "boundary": [
+        "basket-api",
+        "catalog-api",
+        "identity-api",
+        "order-processor",
+        "ordering-api",
+        "payment-processor",
+        "webapp",
+        "webhooks-api"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-fbefc786c8ba7d97ce3f7a4d085d80dafec2b9b1561d11c8e3b26e5fe5abb96e",
+      "sha256": "4acf0cfda12d9320b06c219fbe501a130021c192f88ca86fb12048aff793b3e3"
+    },
+    "locator": "AddProject/webhooksclient/initializer/WithReference(project)",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "d4f770b49c4c386c8a486e9dc78d631051c1dc5eb8ba44115c9afb544beb51bd": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5fe5e581f15c107ed842a473ae1f4929/span:54eef3d24ac723b3",
+    "observed_at": "2026-12-16T19:32:53.510243Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d597a41653b6733b12716bbfbdbc215d974ddda596a5d0f184de06249b5c4245": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:43f0c9f419dbd1b1a22d71f42da34172/span:59a92caa243c709d",
+    "observed_at": "2026-12-16T20:05:22.056171Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d648f06e81d704be15a544487b40f498dddc21f1068fef419af98e77b728ce1c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e4969b49e60e7f618f7f56702d4a0dd8/span:6c5c7455bd59f304",
+    "observed_at": "2026-12-15T19:59:55.497361Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d6a159af394a1f02c757a56cdaf3118b059266af692f4df321320a1507b56d63": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/AS-M09-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a7c618b14e606e52423fd9576a8ea0cd/span:51ec76acb45116b7",
+    "observed_at": "2026-12-16T20:23:05.267838Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d6a2f676650d0922fc1d94265d35f9e4b050f4ccf25d9199dd8f00109ee88dc7": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:1a3162c97de64ae0221cc63ab051c7dc/span:852a381038efe7c8",
+    "observed_at": "2026-12-16T20:05:24.457771Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d6e5b28c881b98c9c14efb2a41523dab1a4210bd028a20cdff9b15f142469f1d": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5931e6bf1f8979397d7ba6e824b3c585/span:1609aa7d02379f73",
+    "observed_at": "2026-12-15T19:38:18.410279Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d6f39727da22a679a6a7f1d4dc83a40f2c1129392c8020527e61e00965e5914c": {
+    "artifact": "evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:239105a8b6b7682228a6dee352f9fda0/span:2de65b083297ca80",
+    "observed_at": "2026-12-09T20:36:07.003630Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d8805ab83afe0fffef3c99d9912891726e28b80b7bc417fe9518df43031bf3f1": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:95960117e672f3a2e600bd9fefbd4869/span:baf467a3ea02bb67",
+    "observed_at": "2026-12-16T20:05:33.155950Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "d8d218ce85b0b05558659cd0429a9b40817f8bc337864913463ed13c5de025df": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5d812afb3562d3cd92df53f689567146/span:626635ca291ecfad",
+    "observed_at": "2026-12-16T19:14:01.341295Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "da362984492def60172ae9d0475c1307c9f7e4b25ece01876d764594adbe6cbf": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:394d85279779c9d3896cbd98e85f6a1f/span:42e934e78cb8d5ac",
+    "observed_at": "2026-12-15T19:59:56.007886Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "da93c56bcd12679bb0a105f235eac1c3dc5c9e9772a8983c2bfc4ae65a6da945": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:f21f441cdf1390a7590e95b08376b291/span:83d2b810527f9f9a",
+    "observed_at": "2026-12-15T19:46:27.440808Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "dca40a431d699ecacdefbc994b3bfc4765c1545b9303620144c6901e72d70e7a": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:12ded85c11e660e7318af57648bd819b/span:5a3a4cf0d5e19df3",
+    "observed_at": "2026-12-15T19:38:13.904555Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "dcad9cffecc0561356eaaed670e07e109eede568a2c26c260a5f9093259854da": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:73:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "dd7e7e9728c4b2f446cc434b2cb7fd9559d507cf850b56eb6eca65cdd2d9024b": {
+    "artifact": "evidence/real/experiments/astronomy-shop/AS-M06/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:986149aee1bbf10e43c503d90575be74/span:d7112109028bf5b1",
+    "observed_at": "2026-11-11T14:56:58.780254Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ddd2c7d7b11277d643f16f55a556e8bde536f39e030813d37bc0a2bbb6c7d594": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:d749b34cc17ab9624eef44b1a078865f/span:e028e1d6feeb1af0",
+    "observed_at": "2026-12-16T19:45:34.357905Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "de39983f8b20ccd74670b35f7fbbe8a442495269b4b927e1068f4be85cc4a685": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:6c436c746c1cfac9a7b441adc0c528ac/span:3ca8cb8c5b4e1237",
+    "observed_at": "2026-12-16T18:53:08.447181Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "de95925da7ef860d6582eb5a8adcc0f64897e7d41333842369db371f898c6ac4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:236cc54af3587484384755668a807497/span:3f39077d8aabbdcf",
+    "observed_at": "2026-12-15T19:59:55.481173Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ded8667bc9191c1feb500415b4a447028bf5eacb73f2b72189fd50b25c402c26": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:211df2315af485ada8468cd6d406e0d4/span:ee00cd3726b51ef4",
+    "observed_at": "2026-12-16T18:53:05.667928Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "df0a081d8df2407e985f000ede18d9b108fcc1cc0807f22312a189ed94db9902": {
+    "artifact": "src/WebhookClient/Extensions/Extensions.cs",
+    "attributes": {},
+    "locator": "line:19;rule:archdrift.dotnet.http-client-base-address;resolution:DIRECT_SERVICE_URI",
+    "type": "SOURCE_CODE"
+  },
+  "e011eced14553b82c6c83527530995fb5180d0cda887f92da5e4d0f701bd8f10": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:5eaffd8dc3556ee91807c2c71990e048/span:2fdac54a1a30169c",
+    "observed_at": "2026-12-16T19:14:05.655267Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e172afd877bb11207064185eadda0aecc4d38fd5ba47f794d100ce951376b3c8": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:658f07a0b886608239ab64cfd2083bb0/span:42d148607cbb9860",
+    "observed_at": "2026-12-15T19:59:53.401673Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e3da00158e94c65cf3c6c3f21864d6266be5c8e3f4e2fcb46aa64c6e9a897bb6": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8405f5fb9e12c391080682dd258ef317/span:13b9c4bcd4bd687e",
+    "observed_at": "2026-12-15T19:46:25.817135Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e4e44801cc58124e0e1d8f72a0541b8d78af7f0676c096cda12dd1040cffde28": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:c6993790df82079d3ab93e4b887fb2da/span:00baa69f475c6e79",
+    "observed_at": "2026-12-16T19:14:02.696582Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e541db8ca23732d7d466e8545e869ce47f21ca59fd6915a5cba639f3e44be5a0": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:112892065643133d02baa1139b72c91c/span:c90b83a18633e4c2",
+    "observed_at": "2026-12-15T19:46:26.839027Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e62979b9eb27888b79889faaa9417e1f29511389c61d93d1beebdc1aeac54f3f": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:9ab1978739f209dab9bae0ecb6d8d118/span:b8602a81bd6bb521",
+    "observed_at": "2026-12-15T19:38:17.554617Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e702264d6156766e78c1597691d3225df0af118de9b08c03d5c29fdaa241ba9c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:0d1a562aced3987a2d6e482a2de4a98d/span:1ff2099c9770c3bb",
+    "observed_at": "2026-12-16T20:05:31.663039Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e72787a4946cda31d67899bbfa55cce3e72274d38d956ec86d86ca09e4ee8bc9": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:c40d3ab0c392cccf2c4263f0df03e4f7/span:8ca013fa0629d846",
+    "observed_at": "2026-12-16T19:14:03.773975Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e85cbe346e39b41161b2ae629f0d77b4a38d195c502ebddba1f5a7590f1933df": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:bc7057c2118b1c822d586b7b1b39c03f/span:086ad93052afee68",
+    "observed_at": "2026-12-15T19:38:18.250690Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e90480fdcb20e9bbc12c73f3ed83047284f5bd4423da52cfa73eb49d5e1ce1fa": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M07/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M07/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "checkout",
+        "currency",
+        "email",
+        "frontend",
+        "payment",
+        "product-catalog",
+        "quote",
+        "shipping"
+      ],
+      "inventory": {
+        "product-catalog": "services.recommendation.environment.PRODUCT_CATALOG_ADDR"
+      },
+      "scope": "declarations-v1-a284ef775b3a6eef58b0f09e7e19ded0c9b6d249f984f753701414337385bdbc",
+      "sha256": "96a6cf14036eb56e4e74341641eb0dc5a83dbf7065e0ae65543503e9e53336fe"
+    },
+    "locator": "services.recommendation.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "e98b238bb780cdd9f94b1b0bbc5d1ee1ac764b425c5d385e416cbcbab5a110fe": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:805c97d083f5b22f0954ff59f61de2fc/span:7a59eb9931c65acc",
+    "observed_at": "2026-12-16T20:05:31.644740Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "e9f734d357199f5aa9937ec26d4c578f1e84759c41a24980c7c20befd342b23f": {
+    "artifact": "evidence/jss/phase6-v1/astronomy-shop/AS-M07/compose.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/astronomy-shop/non-runtime/AS-M07/acquisition.json",
+      "boundary": [
+        "accounting",
+        "ad",
+        "cart",
+        "checkout",
+        "currency",
+        "email",
+        "payment",
+        "product-catalog",
+        "quote",
+        "recommendation",
+        "shipping"
+      ],
+      "inventory": {
+        "cart": "services.frontend.environment.CART_ADDR",
+        "checkout": "services.frontend.environment.CHECKOUT_ADDR",
+        "currency": "services.frontend.environment.CURRENCY_ADDR",
+        "product-catalog": "services.frontend.environment.PRODUCT_CATALOG_ADDR",
+        "recommendation": "services.frontend.environment.RECOMMENDATION_ADDR",
+        "shipping": "services.frontend.environment.SHIPPING_ADDR"
+      },
+      "scope": "declarations-v1-a284ef775b3a6eef58b0f09e7e19ded0c9b6d249f984f753701414337385bdbc",
+      "sha256": "96a6cf14036eb56e4e74341641eb0dc5a83dbf7065e0ae65543503e9e53336fe"
+    },
+    "locator": "services.frontend.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "edb072f6751312c9af8767e8a35bb33c96906f39508a69f8eefa726fe5512849": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:7db82d9f92ee03dba6f87a933ba35e1f/span:2be46e6adc6b5c45",
+    "observed_at": "2026-12-16T20:16:35.348346Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "eddbd888c58feeedb29036d939017ea7d105ddfb69a6a9fac9596cdcaee6c8ce": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:7db82d9f92ee03dba6f87a933ba35e1f/span:559fdafb090c907a",
+    "observed_at": "2026-12-16T20:16:35.350504Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ee014916704d165af6a31c65413819bb4daec71452dc61801ed2b59f5137eb0b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e4969b49e60e7f618f7f56702d4a0dd8/span:7c3f9d6b0b12567a",
+    "observed_at": "2026-12-15T19:59:55.545823Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ee27e0396b5b1cfc8592a7e333a185d6902c31b308fcb6b62891a0795c6cced6": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/core/baseline/attempt-03/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:01439f8b1eae452464f282f6342fec9c/span:33222cf2b9f5998d",
+    "observed_at": "2026-12-16T20:19:37.945816Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "eea61b75417f436adc5e401289c892aaec18573ab139e1f7a557913f5df71a5b": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M11-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8daa5084a936d1863b61c60513255367/span:f75288924a50ce18",
+    "observed_at": "2026-12-16T19:14:08.171609Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f181e4345996a6102c0ddc2b9120033b4276b180e63d146f0a98f6bed8e614db": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/proxy/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:2e8e62a38a4a084628d2dd18a4052a0d/span:d973695fa9085465",
+    "observed_at": "2026-12-16T20:16:46.373080Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f35635a36c0a664bb9a2a5a993dde0d25879f345703b78eecfad5e914baaba10": {
+    "artifact": "evidence/jss/phase6-v1/teastore/baseline/docker-compose_default.yaml",
+    "attributes": {
+      "acquisition": "evidence/jss/phase4-v1/teastore/non-runtime/baseline/acquisition.json",
+      "boundary": [
+        "auth",
+        "persistence",
+        "recommender",
+        "webui"
+      ],
+      "inventory": {},
+      "scope": "declarations-v1-fb90ab61d8b5c0638e7863854bbb871100daac98467b20e1093a622a4955e18c",
+      "sha256": "ab8c063d43aeb3b3e58ce8ae19e29b8bd35b365e26fa3b8c3e5915d4a4d2336a"
+    },
+    "locator": "services.image.environment.<service>_ADDR",
+    "type": "DEPLOYMENT_CONFIG"
+  },
+  "f481d3100781492976f3d546d9568a7e7abb101180e29673634e5ae457cff73c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:e6605fba94c5b307c52e729226b13452/span:a845006186be07cc",
+    "observed_at": "2026-12-16T20:05:32.664466Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f4a2e77eb53cb981f19cbad7dfed223c91d28bffa0d9c80a3cf9d2fe203e92d4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:894fdcb8a957e590b802d65c5e03004a/span:57eae63604ec321c",
+    "observed_at": "2026-12-16T18:53:04.812699Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f5fb68b3cc70b2398e47d74ab222dcb51b49e3782e47db66eaf44b0b81cad461": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:211df2315af485ada8468cd6d406e0d4/span:8422b2fc2e6324af",
+    "observed_at": "2026-12-16T18:53:05.667740Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f7df0682b464330a277a65f3879538dc276c413c506275a89919a7988c4f0a30": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:c4300676917e5be0a924aa185f836ac8/span:0d6a3733514339a3",
+    "observed_at": "2026-12-15T19:59:58.181331Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f82bb94fd40e505f6830ccdb54bd9572f34193d4ec6e4dddb5453ab5ee4166f9": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3300dd6a038d183b790ded31af2fb861/span:ab1d26d73cab652e",
+    "observed_at": "2026-12-16T18:53:01.779064Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f86dfc457f4c7c12d94b9020132b81bfbf7767809395dc8042d0862793a605e4": {
+    "artifact": "evidence/real/experiments/eshop/ES-M03/runtime/mutant.otlp.json",
+    "attributes": {},
+    "locator": "trace:e4cf8a0c7c17bd1522eb28f7519a77f5/span:d090616ab3792e4d",
+    "observed_at": "2026-12-09T21:12:16.822091Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f8e2f0de25780e4f011abd29aefeecc3b75da1e5e9c654c2701d7ec02e173fd4": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M10-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:381f7b7e3d292da658ff8e6c1e913c6a/span:70066803a62d0bc3",
+    "observed_at": "2026-12-16T18:53:04.134984Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "f99b503d3f04f4fcfc57c6529a17753ce59cb4c313443f75f9207594fe8f6a29": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M07-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:a19d07842a6948c0c7808bfe8f4568fc/span:9b602e726bf01137",
+    "observed_at": "2026-12-15T19:59:50.088562Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "fa29e6bcd56743bee30c296f446aa80332fcab25230605fb8953e1755face696": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:b600ae1ab377a95e1830a931d6330ca2/span:a9e06aedbbdcea24",
+    "observed_at": "2026-12-15T19:38:18.518950Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "fab69fe601f93f444b4e9b314119d9604b6773d7634001867f672586668a233c": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:218ca985a173f89fb873e0386417bcde/span:be650d6570ff170d",
+    "observed_at": "2026-12-15T19:46:17.963065Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "fc57565a28302a12e41b63110ce334f96b73058ed98570db9f93d690c7ced127": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M06-1/attempt-01/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:8a21a06c3e3ac2cd9b69a28791461bc4/span:1462d44933e24015",
+    "observed_at": "2026-12-15T19:46:23.224997Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "fcf2c9b516addb28169f2fa7b4ac757ca28237c6e4d9fb672c294d4bb8f89be2": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:76:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "fd641f62ef2ebc580b12bb94486174f692da73b2bcbab04e52f7dcb248a3207f": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:67:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "fdd9a9b281ec985e317adeebb073f11a8fdc45c7070a572739857163b211c6c2": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M08-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:3987b66ed9b6229e6a5549c15c5194fd/span:8df49c944ec016ec",
+    "observed_at": "2026-12-16T19:32:57.314824Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "fddc72f2a7f4c372a33448b3ba18f8b58c184bb422461fb5911deb3afd49d139": {
+    "artifact": "src/eShop.AppHost/Program.cs",
+    "attributes": {},
+    "locator": "line:72:WithReference",
+    "type": "REPOSITORY_CONFIG"
+  },
+  "fe3964458ddaa0c7eb5b530569e7091d96c7f7e22f7cdaed16eefe7ee3ee61f5": {
+    "artifact": "evidence/jss/phase4-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:aa1555fdfbade1143f505c916e3790bb/span:caf328bf3f20bd91",
+    "observed_at": "2026-12-16T20:05:35.618978Z",
+    "type": "RUNTIME_TRACE"
+  },
+  "ff71fb5fba49e84712c42045a453dd21b9a8dd3754d66bff4b5c3c0c3b83e409": {
+    "artifact": "evidence/jss/phase4-v1/astronomy-shop/runtime/full/baseline/attempt-02/traces.otlp.json",
+    "attributes": {},
+    "locator": "trace:d749b34cc17ab9624eef44b1a078865f/span:3167d3c5f7624ad0",
+    "observed_at": "2026-12-16T19:45:34.356571Z",
+    "type": "RUNTIME_TRACE"
+  }
+}

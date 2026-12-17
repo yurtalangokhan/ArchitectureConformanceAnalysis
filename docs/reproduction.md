@@ -2,7 +2,21 @@
 
 [Installation](../README.md#installation) · [Results by system and release](../results/README.md) · [Evidence inventory](../evidence/README.md)
 
-## Current paired evaluation
+## Scoped completeness and validity
+
+The [Phase 6 report](../results/jss/phase6-v1/report.md) uses the existing frozen pairs and [verified declarations](../evidence/jss/phase6-v1/README.md). After installation, run from the repository root.
+
+```powershell
+python tools/run_jss_phase6.py --verify
+python tools/run_jss_phase6.py --output workspaces/phase6-reproduction
+python tools/index_results.py --check
+```
+
+The first command validates the earlier release, the pinned inputs and the entire new package by independent offline replay. The second requires a new output directory. With no arguments the runner verifies an existing release or builds a missing one. The seven structural evidence views remain comparable to Phase 5. The bounded declaration results use their own denominators.
+
+Optional `python tools/phase6_pins.py` also checks recovery against the three existing local Git object stores. It runs no builds. For independent review use only the [blind packet procedure](../results/jss/phase6-v1/ground-truth-review-status.md). Keep submissions private. The [release metadata](../results/jss/phase6-v1/zenodo-metadata.json) is a draft.
+
+## Phase 5 paired evaluation
 
 From the repository root, use an installed Python 3.12+ environment. The commands below work in PowerShell and Bash with the virtual environment active.
 

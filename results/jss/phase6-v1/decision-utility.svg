@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" role="img">
+<title>Decision loss under hypothetical costs</title><desc>Full structural view · Lower loss is preferable · Units are hypothetical</desc>
+<rect width="960" height="530" fill="white"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="36.00" y="43.00" font-size="25" fill="#152b40" text-anchor="start">Decision loss under hypothetical costs</text>
+<text x="36.00" y="74.00" font-size="16" fill="#456078" text-anchor="start">Full structural view · Lower loss is preferable · Units are hypothetical</text>
+<text x="36.00" y="165.00" font-size="17" fill="#152b40" text-anchor="start">Equal cost</text>
+<text x="36.00" y="240.00" font-size="17" fill="#152b40" text-anchor="start">Governance-oriented</text>
+<text x="36.00" y="315.00" font-size="17" fill="#152b40" text-anchor="start">Security-oriented</text>
+<text x="36.00" y="390.00" font-size="17" fill="#152b40" text-anchor="start">Safety-oriented sensitivity</text>
+<text x="36.00" y="465.00" font-size="17" fill="#152b40" text-anchor="start">High manual review cost</text>
+<rect x="36" y="96" width="15" height="15" fill="#20518b"/>
+<text x="58.00" y="109.00" font-size="16" fill="#20518b" text-anchor="start">Naive Union</text>
+<rect x="282" y="135.0" width="26.46" height="22.0" fill="#20518b"/>
+<text x="318.46" y="151.50" font-size="15" fill="#20518b" text-anchor="start">33</text>
+<rect x="282" y="210.0" width="109.83" height="22.0" fill="#20518b"/>
+<text x="401.83" y="226.50" font-size="15" fill="#20518b" text-anchor="start">137</text>
+<rect x="282" y="285.0" width="201.22" height="22.0" fill="#20518b"/>
+<text x="493.22" y="301.50" font-size="15" fill="#20518b" text-anchor="start">251</text>
+<rect x="282" y="360.0" width="469.79" height="22.0" fill="#20518b"/>
+<text x="761.79" y="376.50" font-size="15" fill="#20518b" text-anchor="start">586</text>
+<rect x="282" y="435.0" width="161.14" height="22.0" fill="#20518b"/>
+<text x="453.14" y="451.50" font-size="15" fill="#20518b" text-anchor="start">201</text>
+<rect x="246" y="96" width="15" height="15" fill="#00695c"/>
+<text x="268.00" y="109.00" font-size="16" fill="#00695c" text-anchor="start">Witness-Only Union / ECAC / ECAC with certificates</text>
+<rect x="282" y="162.0" width="113.84" height="22.0" fill="#00695c"/>
+<text x="405.84" y="178.50" font-size="15" fill="#00695c" text-anchor="start">142</text>
+<rect x="282" y="237.0" width="124.26" height="22.0" fill="#00695c"/>
+<text x="416.26" y="253.50" font-size="15" fill="#00695c" text-anchor="start">155</text>
+<rect x="282" y="312.0" width="135.49" height="22.0" fill="#00695c"/>
+<text x="427.49" y="328.50" font-size="15" fill="#00695c" text-anchor="start">169</text>
+<rect x="282" y="387.0" width="167.55" height="22.0" fill="#00695c"/>
+<text x="459.55" y="403.50" font-size="15" fill="#00695c" text-anchor="start">209</text>
+<rect x="282" y="462.0" width="570.00" height="22.0" fill="#00695c"/>
+<text x="862.00" y="478.50" font-size="15" fill="#00695c" text-anchor="start">711</text>
+<text x="36.00" y="513.00" font-size="14" fill="#152b40" text-anchor="start">Equal bar lengths indicate equal loss across the grouped methods.</text>
+</g></svg>

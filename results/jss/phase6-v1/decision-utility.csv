@@ -1,0 +1,191 @@
+population,role,view,method,scenario,c_fs,c_fv,c_u,false_sat,false_viol,unknown,loss,decisions,mean_loss
+structural,mutant,Source,Naive Union,Equal cost,1,1,1,15,0,92,107,173,0.6184971098265896
+structural,mutant,Source,Witness-Only Union,Equal cost,1,1,1,1,0,162,163,173,0.9421965317919075
+structural,mutant,Source,ECAC,Equal cost,1,1,1,1,0,162,163,173,0.9421965317919075
+structural,mutant,Source,ECAC with certificates,Equal cost,1,1,1,1,0,162,163,173,0.9421965317919075
+structural,mutant,Source,Naive Union,Governance-oriented,10,3,1,15,0,92,242,173,1.3988439306358382
+structural,mutant,Source,Witness-Only Union,Governance-oriented,10,3,1,1,0,162,172,173,0.9942196531791907
+structural,mutant,Source,ECAC,Governance-oriented,10,3,1,1,0,162,172,173,0.9942196531791907
+structural,mutant,Source,ECAC with certificates,Governance-oriented,10,3,1,1,0,162,172,173,0.9942196531791907
+structural,mutant,Source,Naive Union,Security-oriented,20,5,1,15,0,92,392,173,2.2658959537572256
+structural,mutant,Source,Witness-Only Union,Security-oriented,20,5,1,1,0,162,182,173,1.0520231213872833
+structural,mutant,Source,ECAC,Security-oriented,20,5,1,1,0,162,182,173,1.0520231213872833
+structural,mutant,Source,ECAC with certificates,Security-oriented,20,5,1,1,0,162,182,173,1.0520231213872833
+structural,mutant,Source,Naive Union,Safety-oriented sensitivity,50,10,1,15,0,92,842,173,4.867052023121388
+structural,mutant,Source,Witness-Only Union,Safety-oriented sensitivity,50,10,1,1,0,162,212,173,1.2254335260115607
+structural,mutant,Source,ECAC,Safety-oriented sensitivity,50,10,1,1,0,162,212,173,1.2254335260115607
+structural,mutant,Source,ECAC with certificates,Safety-oriented sensitivity,50,10,1,1,0,162,212,173,1.2254335260115607
+structural,mutant,Source,Naive Union,High manual review cost,10,3,5,15,0,92,610,173,3.5260115606936417
+structural,mutant,Source,Witness-Only Union,High manual review cost,10,3,5,1,0,162,820,173,4.7398843930635834
+structural,mutant,Source,ECAC,High manual review cost,10,3,5,1,0,162,820,173,4.7398843930635834
+structural,mutant,Source,ECAC with certificates,High manual review cost,10,3,5,1,0,162,820,173,4.7398843930635834
+structural,mutant,Deployment,Naive Union,Equal cost,1,1,1,17,5,16,38,173,0.21965317919075145
+structural,mutant,Deployment,Witness-Only Union,Equal cost,1,1,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC,Equal cost,1,1,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC with certificates,Equal cost,1,1,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,Naive Union,Governance-oriented,10,3,1,17,5,16,201,173,1.1618497109826589
+structural,mutant,Deployment,Witness-Only Union,Governance-oriented,10,3,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC,Governance-oriented,10,3,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC with certificates,Governance-oriented,10,3,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,Naive Union,Security-oriented,20,5,1,17,5,16,381,173,2.2023121387283235
+structural,mutant,Deployment,Witness-Only Union,Security-oriented,20,5,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC,Security-oriented,20,5,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC with certificates,Security-oriented,20,5,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,Naive Union,Safety-oriented sensitivity,50,10,1,17,5,16,916,173,5.294797687861272
+structural,mutant,Deployment,Witness-Only Union,Safety-oriented sensitivity,50,10,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC,Safety-oriented sensitivity,50,10,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,ECAC with certificates,Safety-oriented sensitivity,50,10,1,0,0,150,150,173,0.8670520231213873
+structural,mutant,Deployment,Naive Union,High manual review cost,10,3,5,17,5,16,265,173,1.5317919075144508
+structural,mutant,Deployment,Witness-Only Union,High manual review cost,10,3,5,0,0,150,750,173,4.335260115606936
+structural,mutant,Deployment,ECAC,High manual review cost,10,3,5,0,0,150,750,173,4.335260115606936
+structural,mutant,Deployment,ECAC with certificates,High manual review cost,10,3,5,0,0,150,750,173,4.335260115606936
+structural,mutant,Runtime,Naive Union,Equal cost,1,1,1,12,9,66,87,173,0.5028901734104047
+structural,mutant,Runtime,Witness-Only Union,Equal cost,1,1,1,0,2,160,162,173,0.9364161849710982
+structural,mutant,Runtime,ECAC,Equal cost,1,1,1,0,2,160,162,173,0.9364161849710982
+structural,mutant,Runtime,ECAC with certificates,Equal cost,1,1,1,0,2,160,162,173,0.9364161849710982
+structural,mutant,Runtime,Naive Union,Governance-oriented,10,3,1,12,9,66,213,173,1.23121387283237
+structural,mutant,Runtime,Witness-Only Union,Governance-oriented,10,3,1,0,2,160,166,173,0.9595375722543352
+structural,mutant,Runtime,ECAC,Governance-oriented,10,3,1,0,2,160,166,173,0.9595375722543352
+structural,mutant,Runtime,ECAC with certificates,Governance-oriented,10,3,1,0,2,160,166,173,0.9595375722543352
+structural,mutant,Runtime,Naive Union,Security-oriented,20,5,1,12,9,66,351,173,2.0289017341040463
+structural,mutant,Runtime,Witness-Only Union,Security-oriented,20,5,1,0,2,160,170,173,0.9826589595375722
+structural,mutant,Runtime,ECAC,Security-oriented,20,5,1,0,2,160,170,173,0.9826589595375722
+structural,mutant,Runtime,ECAC with certificates,Security-oriented,20,5,1,0,2,160,170,173,0.9826589595375722
+structural,mutant,Runtime,Naive Union,Safety-oriented sensitivity,50,10,1,12,9,66,756,173,4.369942196531792
+structural,mutant,Runtime,Witness-Only Union,Safety-oriented sensitivity,50,10,1,0,2,160,180,173,1.0404624277456647
+structural,mutant,Runtime,ECAC,Safety-oriented sensitivity,50,10,1,0,2,160,180,173,1.0404624277456647
+structural,mutant,Runtime,ECAC with certificates,Safety-oriented sensitivity,50,10,1,0,2,160,180,173,1.0404624277456647
+structural,mutant,Runtime,Naive Union,High manual review cost,10,3,5,12,9,66,477,173,2.7572254335260116
+structural,mutant,Runtime,Witness-Only Union,High manual review cost,10,3,5,0,2,160,806,173,4.658959537572255
+structural,mutant,Runtime,ECAC,High manual review cost,10,3,5,0,2,160,806,173,4.658959537572255
+structural,mutant,Runtime,ECAC with certificates,High manual review cost,10,3,5,0,2,160,806,173,4.658959537572255
+structural,mutant,Source+Deployment,Naive Union,Equal cost,1,1,1,18,5,16,39,173,0.2254335260115607
+structural,mutant,Source+Deployment,Witness-Only Union,Equal cost,1,1,1,1,0,149,150,173,0.8670520231213873
+structural,mutant,Source+Deployment,ECAC,Equal cost,1,1,1,1,0,149,150,173,0.8670520231213873
+structural,mutant,Source+Deployment,ECAC with certificates,Equal cost,1,1,1,1,0,149,150,173,0.8670520231213873
+structural,mutant,Source+Deployment,Naive Union,Governance-oriented,10,3,1,18,5,16,211,173,1.2196531791907514
+structural,mutant,Source+Deployment,Witness-Only Union,Governance-oriented,10,3,1,1,0,149,159,173,0.9190751445086706
+structural,mutant,Source+Deployment,ECAC,Governance-oriented,10,3,1,1,0,149,159,173,0.9190751445086706
+structural,mutant,Source+Deployment,ECAC with certificates,Governance-oriented,10,3,1,1,0,149,159,173,0.9190751445086706
+structural,mutant,Source+Deployment,Naive Union,Security-oriented,20,5,1,18,5,16,401,173,2.3179190751445087
+structural,mutant,Source+Deployment,Witness-Only Union,Security-oriented,20,5,1,1,0,149,169,173,0.976878612716763
+structural,mutant,Source+Deployment,ECAC,Security-oriented,20,5,1,1,0,149,169,173,0.976878612716763
+structural,mutant,Source+Deployment,ECAC with certificates,Security-oriented,20,5,1,1,0,149,169,173,0.976878612716763
+structural,mutant,Source+Deployment,Naive Union,Safety-oriented sensitivity,50,10,1,18,5,16,966,173,5.583815028901734
+structural,mutant,Source+Deployment,Witness-Only Union,Safety-oriented sensitivity,50,10,1,1,0,149,199,173,1.1502890173410405
+structural,mutant,Source+Deployment,ECAC,Safety-oriented sensitivity,50,10,1,1,0,149,199,173,1.1502890173410405
+structural,mutant,Source+Deployment,ECAC with certificates,Safety-oriented sensitivity,50,10,1,1,0,149,199,173,1.1502890173410405
+structural,mutant,Source+Deployment,Naive Union,High manual review cost,10,3,5,18,5,16,275,173,1.5895953757225434
+structural,mutant,Source+Deployment,Witness-Only Union,High manual review cost,10,3,5,1,0,149,755,173,4.364161849710983
+structural,mutant,Source+Deployment,ECAC,High manual review cost,10,3,5,1,0,149,755,173,4.364161849710983
+structural,mutant,Source+Deployment,ECAC with certificates,High manual review cost,10,3,5,1,0,149,755,173,4.364161849710983
+structural,mutant,Source+Runtime,Naive Union,Equal cost,1,1,1,15,6,46,67,173,0.3872832369942196
+structural,mutant,Source+Runtime,Witness-Only Union,Equal cost,1,1,1,1,2,150,153,173,0.884393063583815
+structural,mutant,Source+Runtime,ECAC,Equal cost,1,1,1,1,2,150,153,173,0.884393063583815
+structural,mutant,Source+Runtime,ECAC with certificates,Equal cost,1,1,1,1,2,150,153,173,0.884393063583815
+structural,mutant,Source+Runtime,Naive Union,Governance-oriented,10,3,1,15,6,46,214,173,1.2369942196531791
+structural,mutant,Source+Runtime,Witness-Only Union,Governance-oriented,10,3,1,1,2,150,166,173,0.9595375722543352
+structural,mutant,Source+Runtime,ECAC,Governance-oriented,10,3,1,1,2,150,166,173,0.9595375722543352
+structural,mutant,Source+Runtime,ECAC with certificates,Governance-oriented,10,3,1,1,2,150,166,173,0.9595375722543352
+structural,mutant,Source+Runtime,Naive Union,Security-oriented,20,5,1,15,6,46,376,173,2.1734104046242773
+structural,mutant,Source+Runtime,Witness-Only Union,Security-oriented,20,5,1,1,2,150,180,173,1.0404624277456647
+structural,mutant,Source+Runtime,ECAC,Security-oriented,20,5,1,1,2,150,180,173,1.0404624277456647
+structural,mutant,Source+Runtime,ECAC with certificates,Security-oriented,20,5,1,1,2,150,180,173,1.0404624277456647
+structural,mutant,Source+Runtime,Naive Union,Safety-oriented sensitivity,50,10,1,15,6,46,856,173,4.9479768786127165
+structural,mutant,Source+Runtime,Witness-Only Union,Safety-oriented sensitivity,50,10,1,1,2,150,220,173,1.2716763005780347
+structural,mutant,Source+Runtime,ECAC,Safety-oriented sensitivity,50,10,1,1,2,150,220,173,1.2716763005780347
+structural,mutant,Source+Runtime,ECAC with certificates,Safety-oriented sensitivity,50,10,1,1,2,150,220,173,1.2716763005780347
+structural,mutant,Source+Runtime,Naive Union,High manual review cost,10,3,5,15,6,46,398,173,2.300578034682081
+structural,mutant,Source+Runtime,Witness-Only Union,High manual review cost,10,3,5,1,2,150,766,173,4.427745664739884
+structural,mutant,Source+Runtime,ECAC,High manual review cost,10,3,5,1,2,150,766,173,4.427745664739884
+structural,mutant,Source+Runtime,ECAC with certificates,High manual review cost,10,3,5,1,2,150,766,173,4.427745664739884
+structural,mutant,Deployment+Runtime,Naive Union,Equal cost,1,1,1,9,7,16,32,173,0.18497109826589594
+structural,mutant,Deployment+Runtime,Witness-Only Union,Equal cost,1,1,1,0,2,140,142,173,0.8208092485549133
+structural,mutant,Deployment+Runtime,ECAC,Equal cost,1,1,1,0,2,140,142,173,0.8208092485549133
+structural,mutant,Deployment+Runtime,ECAC with certificates,Equal cost,1,1,1,0,2,140,142,173,0.8208092485549133
+structural,mutant,Deployment+Runtime,Naive Union,Governance-oriented,10,3,1,9,7,16,127,173,0.7341040462427746
+structural,mutant,Deployment+Runtime,Witness-Only Union,Governance-oriented,10,3,1,0,2,140,146,173,0.8439306358381503
+structural,mutant,Deployment+Runtime,ECAC,Governance-oriented,10,3,1,0,2,140,146,173,0.8439306358381503
+structural,mutant,Deployment+Runtime,ECAC with certificates,Governance-oriented,10,3,1,0,2,140,146,173,0.8439306358381503
+structural,mutant,Deployment+Runtime,Naive Union,Security-oriented,20,5,1,9,7,16,231,173,1.3352601156069364
+structural,mutant,Deployment+Runtime,Witness-Only Union,Security-oriented,20,5,1,0,2,140,150,173,0.8670520231213873
+structural,mutant,Deployment+Runtime,ECAC,Security-oriented,20,5,1,0,2,140,150,173,0.8670520231213873
+structural,mutant,Deployment+Runtime,ECAC with certificates,Security-oriented,20,5,1,0,2,140,150,173,0.8670520231213873
+structural,mutant,Deployment+Runtime,Naive Union,Safety-oriented sensitivity,50,10,1,9,7,16,536,173,3.098265895953757
+structural,mutant,Deployment+Runtime,Witness-Only Union,Safety-oriented sensitivity,50,10,1,0,2,140,160,173,0.9248554913294798
+structural,mutant,Deployment+Runtime,ECAC,Safety-oriented sensitivity,50,10,1,0,2,140,160,173,0.9248554913294798
+structural,mutant,Deployment+Runtime,ECAC with certificates,Safety-oriented sensitivity,50,10,1,0,2,140,160,173,0.9248554913294798
+structural,mutant,Deployment+Runtime,Naive Union,High manual review cost,10,3,5,9,7,16,191,173,1.1040462427745665
+structural,mutant,Deployment+Runtime,Witness-Only Union,High manual review cost,10,3,5,0,2,140,706,173,4.08092485549133
+structural,mutant,Deployment+Runtime,ECAC,High manual review cost,10,3,5,0,2,140,706,173,4.08092485549133
+structural,mutant,Deployment+Runtime,ECAC with certificates,High manual review cost,10,3,5,0,2,140,706,173,4.08092485549133
+structural,mutant,Source+Deployment+Runtime,Naive Union,Equal cost,1,1,1,10,7,16,33,173,0.1907514450867052
+structural,mutant,Source+Deployment+Runtime,Witness-Only Union,Equal cost,1,1,1,1,2,139,142,173,0.8208092485549133
+structural,mutant,Source+Deployment+Runtime,ECAC,Equal cost,1,1,1,1,2,139,142,173,0.8208092485549133
+structural,mutant,Source+Deployment+Runtime,ECAC with certificates,Equal cost,1,1,1,1,2,139,142,173,0.8208092485549133
+structural,mutant,Source+Deployment+Runtime,Naive Union,Governance-oriented,10,3,1,10,7,16,137,173,0.791907514450867
+structural,mutant,Source+Deployment+Runtime,Witness-Only Union,Governance-oriented,10,3,1,1,2,139,155,173,0.8959537572254336
+structural,mutant,Source+Deployment+Runtime,ECAC,Governance-oriented,10,3,1,1,2,139,155,173,0.8959537572254336
+structural,mutant,Source+Deployment+Runtime,ECAC with certificates,Governance-oriented,10,3,1,1,2,139,155,173,0.8959537572254336
+structural,mutant,Source+Deployment+Runtime,Naive Union,Security-oriented,20,5,1,10,7,16,251,173,1.4508670520231215
+structural,mutant,Source+Deployment+Runtime,Witness-Only Union,Security-oriented,20,5,1,1,2,139,169,173,0.976878612716763
+structural,mutant,Source+Deployment+Runtime,ECAC,Security-oriented,20,5,1,1,2,139,169,173,0.976878612716763
+structural,mutant,Source+Deployment+Runtime,ECAC with certificates,Security-oriented,20,5,1,1,2,139,169,173,0.976878612716763
+structural,mutant,Source+Deployment+Runtime,Naive Union,Safety-oriented sensitivity,50,10,1,10,7,16,586,173,3.38728323699422
+structural,mutant,Source+Deployment+Runtime,Witness-Only Union,Safety-oriented sensitivity,50,10,1,1,2,139,209,173,1.2080924855491328
+structural,mutant,Source+Deployment+Runtime,ECAC,Safety-oriented sensitivity,50,10,1,1,2,139,209,173,1.2080924855491328
+structural,mutant,Source+Deployment+Runtime,ECAC with certificates,Safety-oriented sensitivity,50,10,1,1,2,139,209,173,1.2080924855491328
+structural,mutant,Source+Deployment+Runtime,Naive Union,High manual review cost,10,3,5,10,7,16,201,173,1.1618497109826589
+structural,mutant,Source+Deployment+Runtime,Witness-Only Union,High manual review cost,10,3,5,1,2,139,711,173,4.109826589595376
+structural,mutant,Source+Deployment+Runtime,ECAC,High manual review cost,10,3,5,1,2,139,711,173,4.109826589595376
+structural,mutant,Source+Deployment+Runtime,ECAC with certificates,High manual review cost,10,3,5,1,2,139,711,173,4.109826589595376
+reviewed targets,baseline,Bounded,Naive Union,Equal cost,1,1,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Witness-Only Union,Equal cost,1,1,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC,Equal cost,1,1,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC with certificates,Equal cost,1,1,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,ECAC with mutant outage,Equal cost,1,1,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Naive Union,Governance-oriented,10,3,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Witness-Only Union,Governance-oriented,10,3,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC,Governance-oriented,10,3,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC with certificates,Governance-oriented,10,3,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,ECAC with mutant outage,Governance-oriented,10,3,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Naive Union,Security-oriented,20,5,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Witness-Only Union,Security-oriented,20,5,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC,Security-oriented,20,5,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC with certificates,Security-oriented,20,5,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,ECAC with mutant outage,Security-oriented,20,5,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Naive Union,Safety-oriented sensitivity,50,10,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Witness-Only Union,Safety-oriented sensitivity,50,10,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC,Safety-oriented sensitivity,50,10,1,0,0,4,4,7,0.5714285714285714
+reviewed targets,baseline,Bounded,ECAC with certificates,Safety-oriented sensitivity,50,10,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,ECAC with mutant outage,Safety-oriented sensitivity,50,10,1,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Naive Union,High manual review cost,10,3,5,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,Witness-Only Union,High manual review cost,10,3,5,0,0,4,20,7,2.857142857142857
+reviewed targets,baseline,Bounded,ECAC,High manual review cost,10,3,5,0,0,4,20,7,2.857142857142857
+reviewed targets,baseline,Bounded,ECAC with certificates,High manual review cost,10,3,5,0,0,0,0,7,0.0
+reviewed targets,baseline,Bounded,ECAC with mutant outage,High manual review cost,10,3,5,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,Naive Union,Equal cost,1,1,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,Witness-Only Union,Equal cost,1,1,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC,Equal cost,1,1,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC with certificates,Equal cost,1,1,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,ECAC with mutant outage,Equal cost,1,1,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,Naive Union,Governance-oriented,10,3,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,Witness-Only Union,Governance-oriented,10,3,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC,Governance-oriented,10,3,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC with certificates,Governance-oriented,10,3,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,ECAC with mutant outage,Governance-oriented,10,3,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,Naive Union,Security-oriented,20,5,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,Witness-Only Union,Security-oriented,20,5,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC,Security-oriented,20,5,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC with certificates,Security-oriented,20,5,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,ECAC with mutant outage,Security-oriented,20,5,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,Naive Union,Safety-oriented sensitivity,50,10,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,Witness-Only Union,Safety-oriented sensitivity,50,10,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC,Safety-oriented sensitivity,50,10,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,ECAC with certificates,Safety-oriented sensitivity,50,10,1,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,ECAC with mutant outage,Safety-oriented sensitivity,50,10,1,0,0,3,3,7,0.42857142857142855
+reviewed targets,mutant,Bounded,Naive Union,High manual review cost,10,3,5,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,Witness-Only Union,High manual review cost,10,3,5,0,0,3,15,7,2.142857142857143
+reviewed targets,mutant,Bounded,ECAC,High manual review cost,10,3,5,0,0,3,15,7,2.142857142857143
+reviewed targets,mutant,Bounded,ECAC with certificates,High manual review cost,10,3,5,0,0,0,0,7,0.0
+reviewed targets,mutant,Bounded,ECAC with mutant outage,High manual review cost,10,3,5,0,0,3,15,7,2.142857142857143

@@ -1,0 +1,38 @@
+# Retrospective author review of literal changes, isolated from inventory construction.
+# Manually inspected pinned preimages, patches and acquisition-matched postimages.
+# These are test labels for exact DESCRIPTOR queries only. No expert validation is implied.
+AS-M07:
+  contract: AS-C007
+  edit: "-      - AD_ADDR"
+  observation: frontend loses its ad address import and startup dependency. The gateway code also changes.
+  required: true
+AS-M08:
+  contract: AS-C008
+  edit: "+      - QUOTE_ADDR"
+  observation: checkout gains a direct quote binding. Both existing shipping legs remain at baseline lines 140 and 667 and mutant lines 141 and 668.
+  required: false
+AS-M11:
+  contract: AS-C011
+  edit: "+      - CURRENCY_ADDR"
+  observation: recommendation gains the direct currency address import.
+  required: false
+ES-M06:
+  contract: ES-C006
+  edit: "-    .WithReference(webHooksApi)"
+  observation: webhooksClient loses its explicit webHooksApi reference. The source client registration remains.
+  required: true
+ES-M11:
+  contract: ES-C011
+  edit: "+    .WithReference(catalogApi)"
+  observation: webHooksApi gains a direct project reference to catalogApi.
+  required: false
+TS-M06:
+  contract: TS-C006
+  edit: '-      REGISTRY_HOST: "registry"'
+  observation: image loses the explicit registry binding. A process default is outside this query.
+  required: true
+TS-M11:
+  contract: TS-C011
+  edit: '+      AUTH_ADDR: "http://auth:8080"'
+  observation: image gains an explicit auth address binding.
+  required: false

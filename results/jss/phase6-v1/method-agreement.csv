@@ -1,0 +1,1101 @@
+role,intent,left,right,view,stratum,group,decisions,same,different,agreement
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,all,all,1211,365,846,0.3014037985136251
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,system,astronomy-shop,427,115,312,0.2693208430913349
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,system,eshop,427,155,272,0.3629976580796253
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,system,teastore,357,95,262,0.2661064425770308
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,FORBIDDEN_RELATION,644,61,583,0.09472049689440994
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,COMMUNICATION_MODE,154,48,106,0.3116883116883117
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,REQUIRED_RELATION,112,98,14,0.875
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,MEDIATION,112,58,54,0.5178571428571429
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,EXPOSURE,112,47,65,0.41964285714285715
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,RESOURCE_OWNERSHIP,77,53,24,0.6883116883116883
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,all,all,173,104,69,0.6011560693641619
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,system,astronomy-shop,61,44,17,0.7213114754098361
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,system,eshop,61,45,16,0.7377049180327869
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,FORBIDDEN_RELATION,92,28,64,0.30434782608695654
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,EXPOSURE,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,all,all,173,32,141,0.18497109826589594
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,system,astronomy-shop,61,5,56,0.08196721311475409
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,FORBIDDEN_RELATION,92,0,92,0.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,all,all,173,70,103,0.4046242774566474
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,system,astronomy-shop,61,28,33,0.45901639344262296
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,system,eshop,61,32,29,0.5245901639344263
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,system,teastore,51,10,41,0.19607843137254902
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,FORBIDDEN_RELATION,92,22,70,0.2391304347826087
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,COMMUNICATION_MODE,22,13,9,0.5909090909090909
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,REQUIRED_RELATION,16,7,9,0.4375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,MEDIATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,all,all,173,32,141,0.18497109826589594
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,system,astronomy-shop,61,5,56,0.08196721311475409
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,FORBIDDEN_RELATION,92,0,92,0.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,all,all,173,59,114,0.34104046242774566
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,system,astronomy-shop,61,19,42,0.3114754098360656
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,system,eshop,61,30,31,0.4918032786885246
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,system,teastore,51,10,41,0.19607843137254902
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,FORBIDDEN_RELATION,92,7,85,0.07608695652173914
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,COMMUNICATION_MODE,22,13,9,0.5909090909090909
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,REQUIRED_RELATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,MEDIATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,all,all,173,34,139,0.19653179190751446
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,system,astronomy-shop,61,7,54,0.11475409836065574
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,FORBIDDEN_RELATION,92,2,90,0.021739130434782608
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,all,all,173,34,139,0.19653179190751446
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,system,astronomy-shop,61,7,54,0.11475409836065574
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,2,90,0.021739130434782608
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,all,all,1211,365,846,0.3014037985136251
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,system,astronomy-shop,427,115,312,0.2693208430913349
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,system,eshop,427,155,272,0.3629976580796253
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,system,teastore,357,95,262,0.2661064425770308
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,type,FORBIDDEN_RELATION,644,61,583,0.09472049689440994
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,type,COMMUNICATION_MODE,154,48,106,0.3116883116883117
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,type,REQUIRED_RELATION,112,98,14,0.875
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,type,MEDIATION,112,58,54,0.5178571428571429
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,type,EXPOSURE,112,47,65,0.41964285714285715
+baseline,STRUCTURAL,Naive Union,ECAC,stacked views,type,RESOURCE_OWNERSHIP,77,53,24,0.6883116883116883
+baseline,STRUCTURAL,Naive Union,ECAC,Source,all,all,173,104,69,0.6011560693641619
+baseline,STRUCTURAL,Naive Union,ECAC,Source,system,astronomy-shop,61,44,17,0.7213114754098361
+baseline,STRUCTURAL,Naive Union,ECAC,Source,system,eshop,61,45,16,0.7377049180327869
+baseline,STRUCTURAL,Naive Union,ECAC,Source,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC,Source,type,FORBIDDEN_RELATION,92,28,64,0.30434782608695654
+baseline,STRUCTURAL,Naive Union,ECAC,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source,type,EXPOSURE,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,all,all,173,32,141,0.18497109826589594
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,system,astronomy-shop,61,5,56,0.08196721311475409
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,type,FORBIDDEN_RELATION,92,0,92,0.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,all,all,173,70,103,0.4046242774566474
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,system,astronomy-shop,61,28,33,0.45901639344262296
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,system,eshop,61,32,29,0.5245901639344263
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,system,teastore,51,10,41,0.19607843137254902
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,type,FORBIDDEN_RELATION,92,22,70,0.2391304347826087
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,type,COMMUNICATION_MODE,22,13,9,0.5909090909090909
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,type,REQUIRED_RELATION,16,7,9,0.4375
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,type,MEDIATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,all,all,173,32,141,0.18497109826589594
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,system,astronomy-shop,61,5,56,0.08196721311475409
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,FORBIDDEN_RELATION,92,0,92,0.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,all,all,173,59,114,0.34104046242774566
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,system,astronomy-shop,61,19,42,0.3114754098360656
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,system,eshop,61,30,31,0.4918032786885246
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,system,teastore,51,10,41,0.19607843137254902
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,FORBIDDEN_RELATION,92,7,85,0.07608695652173914
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,COMMUNICATION_MODE,22,13,9,0.5909090909090909
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,REQUIRED_RELATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,MEDIATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,all,all,173,34,139,0.19653179190751446
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,system,astronomy-shop,61,7,54,0.11475409836065574
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,FORBIDDEN_RELATION,92,2,90,0.021739130434782608
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,all,all,173,34,139,0.19653179190751446
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,system,astronomy-shop,61,7,54,0.11475409836065574
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,2,90,0.021739130434782608
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,all,all,1211,365,846,0.3014037985136251
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,system,astronomy-shop,427,115,312,0.2693208430913349
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,system,eshop,427,155,272,0.3629976580796253
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,system,teastore,357,95,262,0.2661064425770308
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,FORBIDDEN_RELATION,644,61,583,0.09472049689440994
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,COMMUNICATION_MODE,154,48,106,0.3116883116883117
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,REQUIRED_RELATION,112,98,14,0.875
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,MEDIATION,112,58,54,0.5178571428571429
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,EXPOSURE,112,47,65,0.41964285714285715
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,RESOURCE_OWNERSHIP,77,53,24,0.6883116883116883
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,all,all,173,104,69,0.6011560693641619
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,system,astronomy-shop,61,44,17,0.7213114754098361
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,system,eshop,61,45,16,0.7377049180327869
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,FORBIDDEN_RELATION,92,28,64,0.30434782608695654
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,EXPOSURE,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,all,all,173,32,141,0.18497109826589594
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,system,astronomy-shop,61,5,56,0.08196721311475409
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,FORBIDDEN_RELATION,92,0,92,0.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,all,all,173,70,103,0.4046242774566474
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,system,astronomy-shop,61,28,33,0.45901639344262296
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,system,eshop,61,32,29,0.5245901639344263
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,system,teastore,51,10,41,0.19607843137254902
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,FORBIDDEN_RELATION,92,22,70,0.2391304347826087
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,COMMUNICATION_MODE,22,13,9,0.5909090909090909
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,REQUIRED_RELATION,16,7,9,0.4375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,MEDIATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,all,all,173,32,141,0.18497109826589594
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,system,astronomy-shop,61,5,56,0.08196721311475409
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,FORBIDDEN_RELATION,92,0,92,0.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,all,all,173,59,114,0.34104046242774566
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,system,astronomy-shop,61,19,42,0.3114754098360656
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,system,eshop,61,30,31,0.4918032786885246
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,system,teastore,51,10,41,0.19607843137254902
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,FORBIDDEN_RELATION,92,7,85,0.07608695652173914
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,COMMUNICATION_MODE,22,13,9,0.5909090909090909
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,REQUIRED_RELATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,MEDIATION,16,11,5,0.6875
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,all,all,173,34,139,0.19653179190751446
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,system,astronomy-shop,61,7,54,0.11475409836065574
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,FORBIDDEN_RELATION,92,2,90,0.021739130434782608
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,all,all,173,34,139,0.19653179190751446
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,system,astronomy-shop,61,7,54,0.11475409836065574
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,system,eshop,61,12,49,0.19672131147540983
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,system,teastore,51,15,36,0.29411764705882354
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,2,90,0.021739130434782608
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,0,22,0.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,MEDIATION,16,5,11,0.3125
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+baseline,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,all,all,1211,1211,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,system,astronomy-shop,427,427,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,system,eshop,427,427,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,system,teastore,357,357,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,FORBIDDEN_RELATION,644,644,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,COMMUNICATION_MODE,154,154,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,REQUIRED_RELATION,112,112,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,MEDIATION,112,112,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,EXPOSURE,112,112,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,RESOURCE_OWNERSHIP,77,77,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,all,all,1211,1211,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,system,astronomy-shop,427,427,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,system,eshop,427,427,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,system,teastore,357,357,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,FORBIDDEN_RELATION,644,644,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,COMMUNICATION_MODE,154,154,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,REQUIRED_RELATION,112,112,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,MEDIATION,112,112,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,EXPOSURE,112,112,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,RESOURCE_OWNERSHIP,77,77,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,all,all,1211,1211,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,system,astronomy-shop,427,427,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,system,eshop,427,427,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,system,teastore,357,357,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,FORBIDDEN_RELATION,644,644,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,COMMUNICATION_MODE,154,154,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,REQUIRED_RELATION,112,112,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,MEDIATION,112,112,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,EXPOSURE,112,112,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,RESOURCE_OWNERSHIP,77,77,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,all,all,173,173,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,system,eshop,61,61,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,system,teastore,51,51,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+baseline,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,all,all,1211,429,782,0.3542526837324525
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,system,astronomy-shop,427,139,288,0.3255269320843091
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,system,eshop,427,173,254,0.405152224824356
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,system,teastore,357,117,240,0.3277310924369748
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,FORBIDDEN_RELATION,644,124,520,0.19254658385093168
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,COMMUNICATION_MODE,154,54,100,0.35064935064935066
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,REQUIRED_RELATION,112,89,23,0.7946428571428571
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,MEDIATION,112,62,50,0.5535714285714286
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,EXPOSURE,112,47,65,0.41964285714285715
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,stacked views,type,RESOURCE_OWNERSHIP,77,53,24,0.6883116883116883
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,all,all,173,103,70,0.5953757225433526
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,system,astronomy-shop,61,43,18,0.7049180327868853
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,system,eshop,61,45,16,0.7377049180327869
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,system,teastore,51,15,36,0.29411764705882354
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,FORBIDDEN_RELATION,92,27,65,0.29347826086956524
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,EXPOSURE,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,all,all,173,39,134,0.2254335260115607
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,system,astronomy-shop,61,8,53,0.13114754098360656
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,system,eshop,61,14,47,0.22950819672131148
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,system,teastore,51,17,34,0.3333333333333333
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,FORBIDDEN_RELATION,92,9,83,0.09782608695652174
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,all,all,173,79,94,0.45664739884393063
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,system,astronomy-shop,61,31,30,0.5081967213114754
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,system,eshop,61,34,27,0.5573770491803278
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,system,teastore,51,14,37,0.27450980392156865
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,FORBIDDEN_RELATION,92,29,63,0.31521739130434784
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,COMMUNICATION_MODE,22,14,8,0.6363636363636364
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,REQUIRED_RELATION,16,8,8,0.5
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,MEDIATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,all,all,173,40,133,0.23121387283236994
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,system,astronomy-shop,61,8,53,0.13114754098360656
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,system,eshop,61,15,46,0.2459016393442623
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,system,teastore,51,17,34,0.3333333333333333
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,FORBIDDEN_RELATION,92,9,83,0.09782608695652174
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,REQUIRED_RELATION,16,14,2,0.875
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,all,all,173,69,104,0.3988439306358382
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,system,astronomy-shop,61,23,38,0.3770491803278688
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,system,eshop,61,32,29,0.5245901639344263
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,system,teastore,51,14,37,0.27450980392156865
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,FORBIDDEN_RELATION,92,16,76,0.17391304347826086
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,COMMUNICATION_MODE,22,14,8,0.6363636363636364
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,REQUIRED_RELATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,MEDIATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,all,all,173,49,124,0.2832369942196532
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,system,astronomy-shop,61,13,48,0.21311475409836064
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,system,eshop,61,16,45,0.26229508196721313
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,system,teastore,51,20,31,0.39215686274509803
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,FORBIDDEN_RELATION,92,17,75,0.18478260869565216
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,COMMUNICATION_MODE,22,2,20,0.09090909090909091
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,all,all,173,50,123,0.28901734104046245
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,system,astronomy-shop,61,13,48,0.21311475409836064
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,system,eshop,61,17,44,0.2786885245901639
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,system,teastore,51,20,31,0.39215686274509803
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,17,75,0.18478260869565216
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,2,20,0.09090909090909091
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,14,2,0.875
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,Witness-Only Union,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,all,all,1211,429,782,0.3542526837324525
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,system,astronomy-shop,427,139,288,0.3255269320843091
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,system,eshop,427,173,254,0.405152224824356
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,system,teastore,357,117,240,0.3277310924369748
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,type,FORBIDDEN_RELATION,644,124,520,0.19254658385093168
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,type,COMMUNICATION_MODE,154,54,100,0.35064935064935066
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,type,REQUIRED_RELATION,112,89,23,0.7946428571428571
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,type,MEDIATION,112,62,50,0.5535714285714286
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,type,EXPOSURE,112,47,65,0.41964285714285715
+mutant,STRUCTURAL,Naive Union,ECAC,stacked views,type,RESOURCE_OWNERSHIP,77,53,24,0.6883116883116883
+mutant,STRUCTURAL,Naive Union,ECAC,Source,all,all,173,103,70,0.5953757225433526
+mutant,STRUCTURAL,Naive Union,ECAC,Source,system,astronomy-shop,61,43,18,0.7049180327868853
+mutant,STRUCTURAL,Naive Union,ECAC,Source,system,eshop,61,45,16,0.7377049180327869
+mutant,STRUCTURAL,Naive Union,ECAC,Source,system,teastore,51,15,36,0.29411764705882354
+mutant,STRUCTURAL,Naive Union,ECAC,Source,type,FORBIDDEN_RELATION,92,27,65,0.29347826086956524
+mutant,STRUCTURAL,Naive Union,ECAC,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC,Source,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC,Source,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC,Source,type,EXPOSURE,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,all,all,173,39,134,0.2254335260115607
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,system,astronomy-shop,61,8,53,0.13114754098360656
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,system,eshop,61,14,47,0.22950819672131148
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,system,teastore,51,17,34,0.3333333333333333
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,type,FORBIDDEN_RELATION,92,9,83,0.09782608695652174
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,all,all,173,79,94,0.45664739884393063
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,system,astronomy-shop,61,31,30,0.5081967213114754
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,system,eshop,61,34,27,0.5573770491803278
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,system,teastore,51,14,37,0.27450980392156865
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,type,FORBIDDEN_RELATION,92,29,63,0.31521739130434784
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,type,COMMUNICATION_MODE,22,14,8,0.6363636363636364
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,type,REQUIRED_RELATION,16,8,8,0.5
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,type,MEDIATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,all,all,173,40,133,0.23121387283236994
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,system,astronomy-shop,61,8,53,0.13114754098360656
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,system,eshop,61,15,46,0.2459016393442623
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,system,teastore,51,17,34,0.3333333333333333
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,FORBIDDEN_RELATION,92,9,83,0.09782608695652174
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,REQUIRED_RELATION,16,14,2,0.875
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,all,all,173,69,104,0.3988439306358382
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,system,astronomy-shop,61,23,38,0.3770491803278688
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,system,eshop,61,32,29,0.5245901639344263
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,system,teastore,51,14,37,0.27450980392156865
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,FORBIDDEN_RELATION,92,16,76,0.17391304347826086
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,COMMUNICATION_MODE,22,14,8,0.6363636363636364
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,REQUIRED_RELATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,MEDIATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,all,all,173,49,124,0.2832369942196532
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,system,astronomy-shop,61,13,48,0.21311475409836064
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,system,eshop,61,16,45,0.26229508196721313
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,system,teastore,51,20,31,0.39215686274509803
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,FORBIDDEN_RELATION,92,17,75,0.18478260869565216
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,COMMUNICATION_MODE,22,2,20,0.09090909090909091
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,all,all,173,50,123,0.28901734104046245
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,system,astronomy-shop,61,13,48,0.21311475409836064
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,system,eshop,61,17,44,0.2786885245901639
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,system,teastore,51,20,31,0.39215686274509803
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,17,75,0.18478260869565216
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,2,20,0.09090909090909091
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,14,2,0.875
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,all,all,1211,429,782,0.3542526837324525
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,system,astronomy-shop,427,139,288,0.3255269320843091
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,system,eshop,427,173,254,0.405152224824356
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,system,teastore,357,117,240,0.3277310924369748
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,FORBIDDEN_RELATION,644,124,520,0.19254658385093168
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,COMMUNICATION_MODE,154,54,100,0.35064935064935066
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,REQUIRED_RELATION,112,89,23,0.7946428571428571
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,MEDIATION,112,62,50,0.5535714285714286
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,EXPOSURE,112,47,65,0.41964285714285715
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,stacked views,type,RESOURCE_OWNERSHIP,77,53,24,0.6883116883116883
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,all,all,173,103,70,0.5953757225433526
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,system,astronomy-shop,61,43,18,0.7049180327868853
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,system,eshop,61,45,16,0.7377049180327869
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,system,teastore,51,15,36,0.29411764705882354
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,FORBIDDEN_RELATION,92,27,65,0.29347826086956524
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,EXPOSURE,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,all,all,173,39,134,0.2254335260115607
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,system,astronomy-shop,61,8,53,0.13114754098360656
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,system,eshop,61,14,47,0.22950819672131148
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,system,teastore,51,17,34,0.3333333333333333
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,FORBIDDEN_RELATION,92,9,83,0.09782608695652174
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,all,all,173,79,94,0.45664739884393063
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,system,astronomy-shop,61,31,30,0.5081967213114754
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,system,eshop,61,34,27,0.5573770491803278
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,system,teastore,51,14,37,0.27450980392156865
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,FORBIDDEN_RELATION,92,29,63,0.31521739130434784
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,COMMUNICATION_MODE,22,14,8,0.6363636363636364
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,REQUIRED_RELATION,16,8,8,0.5
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,MEDIATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,all,all,173,40,133,0.23121387283236994
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,system,astronomy-shop,61,8,53,0.13114754098360656
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,system,eshop,61,15,46,0.2459016393442623
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,system,teastore,51,17,34,0.3333333333333333
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,FORBIDDEN_RELATION,92,9,83,0.09782608695652174
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,COMMUNICATION_MODE,22,0,22,0.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,REQUIRED_RELATION,16,14,2,0.875
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,all,all,173,69,104,0.3988439306358382
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,system,astronomy-shop,61,23,38,0.3770491803278688
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,system,eshop,61,32,29,0.5245901639344263
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,system,teastore,51,14,37,0.27450980392156865
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,FORBIDDEN_RELATION,92,16,76,0.17391304347826086
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,COMMUNICATION_MODE,22,14,8,0.6363636363636364
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,REQUIRED_RELATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,MEDIATION,16,11,5,0.6875
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,all,all,173,49,124,0.2832369942196532
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,system,astronomy-shop,61,13,48,0.21311475409836064
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,system,eshop,61,16,45,0.26229508196721313
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,system,teastore,51,20,31,0.39215686274509803
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,FORBIDDEN_RELATION,92,17,75,0.18478260869565216
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,COMMUNICATION_MODE,22,2,20,0.09090909090909091
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,all,all,173,50,123,0.28901734104046245
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,system,astronomy-shop,61,13,48,0.21311475409836064
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,system,eshop,61,17,44,0.2786885245901639
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,system,teastore,51,20,31,0.39215686274509803
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,17,75,0.18478260869565216
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,2,20,0.09090909090909091
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,14,2,0.875
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,MEDIATION,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,EXPOSURE,16,6,10,0.375
+mutant,STRUCTURAL,Naive Union,ECAC with certificates,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,5,6,0.45454545454545453
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,all,all,1211,1211,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,system,astronomy-shop,427,427,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,system,eshop,427,427,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,system,teastore,357,357,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,FORBIDDEN_RELATION,644,644,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,COMMUNICATION_MODE,154,154,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,REQUIRED_RELATION,112,112,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,MEDIATION,112,112,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,EXPOSURE,112,112,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,stacked views,type,RESOURCE_OWNERSHIP,77,77,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,all,all,1211,1211,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,system,astronomy-shop,427,427,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,system,eshop,427,427,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,system,teastore,357,357,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,FORBIDDEN_RELATION,644,644,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,COMMUNICATION_MODE,154,154,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,REQUIRED_RELATION,112,112,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,MEDIATION,112,112,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,EXPOSURE,112,112,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,stacked views,type,RESOURCE_OWNERSHIP,77,77,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,Witness-Only Union,ECAC with certificates,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,all,all,1211,1211,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,system,astronomy-shop,427,427,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,system,eshop,427,427,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,system,teastore,357,357,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,FORBIDDEN_RELATION,644,644,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,COMMUNICATION_MODE,154,154,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,REQUIRED_RELATION,112,112,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,MEDIATION,112,112,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,EXPOSURE,112,112,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,stacked views,type,RESOURCE_OWNERSHIP,77,77,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,all,all,173,173,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,system,astronomy-shop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,system,eshop,61,61,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,system,teastore,51,51,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,FORBIDDEN_RELATION,92,92,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,COMMUNICATION_MODE,22,22,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,MEDIATION,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,EXPOSURE,16,16,0,1.0
+mutant,STRUCTURAL,ECAC,ECAC with certificates,Source+Deployment+Runtime,type,RESOURCE_OWNERSHIP,11,11,0,1.0
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,all,all,38,16,22,0.42105263157894735
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,system,astronomy-shop,15,5,10,0.3333333333333333
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,system,eshop,12,6,6,0.5
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,system,teastore,11,5,6,0.45454545454545453
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,type,MEDIATION,5,0,5,0.0
+baseline,DECLARED,Naive Union,Witness-Only Union,Bounded,type,FORBIDDEN_RELATION,17,0,17,0.0
+baseline,DECLARED,Naive Union,ECAC,Bounded,all,all,38,16,22,0.42105263157894735
+baseline,DECLARED,Naive Union,ECAC,Bounded,system,astronomy-shop,15,5,10,0.3333333333333333
+baseline,DECLARED,Naive Union,ECAC,Bounded,system,eshop,12,6,6,0.5
+baseline,DECLARED,Naive Union,ECAC,Bounded,system,teastore,11,5,6,0.45454545454545453
+baseline,DECLARED,Naive Union,ECAC,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Naive Union,ECAC,Bounded,type,MEDIATION,5,0,5,0.0
+baseline,DECLARED,Naive Union,ECAC,Bounded,type,FORBIDDEN_RELATION,17,0,17,0.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,all,all,38,38,0,1.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,system,astronomy-shop,15,15,0,1.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,system,eshop,12,12,0,1.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,system,teastore,11,11,0,1.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,type,MEDIATION,5,5,0,1.0
+baseline,DECLARED,Naive Union,ECAC with certificates,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,all,all,38,38,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,system,astronomy-shop,15,15,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,system,eshop,12,12,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,system,teastore,11,11,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,type,MEDIATION,5,5,0,1.0
+baseline,DECLARED,Naive Union,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,all,all,38,38,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,system,astronomy-shop,15,15,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,system,eshop,12,12,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,system,teastore,11,11,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,type,MEDIATION,5,5,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,all,all,38,16,22,0.42105263157894735
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,system,astronomy-shop,15,5,10,0.3333333333333333
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,system,eshop,12,6,6,0.5
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,system,teastore,11,5,6,0.45454545454545453
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,type,MEDIATION,5,0,5,0.0
+baseline,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,type,FORBIDDEN_RELATION,17,0,17,0.0
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,all,all,38,16,22,0.42105263157894735
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,system,astronomy-shop,15,5,10,0.3333333333333333
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,system,eshop,12,6,6,0.5
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,system,teastore,11,5,6,0.45454545454545453
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,type,MEDIATION,5,0,5,0.0
+baseline,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,0,17,0.0
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,all,all,38,16,22,0.42105263157894735
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,system,astronomy-shop,15,5,10,0.3333333333333333
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,system,eshop,12,6,6,0.5
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,system,teastore,11,5,6,0.45454545454545453
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,type,MEDIATION,5,0,5,0.0
+baseline,DECLARED,ECAC,ECAC with certificates,Bounded,type,FORBIDDEN_RELATION,17,0,17,0.0
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,all,all,38,16,22,0.42105263157894735
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,system,astronomy-shop,15,5,10,0.3333333333333333
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,system,eshop,12,6,6,0.5
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,system,teastore,11,5,6,0.45454545454545453
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,type,MEDIATION,5,0,5,0.0
+baseline,DECLARED,ECAC,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,0,17,0.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,all,all,38,38,0,1.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,system,astronomy-shop,15,15,0,1.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,system,eshop,12,12,0,1.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,system,teastore,11,11,0,1.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,type,MEDIATION,5,5,0,1.0
+baseline,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,all,all,38,17,21,0.4473684210526316
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,system,astronomy-shop,15,6,9,0.4
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,system,eshop,12,6,6,0.5
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,system,teastore,11,5,6,0.45454545454545453
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,type,MEDIATION,5,1,4,0.2
+mutant,DECLARED,Naive Union,Witness-Only Union,Bounded,type,FORBIDDEN_RELATION,17,3,14,0.17647058823529413
+mutant,DECLARED,Naive Union,ECAC,Bounded,all,all,38,17,21,0.4473684210526316
+mutant,DECLARED,Naive Union,ECAC,Bounded,system,astronomy-shop,15,6,9,0.4
+mutant,DECLARED,Naive Union,ECAC,Bounded,system,eshop,12,6,6,0.5
+mutant,DECLARED,Naive Union,ECAC,Bounded,system,teastore,11,5,6,0.45454545454545453
+mutant,DECLARED,Naive Union,ECAC,Bounded,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,DECLARED,Naive Union,ECAC,Bounded,type,MEDIATION,5,1,4,0.2
+mutant,DECLARED,Naive Union,ECAC,Bounded,type,FORBIDDEN_RELATION,17,3,14,0.17647058823529413
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,all,all,38,38,0,1.0
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,system,astronomy-shop,15,15,0,1.0
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,system,eshop,12,12,0,1.0
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,system,teastore,11,11,0,1.0
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,type,MEDIATION,5,5,0,1.0
+mutant,DECLARED,Naive Union,ECAC with certificates,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,all,all,38,17,21,0.4473684210526316
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,system,astronomy-shop,15,6,9,0.4
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,system,eshop,12,6,6,0.5
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,system,teastore,11,5,6,0.45454545454545453
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,type,MEDIATION,5,1,4,0.2
+mutant,DECLARED,Naive Union,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,3,14,0.17647058823529413
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,all,all,38,38,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,system,astronomy-shop,15,15,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,system,eshop,12,12,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,system,teastore,11,11,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,type,MEDIATION,5,5,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,all,all,38,17,21,0.4473684210526316
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,system,astronomy-shop,15,6,9,0.4
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,system,eshop,12,6,6,0.5
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,system,teastore,11,5,6,0.45454545454545453
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,type,MEDIATION,5,1,4,0.2
+mutant,DECLARED,Witness-Only Union,ECAC with certificates,Bounded,type,FORBIDDEN_RELATION,17,3,14,0.17647058823529413
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,all,all,38,38,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,system,astronomy-shop,15,15,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,system,eshop,12,12,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,system,teastore,11,11,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,type,MEDIATION,5,5,0,1.0
+mutant,DECLARED,Witness-Only Union,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,all,all,38,17,21,0.4473684210526316
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,system,astronomy-shop,15,6,9,0.4
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,system,eshop,12,6,6,0.5
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,system,teastore,11,5,6,0.45454545454545453
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,type,MEDIATION,5,1,4,0.2
+mutant,DECLARED,ECAC,ECAC with certificates,Bounded,type,FORBIDDEN_RELATION,17,3,14,0.17647058823529413
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,all,all,38,38,0,1.0
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,system,astronomy-shop,15,15,0,1.0
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,system,eshop,12,12,0,1.0
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,system,teastore,11,11,0,1.0
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,16,0,1.0
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,type,MEDIATION,5,5,0,1.0
+mutant,DECLARED,ECAC,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,17,0,1.0
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,all,all,38,17,21,0.4473684210526316
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,system,astronomy-shop,15,6,9,0.4
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,system,eshop,12,6,6,0.5
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,system,teastore,11,5,6,0.45454545454545453
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,type,REQUIRED_RELATION,16,13,3,0.8125
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,type,MEDIATION,5,1,4,0.2
+mutant,DECLARED,ECAC with certificates,ECAC with mutant outage,Bounded,type,FORBIDDEN_RELATION,17,3,14,0.17647058823529413

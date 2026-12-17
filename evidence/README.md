@@ -10,6 +10,7 @@ Use the [role inventory](../results/jss/phase5-v1/evidence-inventory.csv) to fin
 | [Expanded source](jss/phase3-v1/) | Source snapshots for the historical cohort under the expanded acquisition profile |
 | [Extension campaign](jss/phase4-v1/) | Baselines, mutants, repeats, controls and failed attempts for the first extension |
 | [TeaStore supplement](jss/phase4-v2/) | Independent TeaStore baseline and TS-M11 acquisition |
+| [Phase 6 declarations](jss/phase6-v1/README.md) | Recovered deployment descriptors tied to earlier acquisition hashes and pinned revisions |
 | [Non-runtime fixtures](non-runtime/) and [runtime fixtures](runtime/) | Synthetic inputs for regression tests and the [fixture suite](../cases/suite.yaml) |
 
 For example, [TS-M11](../cases/jss/phase4-v2/teastore/TS-M11.yaml) links the baseline and mutant evidence to its [oracle](../mutations/teastore/TS-M11.yaml). The [supplement report](../results/jss/phase4-v2/report.md) documents acquisition. The [TeaStore index](../results/teastore/README.md) places its result alongside the earlier interventions.

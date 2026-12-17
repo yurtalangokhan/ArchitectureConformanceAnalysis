@@ -1,6 +1,6 @@
 # Experiment results
 
-[Current evaluation](jss/phase5-v1/report.md) · [All mutations](jss/phase5-v1/mutation-catalog.csv) · [Reproduction guide](../docs/reproduction.md) · [Evidence map](../evidence/README.md)
+[Scoped completeness](jss/phase6-v1/report.md) · [Paired evaluation](jss/phase5-v1/report.md) · [All mutations](jss/phase5-v1/mutation-catalog.csv) · [Reproduction guide](../docs/reproduction.md) · [Evidence map](../evidence/README.md)
 
 ## Browse by system
 
@@ -18,6 +18,7 @@ Each system directory brings the original study and the expanded evaluation toge
 
 | Release | Scope | Report | Data behind the report |
 |---|---|---|---|
+| JSS 6 v1 | Witness-only comparison and bounded declarations | [Completeness study](jss/phase6-v1/report.md) · [Readiness](jss/phase6-v1/publication-readiness.md) | [Agreement](jss/phase6-v1/method-agreement.csv) · [Proofs](jss/phase6-v1/completeness-certificates.jsonl) · [Manifest](jss/phase6-v1/manifest.json) |
 | JSS 5 v1 | Paired evaluation of the complete corpus | [Empirical analysis](jss/phase5-v1/report.md) | [Per mutation](jss/phase5-v1/per-mutation.csv) · [Metrics](jss/phase5-v1/metrics.csv) · [Manifest](jss/phase5-v1/manifest.json) |
 | JSS 4 v2 | TeaStore supplement and expanded inventory | [TS-M11](jss/phase4-v2/report.md) | [Inventory](jss/phase4-v2/inventory.csv) · [Attempts](jss/phase4-v2/attempts.json) |
 | JSS 4 v1 | First extension campaign | [Acquisition and outcomes](jss/phase4-v1/report.md) | [Inventory](jss/phase4-v1/inventory.csv) · [Attempts](jss/phase4-v1/attempts.json) · [Controls](jss/phase4-v1/controls.csv) |
@@ -30,7 +31,19 @@ The system indexes use ICSA's fused target matches, Phase 1's fused observed mat
 
 ICSA pooled historical observations. Phase 5 compares each mutant with its designated baseline and requires all expected edits and all newly observed target violations. A reference match can include a violation already present at baseline. Only additions with sufficient matched declaration evidence qualify as confirmed declarations. The [method](../cases/jss/phase5-v1/method.md) defines the denominators and attribution limits.
 
-## Inspect the current study
+## Inspect the completeness study
+
+Phase 6 keeps structural decisions, eligible declaration checks, reviewed removals and synthetic controls separate. The system CSVs retain their original structural results.
+
+| Question | Files |
+|---|---|
+| Does abstention explain the original ECAC results? | [Methods](jss/phase6-v1/witness-only-comparison.csv) · [Disagreements](jss/phase6-v1/method-disagreements.csv) |
+| Which scopes justify absence? | [Validation](jss/phase6-v1/certificate-validation.csv) · [Rejections](jss/phase6-v1/certificate-rejections.csv) · [Impact](jss/phase6-v1/completeness-impact.csv) |
+| How do declaration and runtime claims differ? | [Removal analysis](jss/phase6-v1/removal-analysis.md) · [Examples](jss/phase6-v1/representative-cases.md) |
+| How does abstention affect decision utility? | [Risk and coverage](jss/phase6-v1/risk-coverage.svg) · [Costs](jss/phase6-v1/decision-utility.svg) · [Break-even conditions](jss/phase6-v1/break-even-analysis.md) |
+| What is still pending? | [Review status](jss/phase6-v1/ground-truth-review-status.md) · [Replication deposit instructions](jss/phase6-v1/zenodo-release.md) |
+
+## Inspect the Phase 5 structural study
 
 | Question | Files |
 |---|---|

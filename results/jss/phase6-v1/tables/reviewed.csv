@@ -1,0 +1,11 @@
+Role,Method,Decided,Correct,False SAT,False VIOL,Unknown
+baseline,Naive Union,7/7,7,0,0,0
+baseline,Witness-Only Union,3/7,3,0,0,4
+baseline,ECAC,3/7,3,0,0,4
+baseline,ECAC with certificates,7/7,7,0,0,0
+baseline,ECAC with mutant outage,7/7,7,0,0,0
+mutant,Naive Union,7/7,7,0,0,0
+mutant,Witness-Only Union,4/7,4,0,0,3
+mutant,ECAC,4/7,4,0,0,3
+mutant,ECAC with certificates,7/7,7,0,0,0
+mutant,ECAC with mutant outage,4/7,4,0,0,3

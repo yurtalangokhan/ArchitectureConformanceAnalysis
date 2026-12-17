@@ -1,0 +1,1945 @@
+population,role,view,c_fs,c_fv,c_u,Naive Union,Witness-Only Union,ECAC,ECAC with certificates,minima,ecac_minus_union,certified_minus_witness,ECAC with mutant outage
+structural,mutant,Source,0,0,1,92,162,162,162,Naive Union,70,0,
+structural,mutant,Source,0,0,2,184,324,324,324,Naive Union,140,0,
+structural,mutant,Source,0,0,5,460,810,810,810,Naive Union,350,0,
+structural,mutant,Source,0,1,1,92,162,162,162,Naive Union,70,0,
+structural,mutant,Source,0,1,2,184,324,324,324,Naive Union,140,0,
+structural,mutant,Source,0,1,5,460,810,810,810,Naive Union,350,0,
+structural,mutant,Source,0,3,1,92,162,162,162,Naive Union,70,0,
+structural,mutant,Source,0,3,2,184,324,324,324,Naive Union,140,0,
+structural,mutant,Source,0,3,5,460,810,810,810,Naive Union,350,0,
+structural,mutant,Source,0,5,1,92,162,162,162,Naive Union,70,0,
+structural,mutant,Source,0,5,2,184,324,324,324,Naive Union,140,0,
+structural,mutant,Source,0,5,5,460,810,810,810,Naive Union,350,0,
+structural,mutant,Source,0,10,1,92,162,162,162,Naive Union,70,0,
+structural,mutant,Source,0,10,2,184,324,324,324,Naive Union,140,0,
+structural,mutant,Source,0,10,5,460,810,810,810,Naive Union,350,0,
+structural,mutant,Source,0,20,1,92,162,162,162,Naive Union,70,0,
+structural,mutant,Source,0,20,2,184,324,324,324,Naive Union,140,0,
+structural,mutant,Source,0,20,5,460,810,810,810,Naive Union,350,0,
+structural,mutant,Source,1,0,1,107,163,163,163,Naive Union,56,0,
+structural,mutant,Source,1,0,2,199,325,325,325,Naive Union,126,0,
+structural,mutant,Source,1,0,5,475,811,811,811,Naive Union,336,0,
+structural,mutant,Source,1,1,1,107,163,163,163,Naive Union,56,0,
+structural,mutant,Source,1,1,2,199,325,325,325,Naive Union,126,0,
+structural,mutant,Source,1,1,5,475,811,811,811,Naive Union,336,0,
+structural,mutant,Source,1,3,1,107,163,163,163,Naive Union,56,0,
+structural,mutant,Source,1,3,2,199,325,325,325,Naive Union,126,0,
+structural,mutant,Source,1,3,5,475,811,811,811,Naive Union,336,0,
+structural,mutant,Source,1,5,1,107,163,163,163,Naive Union,56,0,
+structural,mutant,Source,1,5,2,199,325,325,325,Naive Union,126,0,
+structural,mutant,Source,1,5,5,475,811,811,811,Naive Union,336,0,
+structural,mutant,Source,1,10,1,107,163,163,163,Naive Union,56,0,
+structural,mutant,Source,1,10,2,199,325,325,325,Naive Union,126,0,
+structural,mutant,Source,1,10,5,475,811,811,811,Naive Union,336,0,
+structural,mutant,Source,1,20,1,107,163,163,163,Naive Union,56,0,
+structural,mutant,Source,1,20,2,199,325,325,325,Naive Union,126,0,
+structural,mutant,Source,1,20,5,475,811,811,811,Naive Union,336,0,
+structural,mutant,Source,2,0,1,122,164,164,164,Naive Union,42,0,
+structural,mutant,Source,2,0,2,214,326,326,326,Naive Union,112,0,
+structural,mutant,Source,2,0,5,490,812,812,812,Naive Union,322,0,
+structural,mutant,Source,2,1,1,122,164,164,164,Naive Union,42,0,
+structural,mutant,Source,2,1,2,214,326,326,326,Naive Union,112,0,
+structural,mutant,Source,2,1,5,490,812,812,812,Naive Union,322,0,
+structural,mutant,Source,2,3,1,122,164,164,164,Naive Union,42,0,
+structural,mutant,Source,2,3,2,214,326,326,326,Naive Union,112,0,
+structural,mutant,Source,2,3,5,490,812,812,812,Naive Union,322,0,
+structural,mutant,Source,2,5,1,122,164,164,164,Naive Union,42,0,
+structural,mutant,Source,2,5,2,214,326,326,326,Naive Union,112,0,
+structural,mutant,Source,2,5,5,490,812,812,812,Naive Union,322,0,
+structural,mutant,Source,2,10,1,122,164,164,164,Naive Union,42,0,
+structural,mutant,Source,2,10,2,214,326,326,326,Naive Union,112,0,
+structural,mutant,Source,2,10,5,490,812,812,812,Naive Union,322,0,
+structural,mutant,Source,2,20,1,122,164,164,164,Naive Union,42,0,
+structural,mutant,Source,2,20,2,214,326,326,326,Naive Union,112,0,
+structural,mutant,Source,2,20,5,490,812,812,812,Naive Union,322,0,
+structural,mutant,Source,5,0,1,167,167,167,167,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,5,0,2,259,329,329,329,Naive Union,70,0,
+structural,mutant,Source,5,0,5,535,815,815,815,Naive Union,280,0,
+structural,mutant,Source,5,1,1,167,167,167,167,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,5,1,2,259,329,329,329,Naive Union,70,0,
+structural,mutant,Source,5,1,5,535,815,815,815,Naive Union,280,0,
+structural,mutant,Source,5,3,1,167,167,167,167,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,5,3,2,259,329,329,329,Naive Union,70,0,
+structural,mutant,Source,5,3,5,535,815,815,815,Naive Union,280,0,
+structural,mutant,Source,5,5,1,167,167,167,167,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,5,5,2,259,329,329,329,Naive Union,70,0,
+structural,mutant,Source,5,5,5,535,815,815,815,Naive Union,280,0,
+structural,mutant,Source,5,10,1,167,167,167,167,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,5,10,2,259,329,329,329,Naive Union,70,0,
+structural,mutant,Source,5,10,5,535,815,815,815,Naive Union,280,0,
+structural,mutant,Source,5,20,1,167,167,167,167,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,5,20,2,259,329,329,329,Naive Union,70,0,
+structural,mutant,Source,5,20,5,535,815,815,815,Naive Union,280,0,
+structural,mutant,Source,10,0,1,242,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,10,0,2,334,334,334,334,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,10,0,5,610,820,820,820,Naive Union,210,0,
+structural,mutant,Source,10,1,1,242,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,10,1,2,334,334,334,334,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,10,1,5,610,820,820,820,Naive Union,210,0,
+structural,mutant,Source,10,3,1,242,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,10,3,2,334,334,334,334,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,10,3,5,610,820,820,820,Naive Union,210,0,
+structural,mutant,Source,10,5,1,242,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,10,5,2,334,334,334,334,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,10,5,5,610,820,820,820,Naive Union,210,0,
+structural,mutant,Source,10,10,1,242,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,10,10,2,334,334,334,334,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,10,10,5,610,820,820,820,Naive Union,210,0,
+structural,mutant,Source,10,20,1,242,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,10,20,2,334,334,334,334,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Source,10,20,5,610,820,820,820,Naive Union,210,0,
+structural,mutant,Source,15,0,1,317,177,177,177,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,15,0,2,409,339,339,339,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,15,0,5,685,825,825,825,Naive Union,140,0,
+structural,mutant,Source,15,1,1,317,177,177,177,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,15,1,2,409,339,339,339,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,15,1,5,685,825,825,825,Naive Union,140,0,
+structural,mutant,Source,15,3,1,317,177,177,177,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,15,3,2,409,339,339,339,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,15,3,5,685,825,825,825,Naive Union,140,0,
+structural,mutant,Source,15,5,1,317,177,177,177,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,15,5,2,409,339,339,339,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,15,5,5,685,825,825,825,Naive Union,140,0,
+structural,mutant,Source,15,10,1,317,177,177,177,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,15,10,2,409,339,339,339,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,15,10,5,685,825,825,825,Naive Union,140,0,
+structural,mutant,Source,15,20,1,317,177,177,177,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,15,20,2,409,339,339,339,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,15,20,5,685,825,825,825,Naive Union,140,0,
+structural,mutant,Source,20,0,1,392,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,20,0,2,484,344,344,344,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,20,0,5,760,830,830,830,Naive Union,70,0,
+structural,mutant,Source,20,1,1,392,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,20,1,2,484,344,344,344,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,20,1,5,760,830,830,830,Naive Union,70,0,
+structural,mutant,Source,20,3,1,392,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,20,3,2,484,344,344,344,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,20,3,5,760,830,830,830,Naive Union,70,0,
+structural,mutant,Source,20,5,1,392,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,20,5,2,484,344,344,344,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,20,5,5,760,830,830,830,Naive Union,70,0,
+structural,mutant,Source,20,10,1,392,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,20,10,2,484,344,344,344,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,20,10,5,760,830,830,830,Naive Union,70,0,
+structural,mutant,Source,20,20,1,392,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,20,20,2,484,344,344,344,Witness-Only Union|ECAC|ECAC with certificates,-140,0,
+structural,mutant,Source,20,20,5,760,830,830,830,Naive Union,70,0,
+structural,mutant,Source,30,0,1,542,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,30,0,2,634,354,354,354,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Source,30,0,5,910,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,30,1,1,542,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,30,1,2,634,354,354,354,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Source,30,1,5,910,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,30,3,1,542,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,30,3,2,634,354,354,354,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Source,30,3,5,910,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,30,5,1,542,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,30,5,2,634,354,354,354,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Source,30,5,5,910,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,30,10,1,542,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,30,10,2,634,354,354,354,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Source,30,10,5,910,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,30,20,1,542,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,30,20,2,634,354,354,354,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Source,30,20,5,910,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Source,40,0,1,692,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-490,0,
+structural,mutant,Source,40,0,2,784,364,364,364,Witness-Only Union|ECAC|ECAC with certificates,-420,0,
+structural,mutant,Source,40,0,5,1060,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,40,1,1,692,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-490,0,
+structural,mutant,Source,40,1,2,784,364,364,364,Witness-Only Union|ECAC|ECAC with certificates,-420,0,
+structural,mutant,Source,40,1,5,1060,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,40,3,1,692,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-490,0,
+structural,mutant,Source,40,3,2,784,364,364,364,Witness-Only Union|ECAC|ECAC with certificates,-420,0,
+structural,mutant,Source,40,3,5,1060,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,40,5,1,692,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-490,0,
+structural,mutant,Source,40,5,2,784,364,364,364,Witness-Only Union|ECAC|ECAC with certificates,-420,0,
+structural,mutant,Source,40,5,5,1060,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,40,10,1,692,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-490,0,
+structural,mutant,Source,40,10,2,784,364,364,364,Witness-Only Union|ECAC|ECAC with certificates,-420,0,
+structural,mutant,Source,40,10,5,1060,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,40,20,1,692,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-490,0,
+structural,mutant,Source,40,20,2,784,364,364,364,Witness-Only Union|ECAC|ECAC with certificates,-420,0,
+structural,mutant,Source,40,20,5,1060,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source,50,0,1,842,212,212,212,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Source,50,0,2,934,374,374,374,Witness-Only Union|ECAC|ECAC with certificates,-560,0,
+structural,mutant,Source,50,0,5,1210,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,50,1,1,842,212,212,212,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Source,50,1,2,934,374,374,374,Witness-Only Union|ECAC|ECAC with certificates,-560,0,
+structural,mutant,Source,50,1,5,1210,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,50,3,1,842,212,212,212,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Source,50,3,2,934,374,374,374,Witness-Only Union|ECAC|ECAC with certificates,-560,0,
+structural,mutant,Source,50,3,5,1210,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,50,5,1,842,212,212,212,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Source,50,5,2,934,374,374,374,Witness-Only Union|ECAC|ECAC with certificates,-560,0,
+structural,mutant,Source,50,5,5,1210,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,50,10,1,842,212,212,212,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Source,50,10,2,934,374,374,374,Witness-Only Union|ECAC|ECAC with certificates,-560,0,
+structural,mutant,Source,50,10,5,1210,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,50,20,1,842,212,212,212,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Source,50,20,2,934,374,374,374,Witness-Only Union|ECAC|ECAC with certificates,-560,0,
+structural,mutant,Source,50,20,5,1210,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-350,0,
+structural,mutant,Source,75,0,1,1217,237,237,237,Witness-Only Union|ECAC|ECAC with certificates,-980,0,
+structural,mutant,Source,75,0,2,1309,399,399,399,Witness-Only Union|ECAC|ECAC with certificates,-910,0,
+structural,mutant,Source,75,0,5,1585,885,885,885,Witness-Only Union|ECAC|ECAC with certificates,-700,0,
+structural,mutant,Source,75,1,1,1217,237,237,237,Witness-Only Union|ECAC|ECAC with certificates,-980,0,
+structural,mutant,Source,75,1,2,1309,399,399,399,Witness-Only Union|ECAC|ECAC with certificates,-910,0,
+structural,mutant,Source,75,1,5,1585,885,885,885,Witness-Only Union|ECAC|ECAC with certificates,-700,0,
+structural,mutant,Source,75,3,1,1217,237,237,237,Witness-Only Union|ECAC|ECAC with certificates,-980,0,
+structural,mutant,Source,75,3,2,1309,399,399,399,Witness-Only Union|ECAC|ECAC with certificates,-910,0,
+structural,mutant,Source,75,3,5,1585,885,885,885,Witness-Only Union|ECAC|ECAC with certificates,-700,0,
+structural,mutant,Source,75,5,1,1217,237,237,237,Witness-Only Union|ECAC|ECAC with certificates,-980,0,
+structural,mutant,Source,75,5,2,1309,399,399,399,Witness-Only Union|ECAC|ECAC with certificates,-910,0,
+structural,mutant,Source,75,5,5,1585,885,885,885,Witness-Only Union|ECAC|ECAC with certificates,-700,0,
+structural,mutant,Source,75,10,1,1217,237,237,237,Witness-Only Union|ECAC|ECAC with certificates,-980,0,
+structural,mutant,Source,75,10,2,1309,399,399,399,Witness-Only Union|ECAC|ECAC with certificates,-910,0,
+structural,mutant,Source,75,10,5,1585,885,885,885,Witness-Only Union|ECAC|ECAC with certificates,-700,0,
+structural,mutant,Source,75,20,1,1217,237,237,237,Witness-Only Union|ECAC|ECAC with certificates,-980,0,
+structural,mutant,Source,75,20,2,1309,399,399,399,Witness-Only Union|ECAC|ECAC with certificates,-910,0,
+structural,mutant,Source,75,20,5,1585,885,885,885,Witness-Only Union|ECAC|ECAC with certificates,-700,0,
+structural,mutant,Source,100,0,1,1592,262,262,262,Witness-Only Union|ECAC|ECAC with certificates,-1330,0,
+structural,mutant,Source,100,0,2,1684,424,424,424,Witness-Only Union|ECAC|ECAC with certificates,-1260,0,
+structural,mutant,Source,100,0,5,1960,910,910,910,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Source,100,1,1,1592,262,262,262,Witness-Only Union|ECAC|ECAC with certificates,-1330,0,
+structural,mutant,Source,100,1,2,1684,424,424,424,Witness-Only Union|ECAC|ECAC with certificates,-1260,0,
+structural,mutant,Source,100,1,5,1960,910,910,910,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Source,100,3,1,1592,262,262,262,Witness-Only Union|ECAC|ECAC with certificates,-1330,0,
+structural,mutant,Source,100,3,2,1684,424,424,424,Witness-Only Union|ECAC|ECAC with certificates,-1260,0,
+structural,mutant,Source,100,3,5,1960,910,910,910,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Source,100,5,1,1592,262,262,262,Witness-Only Union|ECAC|ECAC with certificates,-1330,0,
+structural,mutant,Source,100,5,2,1684,424,424,424,Witness-Only Union|ECAC|ECAC with certificates,-1260,0,
+structural,mutant,Source,100,5,5,1960,910,910,910,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Source,100,10,1,1592,262,262,262,Witness-Only Union|ECAC|ECAC with certificates,-1330,0,
+structural,mutant,Source,100,10,2,1684,424,424,424,Witness-Only Union|ECAC|ECAC with certificates,-1260,0,
+structural,mutant,Source,100,10,5,1960,910,910,910,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Source,100,20,1,1592,262,262,262,Witness-Only Union|ECAC|ECAC with certificates,-1330,0,
+structural,mutant,Source,100,20,2,1684,424,424,424,Witness-Only Union|ECAC|ECAC with certificates,-1260,0,
+structural,mutant,Source,100,20,5,1960,910,910,910,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Deployment,0,0,1,16,150,150,150,Naive Union,134,0,
+structural,mutant,Deployment,0,0,2,32,300,300,300,Naive Union,268,0,
+structural,mutant,Deployment,0,0,5,80,750,750,750,Naive Union,670,0,
+structural,mutant,Deployment,0,1,1,21,150,150,150,Naive Union,129,0,
+structural,mutant,Deployment,0,1,2,37,300,300,300,Naive Union,263,0,
+structural,mutant,Deployment,0,1,5,85,750,750,750,Naive Union,665,0,
+structural,mutant,Deployment,0,3,1,31,150,150,150,Naive Union,119,0,
+structural,mutant,Deployment,0,3,2,47,300,300,300,Naive Union,253,0,
+structural,mutant,Deployment,0,3,5,95,750,750,750,Naive Union,655,0,
+structural,mutant,Deployment,0,5,1,41,150,150,150,Naive Union,109,0,
+structural,mutant,Deployment,0,5,2,57,300,300,300,Naive Union,243,0,
+structural,mutant,Deployment,0,5,5,105,750,750,750,Naive Union,645,0,
+structural,mutant,Deployment,0,10,1,66,150,150,150,Naive Union,84,0,
+structural,mutant,Deployment,0,10,2,82,300,300,300,Naive Union,218,0,
+structural,mutant,Deployment,0,10,5,130,750,750,750,Naive Union,620,0,
+structural,mutant,Deployment,0,20,1,116,150,150,150,Naive Union,34,0,
+structural,mutant,Deployment,0,20,2,132,300,300,300,Naive Union,168,0,
+structural,mutant,Deployment,0,20,5,180,750,750,750,Naive Union,570,0,
+structural,mutant,Deployment,1,0,1,33,150,150,150,Naive Union,117,0,
+structural,mutant,Deployment,1,0,2,49,300,300,300,Naive Union,251,0,
+structural,mutant,Deployment,1,0,5,97,750,750,750,Naive Union,653,0,
+structural,mutant,Deployment,1,1,1,38,150,150,150,Naive Union,112,0,
+structural,mutant,Deployment,1,1,2,54,300,300,300,Naive Union,246,0,
+structural,mutant,Deployment,1,1,5,102,750,750,750,Naive Union,648,0,
+structural,mutant,Deployment,1,3,1,48,150,150,150,Naive Union,102,0,
+structural,mutant,Deployment,1,3,2,64,300,300,300,Naive Union,236,0,
+structural,mutant,Deployment,1,3,5,112,750,750,750,Naive Union,638,0,
+structural,mutant,Deployment,1,5,1,58,150,150,150,Naive Union,92,0,
+structural,mutant,Deployment,1,5,2,74,300,300,300,Naive Union,226,0,
+structural,mutant,Deployment,1,5,5,122,750,750,750,Naive Union,628,0,
+structural,mutant,Deployment,1,10,1,83,150,150,150,Naive Union,67,0,
+structural,mutant,Deployment,1,10,2,99,300,300,300,Naive Union,201,0,
+structural,mutant,Deployment,1,10,5,147,750,750,750,Naive Union,603,0,
+structural,mutant,Deployment,1,20,1,133,150,150,150,Naive Union,17,0,
+structural,mutant,Deployment,1,20,2,149,300,300,300,Naive Union,151,0,
+structural,mutant,Deployment,1,20,5,197,750,750,750,Naive Union,553,0,
+structural,mutant,Deployment,2,0,1,50,150,150,150,Naive Union,100,0,
+structural,mutant,Deployment,2,0,2,66,300,300,300,Naive Union,234,0,
+structural,mutant,Deployment,2,0,5,114,750,750,750,Naive Union,636,0,
+structural,mutant,Deployment,2,1,1,55,150,150,150,Naive Union,95,0,
+structural,mutant,Deployment,2,1,2,71,300,300,300,Naive Union,229,0,
+structural,mutant,Deployment,2,1,5,119,750,750,750,Naive Union,631,0,
+structural,mutant,Deployment,2,3,1,65,150,150,150,Naive Union,85,0,
+structural,mutant,Deployment,2,3,2,81,300,300,300,Naive Union,219,0,
+structural,mutant,Deployment,2,3,5,129,750,750,750,Naive Union,621,0,
+structural,mutant,Deployment,2,5,1,75,150,150,150,Naive Union,75,0,
+structural,mutant,Deployment,2,5,2,91,300,300,300,Naive Union,209,0,
+structural,mutant,Deployment,2,5,5,139,750,750,750,Naive Union,611,0,
+structural,mutant,Deployment,2,10,1,100,150,150,150,Naive Union,50,0,
+structural,mutant,Deployment,2,10,2,116,300,300,300,Naive Union,184,0,
+structural,mutant,Deployment,2,10,5,164,750,750,750,Naive Union,586,0,
+structural,mutant,Deployment,2,20,1,150,150,150,150,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Deployment,2,20,2,166,300,300,300,Naive Union,134,0,
+structural,mutant,Deployment,2,20,5,214,750,750,750,Naive Union,536,0,
+structural,mutant,Deployment,5,0,1,101,150,150,150,Naive Union,49,0,
+structural,mutant,Deployment,5,0,2,117,300,300,300,Naive Union,183,0,
+structural,mutant,Deployment,5,0,5,165,750,750,750,Naive Union,585,0,
+structural,mutant,Deployment,5,1,1,106,150,150,150,Naive Union,44,0,
+structural,mutant,Deployment,5,1,2,122,300,300,300,Naive Union,178,0,
+structural,mutant,Deployment,5,1,5,170,750,750,750,Naive Union,580,0,
+structural,mutant,Deployment,5,3,1,116,150,150,150,Naive Union,34,0,
+structural,mutant,Deployment,5,3,2,132,300,300,300,Naive Union,168,0,
+structural,mutant,Deployment,5,3,5,180,750,750,750,Naive Union,570,0,
+structural,mutant,Deployment,5,5,1,126,150,150,150,Naive Union,24,0,
+structural,mutant,Deployment,5,5,2,142,300,300,300,Naive Union,158,0,
+structural,mutant,Deployment,5,5,5,190,750,750,750,Naive Union,560,0,
+structural,mutant,Deployment,5,10,1,151,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1,0,
+structural,mutant,Deployment,5,10,2,167,300,300,300,Naive Union,133,0,
+structural,mutant,Deployment,5,10,5,215,750,750,750,Naive Union,535,0,
+structural,mutant,Deployment,5,20,1,201,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-51,0,
+structural,mutant,Deployment,5,20,2,217,300,300,300,Naive Union,83,0,
+structural,mutant,Deployment,5,20,5,265,750,750,750,Naive Union,485,0,
+structural,mutant,Deployment,10,0,1,186,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-36,0,
+structural,mutant,Deployment,10,0,2,202,300,300,300,Naive Union,98,0,
+structural,mutant,Deployment,10,0,5,250,750,750,750,Naive Union,500,0,
+structural,mutant,Deployment,10,1,1,191,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-41,0,
+structural,mutant,Deployment,10,1,2,207,300,300,300,Naive Union,93,0,
+structural,mutant,Deployment,10,1,5,255,750,750,750,Naive Union,495,0,
+structural,mutant,Deployment,10,3,1,201,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-51,0,
+structural,mutant,Deployment,10,3,2,217,300,300,300,Naive Union,83,0,
+structural,mutant,Deployment,10,3,5,265,750,750,750,Naive Union,485,0,
+structural,mutant,Deployment,10,5,1,211,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-61,0,
+structural,mutant,Deployment,10,5,2,227,300,300,300,Naive Union,73,0,
+structural,mutant,Deployment,10,5,5,275,750,750,750,Naive Union,475,0,
+structural,mutant,Deployment,10,10,1,236,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-86,0,
+structural,mutant,Deployment,10,10,2,252,300,300,300,Naive Union,48,0,
+structural,mutant,Deployment,10,10,5,300,750,750,750,Naive Union,450,0,
+structural,mutant,Deployment,10,20,1,286,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-136,0,
+structural,mutant,Deployment,10,20,2,302,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-2,0,
+structural,mutant,Deployment,10,20,5,350,750,750,750,Naive Union,400,0,
+structural,mutant,Deployment,15,0,1,271,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-121,0,
+structural,mutant,Deployment,15,0,2,287,300,300,300,Naive Union,13,0,
+structural,mutant,Deployment,15,0,5,335,750,750,750,Naive Union,415,0,
+structural,mutant,Deployment,15,1,1,276,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-126,0,
+structural,mutant,Deployment,15,1,2,292,300,300,300,Naive Union,8,0,
+structural,mutant,Deployment,15,1,5,340,750,750,750,Naive Union,410,0,
+structural,mutant,Deployment,15,3,1,286,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-136,0,
+structural,mutant,Deployment,15,3,2,302,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-2,0,
+structural,mutant,Deployment,15,3,5,350,750,750,750,Naive Union,400,0,
+structural,mutant,Deployment,15,5,1,296,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-146,0,
+structural,mutant,Deployment,15,5,2,312,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-12,0,
+structural,mutant,Deployment,15,5,5,360,750,750,750,Naive Union,390,0,
+structural,mutant,Deployment,15,10,1,321,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-171,0,
+structural,mutant,Deployment,15,10,2,337,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-37,0,
+structural,mutant,Deployment,15,10,5,385,750,750,750,Naive Union,365,0,
+structural,mutant,Deployment,15,20,1,371,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-221,0,
+structural,mutant,Deployment,15,20,2,387,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-87,0,
+structural,mutant,Deployment,15,20,5,435,750,750,750,Naive Union,315,0,
+structural,mutant,Deployment,20,0,1,356,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-206,0,
+structural,mutant,Deployment,20,0,2,372,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-72,0,
+structural,mutant,Deployment,20,0,5,420,750,750,750,Naive Union,330,0,
+structural,mutant,Deployment,20,1,1,361,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-211,0,
+structural,mutant,Deployment,20,1,2,377,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-77,0,
+structural,mutant,Deployment,20,1,5,425,750,750,750,Naive Union,325,0,
+structural,mutant,Deployment,20,3,1,371,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-221,0,
+structural,mutant,Deployment,20,3,2,387,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-87,0,
+structural,mutant,Deployment,20,3,5,435,750,750,750,Naive Union,315,0,
+structural,mutant,Deployment,20,5,1,381,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-231,0,
+structural,mutant,Deployment,20,5,2,397,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-97,0,
+structural,mutant,Deployment,20,5,5,445,750,750,750,Naive Union,305,0,
+structural,mutant,Deployment,20,10,1,406,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-256,0,
+structural,mutant,Deployment,20,10,2,422,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-122,0,
+structural,mutant,Deployment,20,10,5,470,750,750,750,Naive Union,280,0,
+structural,mutant,Deployment,20,20,1,456,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-306,0,
+structural,mutant,Deployment,20,20,2,472,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-172,0,
+structural,mutant,Deployment,20,20,5,520,750,750,750,Naive Union,230,0,
+structural,mutant,Deployment,30,0,1,526,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-376,0,
+structural,mutant,Deployment,30,0,2,542,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-242,0,
+structural,mutant,Deployment,30,0,5,590,750,750,750,Naive Union,160,0,
+structural,mutant,Deployment,30,1,1,531,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-381,0,
+structural,mutant,Deployment,30,1,2,547,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-247,0,
+structural,mutant,Deployment,30,1,5,595,750,750,750,Naive Union,155,0,
+structural,mutant,Deployment,30,3,1,541,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-391,0,
+structural,mutant,Deployment,30,3,2,557,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-257,0,
+structural,mutant,Deployment,30,3,5,605,750,750,750,Naive Union,145,0,
+structural,mutant,Deployment,30,5,1,551,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-401,0,
+structural,mutant,Deployment,30,5,2,567,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-267,0,
+structural,mutant,Deployment,30,5,5,615,750,750,750,Naive Union,135,0,
+structural,mutant,Deployment,30,10,1,576,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-426,0,
+structural,mutant,Deployment,30,10,2,592,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-292,0,
+structural,mutant,Deployment,30,10,5,640,750,750,750,Naive Union,110,0,
+structural,mutant,Deployment,30,20,1,626,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-476,0,
+structural,mutant,Deployment,30,20,2,642,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-342,0,
+structural,mutant,Deployment,30,20,5,690,750,750,750,Naive Union,60,0,
+structural,mutant,Deployment,40,0,1,696,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-546,0,
+structural,mutant,Deployment,40,0,2,712,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-412,0,
+structural,mutant,Deployment,40,0,5,760,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-10,0,
+structural,mutant,Deployment,40,1,1,701,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-551,0,
+structural,mutant,Deployment,40,1,2,717,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-417,0,
+structural,mutant,Deployment,40,1,5,765,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-15,0,
+structural,mutant,Deployment,40,3,1,711,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-561,0,
+structural,mutant,Deployment,40,3,2,727,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-427,0,
+structural,mutant,Deployment,40,3,5,775,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-25,0,
+structural,mutant,Deployment,40,5,1,721,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-571,0,
+structural,mutant,Deployment,40,5,2,737,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-437,0,
+structural,mutant,Deployment,40,5,5,785,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-35,0,
+structural,mutant,Deployment,40,10,1,746,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-596,0,
+structural,mutant,Deployment,40,10,2,762,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-462,0,
+structural,mutant,Deployment,40,10,5,810,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-60,0,
+structural,mutant,Deployment,40,20,1,796,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-646,0,
+structural,mutant,Deployment,40,20,2,812,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-512,0,
+structural,mutant,Deployment,40,20,5,860,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-110,0,
+structural,mutant,Deployment,50,0,1,866,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-716,0,
+structural,mutant,Deployment,50,0,2,882,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-582,0,
+structural,mutant,Deployment,50,0,5,930,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-180,0,
+structural,mutant,Deployment,50,1,1,871,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-721,0,
+structural,mutant,Deployment,50,1,2,887,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-587,0,
+structural,mutant,Deployment,50,1,5,935,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-185,0,
+structural,mutant,Deployment,50,3,1,881,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-731,0,
+structural,mutant,Deployment,50,3,2,897,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-597,0,
+structural,mutant,Deployment,50,3,5,945,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-195,0,
+structural,mutant,Deployment,50,5,1,891,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-741,0,
+structural,mutant,Deployment,50,5,2,907,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-607,0,
+structural,mutant,Deployment,50,5,5,955,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-205,0,
+structural,mutant,Deployment,50,10,1,916,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-766,0,
+structural,mutant,Deployment,50,10,2,932,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-632,0,
+structural,mutant,Deployment,50,10,5,980,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-230,0,
+structural,mutant,Deployment,50,20,1,966,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-816,0,
+structural,mutant,Deployment,50,20,2,982,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-682,0,
+structural,mutant,Deployment,50,20,5,1030,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Deployment,75,0,1,1291,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1141,0,
+structural,mutant,Deployment,75,0,2,1307,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1007,0,
+structural,mutant,Deployment,75,0,5,1355,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-605,0,
+structural,mutant,Deployment,75,1,1,1296,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1146,0,
+structural,mutant,Deployment,75,1,2,1312,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1012,0,
+structural,mutant,Deployment,75,1,5,1360,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-610,0,
+structural,mutant,Deployment,75,3,1,1306,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1156,0,
+structural,mutant,Deployment,75,3,2,1322,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1022,0,
+structural,mutant,Deployment,75,3,5,1370,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-620,0,
+structural,mutant,Deployment,75,5,1,1316,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1166,0,
+structural,mutant,Deployment,75,5,2,1332,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1032,0,
+structural,mutant,Deployment,75,5,5,1380,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-630,0,
+structural,mutant,Deployment,75,10,1,1341,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1191,0,
+structural,mutant,Deployment,75,10,2,1357,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1057,0,
+structural,mutant,Deployment,75,10,5,1405,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-655,0,
+structural,mutant,Deployment,75,20,1,1391,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1241,0,
+structural,mutant,Deployment,75,20,2,1407,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1107,0,
+structural,mutant,Deployment,75,20,5,1455,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-705,0,
+structural,mutant,Deployment,100,0,1,1716,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1566,0,
+structural,mutant,Deployment,100,0,2,1732,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1432,0,
+structural,mutant,Deployment,100,0,5,1780,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-1030,0,
+structural,mutant,Deployment,100,1,1,1721,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1571,0,
+structural,mutant,Deployment,100,1,2,1737,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1437,0,
+structural,mutant,Deployment,100,1,5,1785,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-1035,0,
+structural,mutant,Deployment,100,3,1,1731,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1581,0,
+structural,mutant,Deployment,100,3,2,1747,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1447,0,
+structural,mutant,Deployment,100,3,5,1795,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-1045,0,
+structural,mutant,Deployment,100,5,1,1741,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1591,0,
+structural,mutant,Deployment,100,5,2,1757,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1457,0,
+structural,mutant,Deployment,100,5,5,1805,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-1055,0,
+structural,mutant,Deployment,100,10,1,1766,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1616,0,
+structural,mutant,Deployment,100,10,2,1782,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1482,0,
+structural,mutant,Deployment,100,10,5,1830,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-1080,0,
+structural,mutant,Deployment,100,20,1,1816,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-1666,0,
+structural,mutant,Deployment,100,20,2,1832,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-1532,0,
+structural,mutant,Deployment,100,20,5,1880,750,750,750,Witness-Only Union|ECAC|ECAC with certificates,-1130,0,
+structural,mutant,Runtime,0,0,1,66,160,160,160,Naive Union,94,0,
+structural,mutant,Runtime,0,0,2,132,320,320,320,Naive Union,188,0,
+structural,mutant,Runtime,0,0,5,330,800,800,800,Naive Union,470,0,
+structural,mutant,Runtime,0,1,1,75,162,162,162,Naive Union,87,0,
+structural,mutant,Runtime,0,1,2,141,322,322,322,Naive Union,181,0,
+structural,mutant,Runtime,0,1,5,339,802,802,802,Naive Union,463,0,
+structural,mutant,Runtime,0,3,1,93,166,166,166,Naive Union,73,0,
+structural,mutant,Runtime,0,3,2,159,326,326,326,Naive Union,167,0,
+structural,mutant,Runtime,0,3,5,357,806,806,806,Naive Union,449,0,
+structural,mutant,Runtime,0,5,1,111,170,170,170,Naive Union,59,0,
+structural,mutant,Runtime,0,5,2,177,330,330,330,Naive Union,153,0,
+structural,mutant,Runtime,0,5,5,375,810,810,810,Naive Union,435,0,
+structural,mutant,Runtime,0,10,1,156,180,180,180,Naive Union,24,0,
+structural,mutant,Runtime,0,10,2,222,340,340,340,Naive Union,118,0,
+structural,mutant,Runtime,0,10,5,420,820,820,820,Naive Union,400,0,
+structural,mutant,Runtime,0,20,1,246,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-46,0,
+structural,mutant,Runtime,0,20,2,312,360,360,360,Naive Union,48,0,
+structural,mutant,Runtime,0,20,5,510,840,840,840,Naive Union,330,0,
+structural,mutant,Runtime,1,0,1,78,160,160,160,Naive Union,82,0,
+structural,mutant,Runtime,1,0,2,144,320,320,320,Naive Union,176,0,
+structural,mutant,Runtime,1,0,5,342,800,800,800,Naive Union,458,0,
+structural,mutant,Runtime,1,1,1,87,162,162,162,Naive Union,75,0,
+structural,mutant,Runtime,1,1,2,153,322,322,322,Naive Union,169,0,
+structural,mutant,Runtime,1,1,5,351,802,802,802,Naive Union,451,0,
+structural,mutant,Runtime,1,3,1,105,166,166,166,Naive Union,61,0,
+structural,mutant,Runtime,1,3,2,171,326,326,326,Naive Union,155,0,
+structural,mutant,Runtime,1,3,5,369,806,806,806,Naive Union,437,0,
+structural,mutant,Runtime,1,5,1,123,170,170,170,Naive Union,47,0,
+structural,mutant,Runtime,1,5,2,189,330,330,330,Naive Union,141,0,
+structural,mutant,Runtime,1,5,5,387,810,810,810,Naive Union,423,0,
+structural,mutant,Runtime,1,10,1,168,180,180,180,Naive Union,12,0,
+structural,mutant,Runtime,1,10,2,234,340,340,340,Naive Union,106,0,
+structural,mutant,Runtime,1,10,5,432,820,820,820,Naive Union,388,0,
+structural,mutant,Runtime,1,20,1,258,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-58,0,
+structural,mutant,Runtime,1,20,2,324,360,360,360,Naive Union,36,0,
+structural,mutant,Runtime,1,20,5,522,840,840,840,Naive Union,318,0,
+structural,mutant,Runtime,2,0,1,90,160,160,160,Naive Union,70,0,
+structural,mutant,Runtime,2,0,2,156,320,320,320,Naive Union,164,0,
+structural,mutant,Runtime,2,0,5,354,800,800,800,Naive Union,446,0,
+structural,mutant,Runtime,2,1,1,99,162,162,162,Naive Union,63,0,
+structural,mutant,Runtime,2,1,2,165,322,322,322,Naive Union,157,0,
+structural,mutant,Runtime,2,1,5,363,802,802,802,Naive Union,439,0,
+structural,mutant,Runtime,2,3,1,117,166,166,166,Naive Union,49,0,
+structural,mutant,Runtime,2,3,2,183,326,326,326,Naive Union,143,0,
+structural,mutant,Runtime,2,3,5,381,806,806,806,Naive Union,425,0,
+structural,mutant,Runtime,2,5,1,135,170,170,170,Naive Union,35,0,
+structural,mutant,Runtime,2,5,2,201,330,330,330,Naive Union,129,0,
+structural,mutant,Runtime,2,5,5,399,810,810,810,Naive Union,411,0,
+structural,mutant,Runtime,2,10,1,180,180,180,180,Naive Union|Witness-Only Union|ECAC|ECAC with certificates,0,0,
+structural,mutant,Runtime,2,10,2,246,340,340,340,Naive Union,94,0,
+structural,mutant,Runtime,2,10,5,444,820,820,820,Naive Union,376,0,
+structural,mutant,Runtime,2,20,1,270,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Runtime,2,20,2,336,360,360,360,Naive Union,24,0,
+structural,mutant,Runtime,2,20,5,534,840,840,840,Naive Union,306,0,
+structural,mutant,Runtime,5,0,1,126,160,160,160,Naive Union,34,0,
+structural,mutant,Runtime,5,0,2,192,320,320,320,Naive Union,128,0,
+structural,mutant,Runtime,5,0,5,390,800,800,800,Naive Union,410,0,
+structural,mutant,Runtime,5,1,1,135,162,162,162,Naive Union,27,0,
+structural,mutant,Runtime,5,1,2,201,322,322,322,Naive Union,121,0,
+structural,mutant,Runtime,5,1,5,399,802,802,802,Naive Union,403,0,
+structural,mutant,Runtime,5,3,1,153,166,166,166,Naive Union,13,0,
+structural,mutant,Runtime,5,3,2,219,326,326,326,Naive Union,107,0,
+structural,mutant,Runtime,5,3,5,417,806,806,806,Naive Union,389,0,
+structural,mutant,Runtime,5,5,1,171,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-1,0,
+structural,mutant,Runtime,5,5,2,237,330,330,330,Naive Union,93,0,
+structural,mutant,Runtime,5,5,5,435,810,810,810,Naive Union,375,0,
+structural,mutant,Runtime,5,10,1,216,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-36,0,
+structural,mutant,Runtime,5,10,2,282,340,340,340,Naive Union,58,0,
+structural,mutant,Runtime,5,10,5,480,820,820,820,Naive Union,340,0,
+structural,mutant,Runtime,5,20,1,306,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-106,0,
+structural,mutant,Runtime,5,20,2,372,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-12,0,
+structural,mutant,Runtime,5,20,5,570,840,840,840,Naive Union,270,0,
+structural,mutant,Runtime,10,0,1,186,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-26,0,
+structural,mutant,Runtime,10,0,2,252,320,320,320,Naive Union,68,0,
+structural,mutant,Runtime,10,0,5,450,800,800,800,Naive Union,350,0,
+structural,mutant,Runtime,10,1,1,195,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-33,0,
+structural,mutant,Runtime,10,1,2,261,322,322,322,Naive Union,61,0,
+structural,mutant,Runtime,10,1,5,459,802,802,802,Naive Union,343,0,
+structural,mutant,Runtime,10,3,1,213,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-47,0,
+structural,mutant,Runtime,10,3,2,279,326,326,326,Naive Union,47,0,
+structural,mutant,Runtime,10,3,5,477,806,806,806,Naive Union,329,0,
+structural,mutant,Runtime,10,5,1,231,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-61,0,
+structural,mutant,Runtime,10,5,2,297,330,330,330,Naive Union,33,0,
+structural,mutant,Runtime,10,5,5,495,810,810,810,Naive Union,315,0,
+structural,mutant,Runtime,10,10,1,276,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-96,0,
+structural,mutant,Runtime,10,10,2,342,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-2,0,
+structural,mutant,Runtime,10,10,5,540,820,820,820,Naive Union,280,0,
+structural,mutant,Runtime,10,20,1,366,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-166,0,
+structural,mutant,Runtime,10,20,2,432,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-72,0,
+structural,mutant,Runtime,10,20,5,630,840,840,840,Naive Union,210,0,
+structural,mutant,Runtime,15,0,1,246,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-86,0,
+structural,mutant,Runtime,15,0,2,312,320,320,320,Naive Union,8,0,
+structural,mutant,Runtime,15,0,5,510,800,800,800,Naive Union,290,0,
+structural,mutant,Runtime,15,1,1,255,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-93,0,
+structural,mutant,Runtime,15,1,2,321,322,322,322,Naive Union,1,0,
+structural,mutant,Runtime,15,1,5,519,802,802,802,Naive Union,283,0,
+structural,mutant,Runtime,15,3,1,273,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-107,0,
+structural,mutant,Runtime,15,3,2,339,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-13,0,
+structural,mutant,Runtime,15,3,5,537,806,806,806,Naive Union,269,0,
+structural,mutant,Runtime,15,5,1,291,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-121,0,
+structural,mutant,Runtime,15,5,2,357,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-27,0,
+structural,mutant,Runtime,15,5,5,555,810,810,810,Naive Union,255,0,
+structural,mutant,Runtime,15,10,1,336,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-156,0,
+structural,mutant,Runtime,15,10,2,402,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-62,0,
+structural,mutant,Runtime,15,10,5,600,820,820,820,Naive Union,220,0,
+structural,mutant,Runtime,15,20,1,426,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-226,0,
+structural,mutant,Runtime,15,20,2,492,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-132,0,
+structural,mutant,Runtime,15,20,5,690,840,840,840,Naive Union,150,0,
+structural,mutant,Runtime,20,0,1,306,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-146,0,
+structural,mutant,Runtime,20,0,2,372,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-52,0,
+structural,mutant,Runtime,20,0,5,570,800,800,800,Naive Union,230,0,
+structural,mutant,Runtime,20,1,1,315,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-153,0,
+structural,mutant,Runtime,20,1,2,381,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-59,0,
+structural,mutant,Runtime,20,1,5,579,802,802,802,Naive Union,223,0,
+structural,mutant,Runtime,20,3,1,333,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-167,0,
+structural,mutant,Runtime,20,3,2,399,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-73,0,
+structural,mutant,Runtime,20,3,5,597,806,806,806,Naive Union,209,0,
+structural,mutant,Runtime,20,5,1,351,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-181,0,
+structural,mutant,Runtime,20,5,2,417,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-87,0,
+structural,mutant,Runtime,20,5,5,615,810,810,810,Naive Union,195,0,
+structural,mutant,Runtime,20,10,1,396,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-216,0,
+structural,mutant,Runtime,20,10,2,462,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-122,0,
+structural,mutant,Runtime,20,10,5,660,820,820,820,Naive Union,160,0,
+structural,mutant,Runtime,20,20,1,486,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-286,0,
+structural,mutant,Runtime,20,20,2,552,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-192,0,
+structural,mutant,Runtime,20,20,5,750,840,840,840,Naive Union,90,0,
+structural,mutant,Runtime,30,0,1,426,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-266,0,
+structural,mutant,Runtime,30,0,2,492,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-172,0,
+structural,mutant,Runtime,30,0,5,690,800,800,800,Naive Union,110,0,
+structural,mutant,Runtime,30,1,1,435,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-273,0,
+structural,mutant,Runtime,30,1,2,501,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-179,0,
+structural,mutant,Runtime,30,1,5,699,802,802,802,Naive Union,103,0,
+structural,mutant,Runtime,30,3,1,453,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-287,0,
+structural,mutant,Runtime,30,3,2,519,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-193,0,
+structural,mutant,Runtime,30,3,5,717,806,806,806,Naive Union,89,0,
+structural,mutant,Runtime,30,5,1,471,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-301,0,
+structural,mutant,Runtime,30,5,2,537,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-207,0,
+structural,mutant,Runtime,30,5,5,735,810,810,810,Naive Union,75,0,
+structural,mutant,Runtime,30,10,1,516,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-336,0,
+structural,mutant,Runtime,30,10,2,582,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-242,0,
+structural,mutant,Runtime,30,10,5,780,820,820,820,Naive Union,40,0,
+structural,mutant,Runtime,30,20,1,606,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-406,0,
+structural,mutant,Runtime,30,20,2,672,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-312,0,
+structural,mutant,Runtime,30,20,5,870,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-30,0,
+structural,mutant,Runtime,40,0,1,546,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-386,0,
+structural,mutant,Runtime,40,0,2,612,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-292,0,
+structural,mutant,Runtime,40,0,5,810,800,800,800,Witness-Only Union|ECAC|ECAC with certificates,-10,0,
+structural,mutant,Runtime,40,1,1,555,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-393,0,
+structural,mutant,Runtime,40,1,2,621,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-299,0,
+structural,mutant,Runtime,40,1,5,819,802,802,802,Witness-Only Union|ECAC|ECAC with certificates,-17,0,
+structural,mutant,Runtime,40,3,1,573,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-407,0,
+structural,mutant,Runtime,40,3,2,639,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-313,0,
+structural,mutant,Runtime,40,3,5,837,806,806,806,Witness-Only Union|ECAC|ECAC with certificates,-31,0,
+structural,mutant,Runtime,40,5,1,591,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-421,0,
+structural,mutant,Runtime,40,5,2,657,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-327,0,
+structural,mutant,Runtime,40,5,5,855,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-45,0,
+structural,mutant,Runtime,40,10,1,636,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-456,0,
+structural,mutant,Runtime,40,10,2,702,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-362,0,
+structural,mutant,Runtime,40,10,5,900,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-80,0,
+structural,mutant,Runtime,40,20,1,726,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-526,0,
+structural,mutant,Runtime,40,20,2,792,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-432,0,
+structural,mutant,Runtime,40,20,5,990,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-150,0,
+structural,mutant,Runtime,50,0,1,666,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-506,0,
+structural,mutant,Runtime,50,0,2,732,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-412,0,
+structural,mutant,Runtime,50,0,5,930,800,800,800,Witness-Only Union|ECAC|ECAC with certificates,-130,0,
+structural,mutant,Runtime,50,1,1,675,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-513,0,
+structural,mutant,Runtime,50,1,2,741,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-419,0,
+structural,mutant,Runtime,50,1,5,939,802,802,802,Witness-Only Union|ECAC|ECAC with certificates,-137,0,
+structural,mutant,Runtime,50,3,1,693,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-527,0,
+structural,mutant,Runtime,50,3,2,759,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-433,0,
+structural,mutant,Runtime,50,3,5,957,806,806,806,Witness-Only Union|ECAC|ECAC with certificates,-151,0,
+structural,mutant,Runtime,50,5,1,711,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-541,0,
+structural,mutant,Runtime,50,5,2,777,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-447,0,
+structural,mutant,Runtime,50,5,5,975,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-165,0,
+structural,mutant,Runtime,50,10,1,756,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-576,0,
+structural,mutant,Runtime,50,10,2,822,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-482,0,
+structural,mutant,Runtime,50,10,5,1020,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-200,0,
+structural,mutant,Runtime,50,20,1,846,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-646,0,
+structural,mutant,Runtime,50,20,2,912,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-552,0,
+structural,mutant,Runtime,50,20,5,1110,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-270,0,
+structural,mutant,Runtime,75,0,1,966,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-806,0,
+structural,mutant,Runtime,75,0,2,1032,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-712,0,
+structural,mutant,Runtime,75,0,5,1230,800,800,800,Witness-Only Union|ECAC|ECAC with certificates,-430,0,
+structural,mutant,Runtime,75,1,1,975,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-813,0,
+structural,mutant,Runtime,75,1,2,1041,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-719,0,
+structural,mutant,Runtime,75,1,5,1239,802,802,802,Witness-Only Union|ECAC|ECAC with certificates,-437,0,
+structural,mutant,Runtime,75,3,1,993,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-827,0,
+structural,mutant,Runtime,75,3,2,1059,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-733,0,
+structural,mutant,Runtime,75,3,5,1257,806,806,806,Witness-Only Union|ECAC|ECAC with certificates,-451,0,
+structural,mutant,Runtime,75,5,1,1011,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-841,0,
+structural,mutant,Runtime,75,5,2,1077,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-747,0,
+structural,mutant,Runtime,75,5,5,1275,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-465,0,
+structural,mutant,Runtime,75,10,1,1056,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-876,0,
+structural,mutant,Runtime,75,10,2,1122,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-782,0,
+structural,mutant,Runtime,75,10,5,1320,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-500,0,
+structural,mutant,Runtime,75,20,1,1146,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-946,0,
+structural,mutant,Runtime,75,20,2,1212,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-852,0,
+structural,mutant,Runtime,75,20,5,1410,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-570,0,
+structural,mutant,Runtime,100,0,1,1266,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-1106,0,
+structural,mutant,Runtime,100,0,2,1332,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-1012,0,
+structural,mutant,Runtime,100,0,5,1530,800,800,800,Witness-Only Union|ECAC|ECAC with certificates,-730,0,
+structural,mutant,Runtime,100,1,1,1275,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-1113,0,
+structural,mutant,Runtime,100,1,2,1341,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-1019,0,
+structural,mutant,Runtime,100,1,5,1539,802,802,802,Witness-Only Union|ECAC|ECAC with certificates,-737,0,
+structural,mutant,Runtime,100,3,1,1293,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-1127,0,
+structural,mutant,Runtime,100,3,2,1359,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-1033,0,
+structural,mutant,Runtime,100,3,5,1557,806,806,806,Witness-Only Union|ECAC|ECAC with certificates,-751,0,
+structural,mutant,Runtime,100,5,1,1311,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-1141,0,
+structural,mutant,Runtime,100,5,2,1377,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-1047,0,
+structural,mutant,Runtime,100,5,5,1575,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-765,0,
+structural,mutant,Runtime,100,10,1,1356,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-1176,0,
+structural,mutant,Runtime,100,10,2,1422,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-1082,0,
+structural,mutant,Runtime,100,10,5,1620,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-800,0,
+structural,mutant,Runtime,100,20,1,1446,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-1246,0,
+structural,mutant,Runtime,100,20,2,1512,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-1152,0,
+structural,mutant,Runtime,100,20,5,1710,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-870,0,
+structural,mutant,Source+Deployment,0,0,1,16,149,149,149,Naive Union,133,0,
+structural,mutant,Source+Deployment,0,0,2,32,298,298,298,Naive Union,266,0,
+structural,mutant,Source+Deployment,0,0,5,80,745,745,745,Naive Union,665,0,
+structural,mutant,Source+Deployment,0,1,1,21,149,149,149,Naive Union,128,0,
+structural,mutant,Source+Deployment,0,1,2,37,298,298,298,Naive Union,261,0,
+structural,mutant,Source+Deployment,0,1,5,85,745,745,745,Naive Union,660,0,
+structural,mutant,Source+Deployment,0,3,1,31,149,149,149,Naive Union,118,0,
+structural,mutant,Source+Deployment,0,3,2,47,298,298,298,Naive Union,251,0,
+structural,mutant,Source+Deployment,0,3,5,95,745,745,745,Naive Union,650,0,
+structural,mutant,Source+Deployment,0,5,1,41,149,149,149,Naive Union,108,0,
+structural,mutant,Source+Deployment,0,5,2,57,298,298,298,Naive Union,241,0,
+structural,mutant,Source+Deployment,0,5,5,105,745,745,745,Naive Union,640,0,
+structural,mutant,Source+Deployment,0,10,1,66,149,149,149,Naive Union,83,0,
+structural,mutant,Source+Deployment,0,10,2,82,298,298,298,Naive Union,216,0,
+structural,mutant,Source+Deployment,0,10,5,130,745,745,745,Naive Union,615,0,
+structural,mutant,Source+Deployment,0,20,1,116,149,149,149,Naive Union,33,0,
+structural,mutant,Source+Deployment,0,20,2,132,298,298,298,Naive Union,166,0,
+structural,mutant,Source+Deployment,0,20,5,180,745,745,745,Naive Union,565,0,
+structural,mutant,Source+Deployment,1,0,1,34,150,150,150,Naive Union,116,0,
+structural,mutant,Source+Deployment,1,0,2,50,299,299,299,Naive Union,249,0,
+structural,mutant,Source+Deployment,1,0,5,98,746,746,746,Naive Union,648,0,
+structural,mutant,Source+Deployment,1,1,1,39,150,150,150,Naive Union,111,0,
+structural,mutant,Source+Deployment,1,1,2,55,299,299,299,Naive Union,244,0,
+structural,mutant,Source+Deployment,1,1,5,103,746,746,746,Naive Union,643,0,
+structural,mutant,Source+Deployment,1,3,1,49,150,150,150,Naive Union,101,0,
+structural,mutant,Source+Deployment,1,3,2,65,299,299,299,Naive Union,234,0,
+structural,mutant,Source+Deployment,1,3,5,113,746,746,746,Naive Union,633,0,
+structural,mutant,Source+Deployment,1,5,1,59,150,150,150,Naive Union,91,0,
+structural,mutant,Source+Deployment,1,5,2,75,299,299,299,Naive Union,224,0,
+structural,mutant,Source+Deployment,1,5,5,123,746,746,746,Naive Union,623,0,
+structural,mutant,Source+Deployment,1,10,1,84,150,150,150,Naive Union,66,0,
+structural,mutant,Source+Deployment,1,10,2,100,299,299,299,Naive Union,199,0,
+structural,mutant,Source+Deployment,1,10,5,148,746,746,746,Naive Union,598,0,
+structural,mutant,Source+Deployment,1,20,1,134,150,150,150,Naive Union,16,0,
+structural,mutant,Source+Deployment,1,20,2,150,299,299,299,Naive Union,149,0,
+structural,mutant,Source+Deployment,1,20,5,198,746,746,746,Naive Union,548,0,
+structural,mutant,Source+Deployment,2,0,1,52,151,151,151,Naive Union,99,0,
+structural,mutant,Source+Deployment,2,0,2,68,300,300,300,Naive Union,232,0,
+structural,mutant,Source+Deployment,2,0,5,116,747,747,747,Naive Union,631,0,
+structural,mutant,Source+Deployment,2,1,1,57,151,151,151,Naive Union,94,0,
+structural,mutant,Source+Deployment,2,1,2,73,300,300,300,Naive Union,227,0,
+structural,mutant,Source+Deployment,2,1,5,121,747,747,747,Naive Union,626,0,
+structural,mutant,Source+Deployment,2,3,1,67,151,151,151,Naive Union,84,0,
+structural,mutant,Source+Deployment,2,3,2,83,300,300,300,Naive Union,217,0,
+structural,mutant,Source+Deployment,2,3,5,131,747,747,747,Naive Union,616,0,
+structural,mutant,Source+Deployment,2,5,1,77,151,151,151,Naive Union,74,0,
+structural,mutant,Source+Deployment,2,5,2,93,300,300,300,Naive Union,207,0,
+structural,mutant,Source+Deployment,2,5,5,141,747,747,747,Naive Union,606,0,
+structural,mutant,Source+Deployment,2,10,1,102,151,151,151,Naive Union,49,0,
+structural,mutant,Source+Deployment,2,10,2,118,300,300,300,Naive Union,182,0,
+structural,mutant,Source+Deployment,2,10,5,166,747,747,747,Naive Union,581,0,
+structural,mutant,Source+Deployment,2,20,1,152,151,151,151,Witness-Only Union|ECAC|ECAC with certificates,-1,0,
+structural,mutant,Source+Deployment,2,20,2,168,300,300,300,Naive Union,132,0,
+structural,mutant,Source+Deployment,2,20,5,216,747,747,747,Naive Union,531,0,
+structural,mutant,Source+Deployment,5,0,1,106,154,154,154,Naive Union,48,0,
+structural,mutant,Source+Deployment,5,0,2,122,303,303,303,Naive Union,181,0,
+structural,mutant,Source+Deployment,5,0,5,170,750,750,750,Naive Union,580,0,
+structural,mutant,Source+Deployment,5,1,1,111,154,154,154,Naive Union,43,0,
+structural,mutant,Source+Deployment,5,1,2,127,303,303,303,Naive Union,176,0,
+structural,mutant,Source+Deployment,5,1,5,175,750,750,750,Naive Union,575,0,
+structural,mutant,Source+Deployment,5,3,1,121,154,154,154,Naive Union,33,0,
+structural,mutant,Source+Deployment,5,3,2,137,303,303,303,Naive Union,166,0,
+structural,mutant,Source+Deployment,5,3,5,185,750,750,750,Naive Union,565,0,
+structural,mutant,Source+Deployment,5,5,1,131,154,154,154,Naive Union,23,0,
+structural,mutant,Source+Deployment,5,5,2,147,303,303,303,Naive Union,156,0,
+structural,mutant,Source+Deployment,5,5,5,195,750,750,750,Naive Union,555,0,
+structural,mutant,Source+Deployment,5,10,1,156,154,154,154,Witness-Only Union|ECAC|ECAC with certificates,-2,0,
+structural,mutant,Source+Deployment,5,10,2,172,303,303,303,Naive Union,131,0,
+structural,mutant,Source+Deployment,5,10,5,220,750,750,750,Naive Union,530,0,
+structural,mutant,Source+Deployment,5,20,1,206,154,154,154,Witness-Only Union|ECAC|ECAC with certificates,-52,0,
+structural,mutant,Source+Deployment,5,20,2,222,303,303,303,Naive Union,81,0,
+structural,mutant,Source+Deployment,5,20,5,270,750,750,750,Naive Union,480,0,
+structural,mutant,Source+Deployment,10,0,1,196,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-37,0,
+structural,mutant,Source+Deployment,10,0,2,212,308,308,308,Naive Union,96,0,
+structural,mutant,Source+Deployment,10,0,5,260,755,755,755,Naive Union,495,0,
+structural,mutant,Source+Deployment,10,1,1,201,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-42,0,
+structural,mutant,Source+Deployment,10,1,2,217,308,308,308,Naive Union,91,0,
+structural,mutant,Source+Deployment,10,1,5,265,755,755,755,Naive Union,490,0,
+structural,mutant,Source+Deployment,10,3,1,211,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-52,0,
+structural,mutant,Source+Deployment,10,3,2,227,308,308,308,Naive Union,81,0,
+structural,mutant,Source+Deployment,10,3,5,275,755,755,755,Naive Union,480,0,
+structural,mutant,Source+Deployment,10,5,1,221,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-62,0,
+structural,mutant,Source+Deployment,10,5,2,237,308,308,308,Naive Union,71,0,
+structural,mutant,Source+Deployment,10,5,5,285,755,755,755,Naive Union,470,0,
+structural,mutant,Source+Deployment,10,10,1,246,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-87,0,
+structural,mutant,Source+Deployment,10,10,2,262,308,308,308,Naive Union,46,0,
+structural,mutant,Source+Deployment,10,10,5,310,755,755,755,Naive Union,445,0,
+structural,mutant,Source+Deployment,10,20,1,296,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-137,0,
+structural,mutant,Source+Deployment,10,20,2,312,308,308,308,Witness-Only Union|ECAC|ECAC with certificates,-4,0,
+structural,mutant,Source+Deployment,10,20,5,360,755,755,755,Naive Union,395,0,
+structural,mutant,Source+Deployment,15,0,1,286,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-122,0,
+structural,mutant,Source+Deployment,15,0,2,302,313,313,313,Naive Union,11,0,
+structural,mutant,Source+Deployment,15,0,5,350,760,760,760,Naive Union,410,0,
+structural,mutant,Source+Deployment,15,1,1,291,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-127,0,
+structural,mutant,Source+Deployment,15,1,2,307,313,313,313,Naive Union,6,0,
+structural,mutant,Source+Deployment,15,1,5,355,760,760,760,Naive Union,405,0,
+structural,mutant,Source+Deployment,15,3,1,301,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-137,0,
+structural,mutant,Source+Deployment,15,3,2,317,313,313,313,Witness-Only Union|ECAC|ECAC with certificates,-4,0,
+structural,mutant,Source+Deployment,15,3,5,365,760,760,760,Naive Union,395,0,
+structural,mutant,Source+Deployment,15,5,1,311,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-147,0,
+structural,mutant,Source+Deployment,15,5,2,327,313,313,313,Witness-Only Union|ECAC|ECAC with certificates,-14,0,
+structural,mutant,Source+Deployment,15,5,5,375,760,760,760,Naive Union,385,0,
+structural,mutant,Source+Deployment,15,10,1,336,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-172,0,
+structural,mutant,Source+Deployment,15,10,2,352,313,313,313,Witness-Only Union|ECAC|ECAC with certificates,-39,0,
+structural,mutant,Source+Deployment,15,10,5,400,760,760,760,Naive Union,360,0,
+structural,mutant,Source+Deployment,15,20,1,386,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-222,0,
+structural,mutant,Source+Deployment,15,20,2,402,313,313,313,Witness-Only Union|ECAC|ECAC with certificates,-89,0,
+structural,mutant,Source+Deployment,15,20,5,450,760,760,760,Naive Union,310,0,
+structural,mutant,Source+Deployment,20,0,1,376,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-207,0,
+structural,mutant,Source+Deployment,20,0,2,392,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-74,0,
+structural,mutant,Source+Deployment,20,0,5,440,765,765,765,Naive Union,325,0,
+structural,mutant,Source+Deployment,20,1,1,381,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-212,0,
+structural,mutant,Source+Deployment,20,1,2,397,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-79,0,
+structural,mutant,Source+Deployment,20,1,5,445,765,765,765,Naive Union,320,0,
+structural,mutant,Source+Deployment,20,3,1,391,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-222,0,
+structural,mutant,Source+Deployment,20,3,2,407,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-89,0,
+structural,mutant,Source+Deployment,20,3,5,455,765,765,765,Naive Union,310,0,
+structural,mutant,Source+Deployment,20,5,1,401,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-232,0,
+structural,mutant,Source+Deployment,20,5,2,417,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-99,0,
+structural,mutant,Source+Deployment,20,5,5,465,765,765,765,Naive Union,300,0,
+structural,mutant,Source+Deployment,20,10,1,426,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-257,0,
+structural,mutant,Source+Deployment,20,10,2,442,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-124,0,
+structural,mutant,Source+Deployment,20,10,5,490,765,765,765,Naive Union,275,0,
+structural,mutant,Source+Deployment,20,20,1,476,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-307,0,
+structural,mutant,Source+Deployment,20,20,2,492,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-174,0,
+structural,mutant,Source+Deployment,20,20,5,540,765,765,765,Naive Union,225,0,
+structural,mutant,Source+Deployment,30,0,1,556,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-377,0,
+structural,mutant,Source+Deployment,30,0,2,572,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-244,0,
+structural,mutant,Source+Deployment,30,0,5,620,775,775,775,Naive Union,155,0,
+structural,mutant,Source+Deployment,30,1,1,561,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-382,0,
+structural,mutant,Source+Deployment,30,1,2,577,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-249,0,
+structural,mutant,Source+Deployment,30,1,5,625,775,775,775,Naive Union,150,0,
+structural,mutant,Source+Deployment,30,3,1,571,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-392,0,
+structural,mutant,Source+Deployment,30,3,2,587,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-259,0,
+structural,mutant,Source+Deployment,30,3,5,635,775,775,775,Naive Union,140,0,
+structural,mutant,Source+Deployment,30,5,1,581,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-402,0,
+structural,mutant,Source+Deployment,30,5,2,597,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-269,0,
+structural,mutant,Source+Deployment,30,5,5,645,775,775,775,Naive Union,130,0,
+structural,mutant,Source+Deployment,30,10,1,606,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-427,0,
+structural,mutant,Source+Deployment,30,10,2,622,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-294,0,
+structural,mutant,Source+Deployment,30,10,5,670,775,775,775,Naive Union,105,0,
+structural,mutant,Source+Deployment,30,20,1,656,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-477,0,
+structural,mutant,Source+Deployment,30,20,2,672,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-344,0,
+structural,mutant,Source+Deployment,30,20,5,720,775,775,775,Naive Union,55,0,
+structural,mutant,Source+Deployment,40,0,1,736,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-547,0,
+structural,mutant,Source+Deployment,40,0,2,752,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-414,0,
+structural,mutant,Source+Deployment,40,0,5,800,785,785,785,Witness-Only Union|ECAC|ECAC with certificates,-15,0,
+structural,mutant,Source+Deployment,40,1,1,741,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-552,0,
+structural,mutant,Source+Deployment,40,1,2,757,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-419,0,
+structural,mutant,Source+Deployment,40,1,5,805,785,785,785,Witness-Only Union|ECAC|ECAC with certificates,-20,0,
+structural,mutant,Source+Deployment,40,3,1,751,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-562,0,
+structural,mutant,Source+Deployment,40,3,2,767,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-429,0,
+structural,mutant,Source+Deployment,40,3,5,815,785,785,785,Witness-Only Union|ECAC|ECAC with certificates,-30,0,
+structural,mutant,Source+Deployment,40,5,1,761,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-572,0,
+structural,mutant,Source+Deployment,40,5,2,777,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-439,0,
+structural,mutant,Source+Deployment,40,5,5,825,785,785,785,Witness-Only Union|ECAC|ECAC with certificates,-40,0,
+structural,mutant,Source+Deployment,40,10,1,786,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-597,0,
+structural,mutant,Source+Deployment,40,10,2,802,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-464,0,
+structural,mutant,Source+Deployment,40,10,5,850,785,785,785,Witness-Only Union|ECAC|ECAC with certificates,-65,0,
+structural,mutant,Source+Deployment,40,20,1,836,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-647,0,
+structural,mutant,Source+Deployment,40,20,2,852,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-514,0,
+structural,mutant,Source+Deployment,40,20,5,900,785,785,785,Witness-Only Union|ECAC|ECAC with certificates,-115,0,
+structural,mutant,Source+Deployment,50,0,1,916,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-717,0,
+structural,mutant,Source+Deployment,50,0,2,932,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-584,0,
+structural,mutant,Source+Deployment,50,0,5,980,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-185,0,
+structural,mutant,Source+Deployment,50,1,1,921,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-722,0,
+structural,mutant,Source+Deployment,50,1,2,937,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-589,0,
+structural,mutant,Source+Deployment,50,1,5,985,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-190,0,
+structural,mutant,Source+Deployment,50,3,1,931,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-732,0,
+structural,mutant,Source+Deployment,50,3,2,947,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-599,0,
+structural,mutant,Source+Deployment,50,3,5,995,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-200,0,
+structural,mutant,Source+Deployment,50,5,1,941,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-742,0,
+structural,mutant,Source+Deployment,50,5,2,957,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-609,0,
+structural,mutant,Source+Deployment,50,5,5,1005,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-210,0,
+structural,mutant,Source+Deployment,50,10,1,966,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-767,0,
+structural,mutant,Source+Deployment,50,10,2,982,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-634,0,
+structural,mutant,Source+Deployment,50,10,5,1030,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-235,0,
+structural,mutant,Source+Deployment,50,20,1,1016,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-817,0,
+structural,mutant,Source+Deployment,50,20,2,1032,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-684,0,
+structural,mutant,Source+Deployment,50,20,5,1080,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-285,0,
+structural,mutant,Source+Deployment,75,0,1,1366,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-1142,0,
+structural,mutant,Source+Deployment,75,0,2,1382,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-1009,0,
+structural,mutant,Source+Deployment,75,0,5,1430,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-610,0,
+structural,mutant,Source+Deployment,75,1,1,1371,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-1147,0,
+structural,mutant,Source+Deployment,75,1,2,1387,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-1014,0,
+structural,mutant,Source+Deployment,75,1,5,1435,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-615,0,
+structural,mutant,Source+Deployment,75,3,1,1381,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-1157,0,
+structural,mutant,Source+Deployment,75,3,2,1397,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-1024,0,
+structural,mutant,Source+Deployment,75,3,5,1445,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-625,0,
+structural,mutant,Source+Deployment,75,5,1,1391,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-1167,0,
+structural,mutant,Source+Deployment,75,5,2,1407,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-1034,0,
+structural,mutant,Source+Deployment,75,5,5,1455,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-635,0,
+structural,mutant,Source+Deployment,75,10,1,1416,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-1192,0,
+structural,mutant,Source+Deployment,75,10,2,1432,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-1059,0,
+structural,mutant,Source+Deployment,75,10,5,1480,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-660,0,
+structural,mutant,Source+Deployment,75,20,1,1466,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-1242,0,
+structural,mutant,Source+Deployment,75,20,2,1482,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-1109,0,
+structural,mutant,Source+Deployment,75,20,5,1530,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-710,0,
+structural,mutant,Source+Deployment,100,0,1,1816,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-1567,0,
+structural,mutant,Source+Deployment,100,0,2,1832,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-1434,0,
+structural,mutant,Source+Deployment,100,0,5,1880,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-1035,0,
+structural,mutant,Source+Deployment,100,1,1,1821,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-1572,0,
+structural,mutant,Source+Deployment,100,1,2,1837,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-1439,0,
+structural,mutant,Source+Deployment,100,1,5,1885,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-1040,0,
+structural,mutant,Source+Deployment,100,3,1,1831,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-1582,0,
+structural,mutant,Source+Deployment,100,3,2,1847,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-1449,0,
+structural,mutant,Source+Deployment,100,3,5,1895,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-1050,0,
+structural,mutant,Source+Deployment,100,5,1,1841,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-1592,0,
+structural,mutant,Source+Deployment,100,5,2,1857,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-1459,0,
+structural,mutant,Source+Deployment,100,5,5,1905,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-1060,0,
+structural,mutant,Source+Deployment,100,10,1,1866,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-1617,0,
+structural,mutant,Source+Deployment,100,10,2,1882,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-1484,0,
+structural,mutant,Source+Deployment,100,10,5,1930,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-1085,0,
+structural,mutant,Source+Deployment,100,20,1,1916,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-1667,0,
+structural,mutant,Source+Deployment,100,20,2,1932,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-1534,0,
+structural,mutant,Source+Deployment,100,20,5,1980,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-1135,0,
+structural,mutant,Source+Runtime,0,0,1,46,150,150,150,Naive Union,104,0,
+structural,mutant,Source+Runtime,0,0,2,92,300,300,300,Naive Union,208,0,
+structural,mutant,Source+Runtime,0,0,5,230,750,750,750,Naive Union,520,0,
+structural,mutant,Source+Runtime,0,1,1,52,152,152,152,Naive Union,100,0,
+structural,mutant,Source+Runtime,0,1,2,98,302,302,302,Naive Union,204,0,
+structural,mutant,Source+Runtime,0,1,5,236,752,752,752,Naive Union,516,0,
+structural,mutant,Source+Runtime,0,3,1,64,156,156,156,Naive Union,92,0,
+structural,mutant,Source+Runtime,0,3,2,110,306,306,306,Naive Union,196,0,
+structural,mutant,Source+Runtime,0,3,5,248,756,756,756,Naive Union,508,0,
+structural,mutant,Source+Runtime,0,5,1,76,160,160,160,Naive Union,84,0,
+structural,mutant,Source+Runtime,0,5,2,122,310,310,310,Naive Union,188,0,
+structural,mutant,Source+Runtime,0,5,5,260,760,760,760,Naive Union,500,0,
+structural,mutant,Source+Runtime,0,10,1,106,170,170,170,Naive Union,64,0,
+structural,mutant,Source+Runtime,0,10,2,152,320,320,320,Naive Union,168,0,
+structural,mutant,Source+Runtime,0,10,5,290,770,770,770,Naive Union,480,0,
+structural,mutant,Source+Runtime,0,20,1,166,190,190,190,Naive Union,24,0,
+structural,mutant,Source+Runtime,0,20,2,212,340,340,340,Naive Union,128,0,
+structural,mutant,Source+Runtime,0,20,5,350,790,790,790,Naive Union,440,0,
+structural,mutant,Source+Runtime,1,0,1,61,151,151,151,Naive Union,90,0,
+structural,mutant,Source+Runtime,1,0,2,107,301,301,301,Naive Union,194,0,
+structural,mutant,Source+Runtime,1,0,5,245,751,751,751,Naive Union,506,0,
+structural,mutant,Source+Runtime,1,1,1,67,153,153,153,Naive Union,86,0,
+structural,mutant,Source+Runtime,1,1,2,113,303,303,303,Naive Union,190,0,
+structural,mutant,Source+Runtime,1,1,5,251,753,753,753,Naive Union,502,0,
+structural,mutant,Source+Runtime,1,3,1,79,157,157,157,Naive Union,78,0,
+structural,mutant,Source+Runtime,1,3,2,125,307,307,307,Naive Union,182,0,
+structural,mutant,Source+Runtime,1,3,5,263,757,757,757,Naive Union,494,0,
+structural,mutant,Source+Runtime,1,5,1,91,161,161,161,Naive Union,70,0,
+structural,mutant,Source+Runtime,1,5,2,137,311,311,311,Naive Union,174,0,
+structural,mutant,Source+Runtime,1,5,5,275,761,761,761,Naive Union,486,0,
+structural,mutant,Source+Runtime,1,10,1,121,171,171,171,Naive Union,50,0,
+structural,mutant,Source+Runtime,1,10,2,167,321,321,321,Naive Union,154,0,
+structural,mutant,Source+Runtime,1,10,5,305,771,771,771,Naive Union,466,0,
+structural,mutant,Source+Runtime,1,20,1,181,191,191,191,Naive Union,10,0,
+structural,mutant,Source+Runtime,1,20,2,227,341,341,341,Naive Union,114,0,
+structural,mutant,Source+Runtime,1,20,5,365,791,791,791,Naive Union,426,0,
+structural,mutant,Source+Runtime,2,0,1,76,152,152,152,Naive Union,76,0,
+structural,mutant,Source+Runtime,2,0,2,122,302,302,302,Naive Union,180,0,
+structural,mutant,Source+Runtime,2,0,5,260,752,752,752,Naive Union,492,0,
+structural,mutant,Source+Runtime,2,1,1,82,154,154,154,Naive Union,72,0,
+structural,mutant,Source+Runtime,2,1,2,128,304,304,304,Naive Union,176,0,
+structural,mutant,Source+Runtime,2,1,5,266,754,754,754,Naive Union,488,0,
+structural,mutant,Source+Runtime,2,3,1,94,158,158,158,Naive Union,64,0,
+structural,mutant,Source+Runtime,2,3,2,140,308,308,308,Naive Union,168,0,
+structural,mutant,Source+Runtime,2,3,5,278,758,758,758,Naive Union,480,0,
+structural,mutant,Source+Runtime,2,5,1,106,162,162,162,Naive Union,56,0,
+structural,mutant,Source+Runtime,2,5,2,152,312,312,312,Naive Union,160,0,
+structural,mutant,Source+Runtime,2,5,5,290,762,762,762,Naive Union,472,0,
+structural,mutant,Source+Runtime,2,10,1,136,172,172,172,Naive Union,36,0,
+structural,mutant,Source+Runtime,2,10,2,182,322,322,322,Naive Union,140,0,
+structural,mutant,Source+Runtime,2,10,5,320,772,772,772,Naive Union,452,0,
+structural,mutant,Source+Runtime,2,20,1,196,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-4,0,
+structural,mutant,Source+Runtime,2,20,2,242,342,342,342,Naive Union,100,0,
+structural,mutant,Source+Runtime,2,20,5,380,792,792,792,Naive Union,412,0,
+structural,mutant,Source+Runtime,5,0,1,121,155,155,155,Naive Union,34,0,
+structural,mutant,Source+Runtime,5,0,2,167,305,305,305,Naive Union,138,0,
+structural,mutant,Source+Runtime,5,0,5,305,755,755,755,Naive Union,450,0,
+structural,mutant,Source+Runtime,5,1,1,127,157,157,157,Naive Union,30,0,
+structural,mutant,Source+Runtime,5,1,2,173,307,307,307,Naive Union,134,0,
+structural,mutant,Source+Runtime,5,1,5,311,757,757,757,Naive Union,446,0,
+structural,mutant,Source+Runtime,5,3,1,139,161,161,161,Naive Union,22,0,
+structural,mutant,Source+Runtime,5,3,2,185,311,311,311,Naive Union,126,0,
+structural,mutant,Source+Runtime,5,3,5,323,761,761,761,Naive Union,438,0,
+structural,mutant,Source+Runtime,5,5,1,151,165,165,165,Naive Union,14,0,
+structural,mutant,Source+Runtime,5,5,2,197,315,315,315,Naive Union,118,0,
+structural,mutant,Source+Runtime,5,5,5,335,765,765,765,Naive Union,430,0,
+structural,mutant,Source+Runtime,5,10,1,181,175,175,175,Witness-Only Union|ECAC|ECAC with certificates,-6,0,
+structural,mutant,Source+Runtime,5,10,2,227,325,325,325,Naive Union,98,0,
+structural,mutant,Source+Runtime,5,10,5,365,775,775,775,Naive Union,410,0,
+structural,mutant,Source+Runtime,5,20,1,241,195,195,195,Witness-Only Union|ECAC|ECAC with certificates,-46,0,
+structural,mutant,Source+Runtime,5,20,2,287,345,345,345,Naive Union,58,0,
+structural,mutant,Source+Runtime,5,20,5,425,795,795,795,Naive Union,370,0,
+structural,mutant,Source+Runtime,10,0,1,196,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-36,0,
+structural,mutant,Source+Runtime,10,0,2,242,310,310,310,Naive Union,68,0,
+structural,mutant,Source+Runtime,10,0,5,380,760,760,760,Naive Union,380,0,
+structural,mutant,Source+Runtime,10,1,1,202,162,162,162,Witness-Only Union|ECAC|ECAC with certificates,-40,0,
+structural,mutant,Source+Runtime,10,1,2,248,312,312,312,Naive Union,64,0,
+structural,mutant,Source+Runtime,10,1,5,386,762,762,762,Naive Union,376,0,
+structural,mutant,Source+Runtime,10,3,1,214,166,166,166,Witness-Only Union|ECAC|ECAC with certificates,-48,0,
+structural,mutant,Source+Runtime,10,3,2,260,316,316,316,Naive Union,56,0,
+structural,mutant,Source+Runtime,10,3,5,398,766,766,766,Naive Union,368,0,
+structural,mutant,Source+Runtime,10,5,1,226,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-56,0,
+structural,mutant,Source+Runtime,10,5,2,272,320,320,320,Naive Union,48,0,
+structural,mutant,Source+Runtime,10,5,5,410,770,770,770,Naive Union,360,0,
+structural,mutant,Source+Runtime,10,10,1,256,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-76,0,
+structural,mutant,Source+Runtime,10,10,2,302,330,330,330,Naive Union,28,0,
+structural,mutant,Source+Runtime,10,10,5,440,780,780,780,Naive Union,340,0,
+structural,mutant,Source+Runtime,10,20,1,316,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-116,0,
+structural,mutant,Source+Runtime,10,20,2,362,350,350,350,Witness-Only Union|ECAC|ECAC with certificates,-12,0,
+structural,mutant,Source+Runtime,10,20,5,500,800,800,800,Naive Union,300,0,
+structural,mutant,Source+Runtime,15,0,1,271,165,165,165,Witness-Only Union|ECAC|ECAC with certificates,-106,0,
+structural,mutant,Source+Runtime,15,0,2,317,315,315,315,Witness-Only Union|ECAC|ECAC with certificates,-2,0,
+structural,mutant,Source+Runtime,15,0,5,455,765,765,765,Naive Union,310,0,
+structural,mutant,Source+Runtime,15,1,1,277,167,167,167,Witness-Only Union|ECAC|ECAC with certificates,-110,0,
+structural,mutant,Source+Runtime,15,1,2,323,317,317,317,Witness-Only Union|ECAC|ECAC with certificates,-6,0,
+structural,mutant,Source+Runtime,15,1,5,461,767,767,767,Naive Union,306,0,
+structural,mutant,Source+Runtime,15,3,1,289,171,171,171,Witness-Only Union|ECAC|ECAC with certificates,-118,0,
+structural,mutant,Source+Runtime,15,3,2,335,321,321,321,Witness-Only Union|ECAC|ECAC with certificates,-14,0,
+structural,mutant,Source+Runtime,15,3,5,473,771,771,771,Naive Union,298,0,
+structural,mutant,Source+Runtime,15,5,1,301,175,175,175,Witness-Only Union|ECAC|ECAC with certificates,-126,0,
+structural,mutant,Source+Runtime,15,5,2,347,325,325,325,Witness-Only Union|ECAC|ECAC with certificates,-22,0,
+structural,mutant,Source+Runtime,15,5,5,485,775,775,775,Naive Union,290,0,
+structural,mutant,Source+Runtime,15,10,1,331,185,185,185,Witness-Only Union|ECAC|ECAC with certificates,-146,0,
+structural,mutant,Source+Runtime,15,10,2,377,335,335,335,Witness-Only Union|ECAC|ECAC with certificates,-42,0,
+structural,mutant,Source+Runtime,15,10,5,515,785,785,785,Naive Union,270,0,
+structural,mutant,Source+Runtime,15,20,1,391,205,205,205,Witness-Only Union|ECAC|ECAC with certificates,-186,0,
+structural,mutant,Source+Runtime,15,20,2,437,355,355,355,Witness-Only Union|ECAC|ECAC with certificates,-82,0,
+structural,mutant,Source+Runtime,15,20,5,575,805,805,805,Naive Union,230,0,
+structural,mutant,Source+Runtime,20,0,1,346,170,170,170,Witness-Only Union|ECAC|ECAC with certificates,-176,0,
+structural,mutant,Source+Runtime,20,0,2,392,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-72,0,
+structural,mutant,Source+Runtime,20,0,5,530,770,770,770,Naive Union,240,0,
+structural,mutant,Source+Runtime,20,1,1,352,172,172,172,Witness-Only Union|ECAC|ECAC with certificates,-180,0,
+structural,mutant,Source+Runtime,20,1,2,398,322,322,322,Witness-Only Union|ECAC|ECAC with certificates,-76,0,
+structural,mutant,Source+Runtime,20,1,5,536,772,772,772,Naive Union,236,0,
+structural,mutant,Source+Runtime,20,3,1,364,176,176,176,Witness-Only Union|ECAC|ECAC with certificates,-188,0,
+structural,mutant,Source+Runtime,20,3,2,410,326,326,326,Witness-Only Union|ECAC|ECAC with certificates,-84,0,
+structural,mutant,Source+Runtime,20,3,5,548,776,776,776,Naive Union,228,0,
+structural,mutant,Source+Runtime,20,5,1,376,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-196,0,
+structural,mutant,Source+Runtime,20,5,2,422,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-92,0,
+structural,mutant,Source+Runtime,20,5,5,560,780,780,780,Naive Union,220,0,
+structural,mutant,Source+Runtime,20,10,1,406,190,190,190,Witness-Only Union|ECAC|ECAC with certificates,-216,0,
+structural,mutant,Source+Runtime,20,10,2,452,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-112,0,
+structural,mutant,Source+Runtime,20,10,5,590,790,790,790,Naive Union,200,0,
+structural,mutant,Source+Runtime,20,20,1,466,210,210,210,Witness-Only Union|ECAC|ECAC with certificates,-256,0,
+structural,mutant,Source+Runtime,20,20,2,512,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-152,0,
+structural,mutant,Source+Runtime,20,20,5,650,810,810,810,Naive Union,160,0,
+structural,mutant,Source+Runtime,30,0,1,496,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-316,0,
+structural,mutant,Source+Runtime,30,0,2,542,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-212,0,
+structural,mutant,Source+Runtime,30,0,5,680,780,780,780,Naive Union,100,0,
+structural,mutant,Source+Runtime,30,1,1,502,182,182,182,Witness-Only Union|ECAC|ECAC with certificates,-320,0,
+structural,mutant,Source+Runtime,30,1,2,548,332,332,332,Witness-Only Union|ECAC|ECAC with certificates,-216,0,
+structural,mutant,Source+Runtime,30,1,5,686,782,782,782,Naive Union,96,0,
+structural,mutant,Source+Runtime,30,3,1,514,186,186,186,Witness-Only Union|ECAC|ECAC with certificates,-328,0,
+structural,mutant,Source+Runtime,30,3,2,560,336,336,336,Witness-Only Union|ECAC|ECAC with certificates,-224,0,
+structural,mutant,Source+Runtime,30,3,5,698,786,786,786,Naive Union,88,0,
+structural,mutant,Source+Runtime,30,5,1,526,190,190,190,Witness-Only Union|ECAC|ECAC with certificates,-336,0,
+structural,mutant,Source+Runtime,30,5,2,572,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-232,0,
+structural,mutant,Source+Runtime,30,5,5,710,790,790,790,Naive Union,80,0,
+structural,mutant,Source+Runtime,30,10,1,556,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-356,0,
+structural,mutant,Source+Runtime,30,10,2,602,350,350,350,Witness-Only Union|ECAC|ECAC with certificates,-252,0,
+structural,mutant,Source+Runtime,30,10,5,740,800,800,800,Naive Union,60,0,
+structural,mutant,Source+Runtime,30,20,1,616,220,220,220,Witness-Only Union|ECAC|ECAC with certificates,-396,0,
+structural,mutant,Source+Runtime,30,20,2,662,370,370,370,Witness-Only Union|ECAC|ECAC with certificates,-292,0,
+structural,mutant,Source+Runtime,30,20,5,800,820,820,820,Naive Union,20,0,
+structural,mutant,Source+Runtime,40,0,1,646,190,190,190,Witness-Only Union|ECAC|ECAC with certificates,-456,0,
+structural,mutant,Source+Runtime,40,0,2,692,340,340,340,Witness-Only Union|ECAC|ECAC with certificates,-352,0,
+structural,mutant,Source+Runtime,40,0,5,830,790,790,790,Witness-Only Union|ECAC|ECAC with certificates,-40,0,
+structural,mutant,Source+Runtime,40,1,1,652,192,192,192,Witness-Only Union|ECAC|ECAC with certificates,-460,0,
+structural,mutant,Source+Runtime,40,1,2,698,342,342,342,Witness-Only Union|ECAC|ECAC with certificates,-356,0,
+structural,mutant,Source+Runtime,40,1,5,836,792,792,792,Witness-Only Union|ECAC|ECAC with certificates,-44,0,
+structural,mutant,Source+Runtime,40,3,1,664,196,196,196,Witness-Only Union|ECAC|ECAC with certificates,-468,0,
+structural,mutant,Source+Runtime,40,3,2,710,346,346,346,Witness-Only Union|ECAC|ECAC with certificates,-364,0,
+structural,mutant,Source+Runtime,40,3,5,848,796,796,796,Witness-Only Union|ECAC|ECAC with certificates,-52,0,
+structural,mutant,Source+Runtime,40,5,1,676,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-476,0,
+structural,mutant,Source+Runtime,40,5,2,722,350,350,350,Witness-Only Union|ECAC|ECAC with certificates,-372,0,
+structural,mutant,Source+Runtime,40,5,5,860,800,800,800,Witness-Only Union|ECAC|ECAC with certificates,-60,0,
+structural,mutant,Source+Runtime,40,10,1,706,210,210,210,Witness-Only Union|ECAC|ECAC with certificates,-496,0,
+structural,mutant,Source+Runtime,40,10,2,752,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-392,0,
+structural,mutant,Source+Runtime,40,10,5,890,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-80,0,
+structural,mutant,Source+Runtime,40,20,1,766,230,230,230,Witness-Only Union|ECAC|ECAC with certificates,-536,0,
+structural,mutant,Source+Runtime,40,20,2,812,380,380,380,Witness-Only Union|ECAC|ECAC with certificates,-432,0,
+structural,mutant,Source+Runtime,40,20,5,950,830,830,830,Witness-Only Union|ECAC|ECAC with certificates,-120,0,
+structural,mutant,Source+Runtime,50,0,1,796,200,200,200,Witness-Only Union|ECAC|ECAC with certificates,-596,0,
+structural,mutant,Source+Runtime,50,0,2,842,350,350,350,Witness-Only Union|ECAC|ECAC with certificates,-492,0,
+structural,mutant,Source+Runtime,50,0,5,980,800,800,800,Witness-Only Union|ECAC|ECAC with certificates,-180,0,
+structural,mutant,Source+Runtime,50,1,1,802,202,202,202,Witness-Only Union|ECAC|ECAC with certificates,-600,0,
+structural,mutant,Source+Runtime,50,1,2,848,352,352,352,Witness-Only Union|ECAC|ECAC with certificates,-496,0,
+structural,mutant,Source+Runtime,50,1,5,986,802,802,802,Witness-Only Union|ECAC|ECAC with certificates,-184,0,
+structural,mutant,Source+Runtime,50,3,1,814,206,206,206,Witness-Only Union|ECAC|ECAC with certificates,-608,0,
+structural,mutant,Source+Runtime,50,3,2,860,356,356,356,Witness-Only Union|ECAC|ECAC with certificates,-504,0,
+structural,mutant,Source+Runtime,50,3,5,998,806,806,806,Witness-Only Union|ECAC|ECAC with certificates,-192,0,
+structural,mutant,Source+Runtime,50,5,1,826,210,210,210,Witness-Only Union|ECAC|ECAC with certificates,-616,0,
+structural,mutant,Source+Runtime,50,5,2,872,360,360,360,Witness-Only Union|ECAC|ECAC with certificates,-512,0,
+structural,mutant,Source+Runtime,50,5,5,1010,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-200,0,
+structural,mutant,Source+Runtime,50,10,1,856,220,220,220,Witness-Only Union|ECAC|ECAC with certificates,-636,0,
+structural,mutant,Source+Runtime,50,10,2,902,370,370,370,Witness-Only Union|ECAC|ECAC with certificates,-532,0,
+structural,mutant,Source+Runtime,50,10,5,1040,820,820,820,Witness-Only Union|ECAC|ECAC with certificates,-220,0,
+structural,mutant,Source+Runtime,50,20,1,916,240,240,240,Witness-Only Union|ECAC|ECAC with certificates,-676,0,
+structural,mutant,Source+Runtime,50,20,2,962,390,390,390,Witness-Only Union|ECAC|ECAC with certificates,-572,0,
+structural,mutant,Source+Runtime,50,20,5,1100,840,840,840,Witness-Only Union|ECAC|ECAC with certificates,-260,0,
+structural,mutant,Source+Runtime,75,0,1,1171,225,225,225,Witness-Only Union|ECAC|ECAC with certificates,-946,0,
+structural,mutant,Source+Runtime,75,0,2,1217,375,375,375,Witness-Only Union|ECAC|ECAC with certificates,-842,0,
+structural,mutant,Source+Runtime,75,0,5,1355,825,825,825,Witness-Only Union|ECAC|ECAC with certificates,-530,0,
+structural,mutant,Source+Runtime,75,1,1,1177,227,227,227,Witness-Only Union|ECAC|ECAC with certificates,-950,0,
+structural,mutant,Source+Runtime,75,1,2,1223,377,377,377,Witness-Only Union|ECAC|ECAC with certificates,-846,0,
+structural,mutant,Source+Runtime,75,1,5,1361,827,827,827,Witness-Only Union|ECAC|ECAC with certificates,-534,0,
+structural,mutant,Source+Runtime,75,3,1,1189,231,231,231,Witness-Only Union|ECAC|ECAC with certificates,-958,0,
+structural,mutant,Source+Runtime,75,3,2,1235,381,381,381,Witness-Only Union|ECAC|ECAC with certificates,-854,0,
+structural,mutant,Source+Runtime,75,3,5,1373,831,831,831,Witness-Only Union|ECAC|ECAC with certificates,-542,0,
+structural,mutant,Source+Runtime,75,5,1,1201,235,235,235,Witness-Only Union|ECAC|ECAC with certificates,-966,0,
+structural,mutant,Source+Runtime,75,5,2,1247,385,385,385,Witness-Only Union|ECAC|ECAC with certificates,-862,0,
+structural,mutant,Source+Runtime,75,5,5,1385,835,835,835,Witness-Only Union|ECAC|ECAC with certificates,-550,0,
+structural,mutant,Source+Runtime,75,10,1,1231,245,245,245,Witness-Only Union|ECAC|ECAC with certificates,-986,0,
+structural,mutant,Source+Runtime,75,10,2,1277,395,395,395,Witness-Only Union|ECAC|ECAC with certificates,-882,0,
+structural,mutant,Source+Runtime,75,10,5,1415,845,845,845,Witness-Only Union|ECAC|ECAC with certificates,-570,0,
+structural,mutant,Source+Runtime,75,20,1,1291,265,265,265,Witness-Only Union|ECAC|ECAC with certificates,-1026,0,
+structural,mutant,Source+Runtime,75,20,2,1337,415,415,415,Witness-Only Union|ECAC|ECAC with certificates,-922,0,
+structural,mutant,Source+Runtime,75,20,5,1475,865,865,865,Witness-Only Union|ECAC|ECAC with certificates,-610,0,
+structural,mutant,Source+Runtime,100,0,1,1546,250,250,250,Witness-Only Union|ECAC|ECAC with certificates,-1296,0,
+structural,mutant,Source+Runtime,100,0,2,1592,400,400,400,Witness-Only Union|ECAC|ECAC with certificates,-1192,0,
+structural,mutant,Source+Runtime,100,0,5,1730,850,850,850,Witness-Only Union|ECAC|ECAC with certificates,-880,0,
+structural,mutant,Source+Runtime,100,1,1,1552,252,252,252,Witness-Only Union|ECAC|ECAC with certificates,-1300,0,
+structural,mutant,Source+Runtime,100,1,2,1598,402,402,402,Witness-Only Union|ECAC|ECAC with certificates,-1196,0,
+structural,mutant,Source+Runtime,100,1,5,1736,852,852,852,Witness-Only Union|ECAC|ECAC with certificates,-884,0,
+structural,mutant,Source+Runtime,100,3,1,1564,256,256,256,Witness-Only Union|ECAC|ECAC with certificates,-1308,0,
+structural,mutant,Source+Runtime,100,3,2,1610,406,406,406,Witness-Only Union|ECAC|ECAC with certificates,-1204,0,
+structural,mutant,Source+Runtime,100,3,5,1748,856,856,856,Witness-Only Union|ECAC|ECAC with certificates,-892,0,
+structural,mutant,Source+Runtime,100,5,1,1576,260,260,260,Witness-Only Union|ECAC|ECAC with certificates,-1316,0,
+structural,mutant,Source+Runtime,100,5,2,1622,410,410,410,Witness-Only Union|ECAC|ECAC with certificates,-1212,0,
+structural,mutant,Source+Runtime,100,5,5,1760,860,860,860,Witness-Only Union|ECAC|ECAC with certificates,-900,0,
+structural,mutant,Source+Runtime,100,10,1,1606,270,270,270,Witness-Only Union|ECAC|ECAC with certificates,-1336,0,
+structural,mutant,Source+Runtime,100,10,2,1652,420,420,420,Witness-Only Union|ECAC|ECAC with certificates,-1232,0,
+structural,mutant,Source+Runtime,100,10,5,1790,870,870,870,Witness-Only Union|ECAC|ECAC with certificates,-920,0,
+structural,mutant,Source+Runtime,100,20,1,1666,290,290,290,Witness-Only Union|ECAC|ECAC with certificates,-1376,0,
+structural,mutant,Source+Runtime,100,20,2,1712,440,440,440,Witness-Only Union|ECAC|ECAC with certificates,-1272,0,
+structural,mutant,Source+Runtime,100,20,5,1850,890,890,890,Witness-Only Union|ECAC|ECAC with certificates,-960,0,
+structural,mutant,Deployment+Runtime,0,0,1,16,140,140,140,Naive Union,124,0,
+structural,mutant,Deployment+Runtime,0,0,2,32,280,280,280,Naive Union,248,0,
+structural,mutant,Deployment+Runtime,0,0,5,80,700,700,700,Naive Union,620,0,
+structural,mutant,Deployment+Runtime,0,1,1,23,142,142,142,Naive Union,119,0,
+structural,mutant,Deployment+Runtime,0,1,2,39,282,282,282,Naive Union,243,0,
+structural,mutant,Deployment+Runtime,0,1,5,87,702,702,702,Naive Union,615,0,
+structural,mutant,Deployment+Runtime,0,3,1,37,146,146,146,Naive Union,109,0,
+structural,mutant,Deployment+Runtime,0,3,2,53,286,286,286,Naive Union,233,0,
+structural,mutant,Deployment+Runtime,0,3,5,101,706,706,706,Naive Union,605,0,
+structural,mutant,Deployment+Runtime,0,5,1,51,150,150,150,Naive Union,99,0,
+structural,mutant,Deployment+Runtime,0,5,2,67,290,290,290,Naive Union,223,0,
+structural,mutant,Deployment+Runtime,0,5,5,115,710,710,710,Naive Union,595,0,
+structural,mutant,Deployment+Runtime,0,10,1,86,160,160,160,Naive Union,74,0,
+structural,mutant,Deployment+Runtime,0,10,2,102,300,300,300,Naive Union,198,0,
+structural,mutant,Deployment+Runtime,0,10,5,150,720,720,720,Naive Union,570,0,
+structural,mutant,Deployment+Runtime,0,20,1,156,180,180,180,Naive Union,24,0,
+structural,mutant,Deployment+Runtime,0,20,2,172,320,320,320,Naive Union,148,0,
+structural,mutant,Deployment+Runtime,0,20,5,220,740,740,740,Naive Union,520,0,
+structural,mutant,Deployment+Runtime,1,0,1,25,140,140,140,Naive Union,115,0,
+structural,mutant,Deployment+Runtime,1,0,2,41,280,280,280,Naive Union,239,0,
+structural,mutant,Deployment+Runtime,1,0,5,89,700,700,700,Naive Union,611,0,
+structural,mutant,Deployment+Runtime,1,1,1,32,142,142,142,Naive Union,110,0,
+structural,mutant,Deployment+Runtime,1,1,2,48,282,282,282,Naive Union,234,0,
+structural,mutant,Deployment+Runtime,1,1,5,96,702,702,702,Naive Union,606,0,
+structural,mutant,Deployment+Runtime,1,3,1,46,146,146,146,Naive Union,100,0,
+structural,mutant,Deployment+Runtime,1,3,2,62,286,286,286,Naive Union,224,0,
+structural,mutant,Deployment+Runtime,1,3,5,110,706,706,706,Naive Union,596,0,
+structural,mutant,Deployment+Runtime,1,5,1,60,150,150,150,Naive Union,90,0,
+structural,mutant,Deployment+Runtime,1,5,2,76,290,290,290,Naive Union,214,0,
+structural,mutant,Deployment+Runtime,1,5,5,124,710,710,710,Naive Union,586,0,
+structural,mutant,Deployment+Runtime,1,10,1,95,160,160,160,Naive Union,65,0,
+structural,mutant,Deployment+Runtime,1,10,2,111,300,300,300,Naive Union,189,0,
+structural,mutant,Deployment+Runtime,1,10,5,159,720,720,720,Naive Union,561,0,
+structural,mutant,Deployment+Runtime,1,20,1,165,180,180,180,Naive Union,15,0,
+structural,mutant,Deployment+Runtime,1,20,2,181,320,320,320,Naive Union,139,0,
+structural,mutant,Deployment+Runtime,1,20,5,229,740,740,740,Naive Union,511,0,
+structural,mutant,Deployment+Runtime,2,0,1,34,140,140,140,Naive Union,106,0,
+structural,mutant,Deployment+Runtime,2,0,2,50,280,280,280,Naive Union,230,0,
+structural,mutant,Deployment+Runtime,2,0,5,98,700,700,700,Naive Union,602,0,
+structural,mutant,Deployment+Runtime,2,1,1,41,142,142,142,Naive Union,101,0,
+structural,mutant,Deployment+Runtime,2,1,2,57,282,282,282,Naive Union,225,0,
+structural,mutant,Deployment+Runtime,2,1,5,105,702,702,702,Naive Union,597,0,
+structural,mutant,Deployment+Runtime,2,3,1,55,146,146,146,Naive Union,91,0,
+structural,mutant,Deployment+Runtime,2,3,2,71,286,286,286,Naive Union,215,0,
+structural,mutant,Deployment+Runtime,2,3,5,119,706,706,706,Naive Union,587,0,
+structural,mutant,Deployment+Runtime,2,5,1,69,150,150,150,Naive Union,81,0,
+structural,mutant,Deployment+Runtime,2,5,2,85,290,290,290,Naive Union,205,0,
+structural,mutant,Deployment+Runtime,2,5,5,133,710,710,710,Naive Union,577,0,
+structural,mutant,Deployment+Runtime,2,10,1,104,160,160,160,Naive Union,56,0,
+structural,mutant,Deployment+Runtime,2,10,2,120,300,300,300,Naive Union,180,0,
+structural,mutant,Deployment+Runtime,2,10,5,168,720,720,720,Naive Union,552,0,
+structural,mutant,Deployment+Runtime,2,20,1,174,180,180,180,Naive Union,6,0,
+structural,mutant,Deployment+Runtime,2,20,2,190,320,320,320,Naive Union,130,0,
+structural,mutant,Deployment+Runtime,2,20,5,238,740,740,740,Naive Union,502,0,
+structural,mutant,Deployment+Runtime,5,0,1,61,140,140,140,Naive Union,79,0,
+structural,mutant,Deployment+Runtime,5,0,2,77,280,280,280,Naive Union,203,0,
+structural,mutant,Deployment+Runtime,5,0,5,125,700,700,700,Naive Union,575,0,
+structural,mutant,Deployment+Runtime,5,1,1,68,142,142,142,Naive Union,74,0,
+structural,mutant,Deployment+Runtime,5,1,2,84,282,282,282,Naive Union,198,0,
+structural,mutant,Deployment+Runtime,5,1,5,132,702,702,702,Naive Union,570,0,
+structural,mutant,Deployment+Runtime,5,3,1,82,146,146,146,Naive Union,64,0,
+structural,mutant,Deployment+Runtime,5,3,2,98,286,286,286,Naive Union,188,0,
+structural,mutant,Deployment+Runtime,5,3,5,146,706,706,706,Naive Union,560,0,
+structural,mutant,Deployment+Runtime,5,5,1,96,150,150,150,Naive Union,54,0,
+structural,mutant,Deployment+Runtime,5,5,2,112,290,290,290,Naive Union,178,0,
+structural,mutant,Deployment+Runtime,5,5,5,160,710,710,710,Naive Union,550,0,
+structural,mutant,Deployment+Runtime,5,10,1,131,160,160,160,Naive Union,29,0,
+structural,mutant,Deployment+Runtime,5,10,2,147,300,300,300,Naive Union,153,0,
+structural,mutant,Deployment+Runtime,5,10,5,195,720,720,720,Naive Union,525,0,
+structural,mutant,Deployment+Runtime,5,20,1,201,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-21,0,
+structural,mutant,Deployment+Runtime,5,20,2,217,320,320,320,Naive Union,103,0,
+structural,mutant,Deployment+Runtime,5,20,5,265,740,740,740,Naive Union,475,0,
+structural,mutant,Deployment+Runtime,10,0,1,106,140,140,140,Naive Union,34,0,
+structural,mutant,Deployment+Runtime,10,0,2,122,280,280,280,Naive Union,158,0,
+structural,mutant,Deployment+Runtime,10,0,5,170,700,700,700,Naive Union,530,0,
+structural,mutant,Deployment+Runtime,10,1,1,113,142,142,142,Naive Union,29,0,
+structural,mutant,Deployment+Runtime,10,1,2,129,282,282,282,Naive Union,153,0,
+structural,mutant,Deployment+Runtime,10,1,5,177,702,702,702,Naive Union,525,0,
+structural,mutant,Deployment+Runtime,10,3,1,127,146,146,146,Naive Union,19,0,
+structural,mutant,Deployment+Runtime,10,3,2,143,286,286,286,Naive Union,143,0,
+structural,mutant,Deployment+Runtime,10,3,5,191,706,706,706,Naive Union,515,0,
+structural,mutant,Deployment+Runtime,10,5,1,141,150,150,150,Naive Union,9,0,
+structural,mutant,Deployment+Runtime,10,5,2,157,290,290,290,Naive Union,133,0,
+structural,mutant,Deployment+Runtime,10,5,5,205,710,710,710,Naive Union,505,0,
+structural,mutant,Deployment+Runtime,10,10,1,176,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-16,0,
+structural,mutant,Deployment+Runtime,10,10,2,192,300,300,300,Naive Union,108,0,
+structural,mutant,Deployment+Runtime,10,10,5,240,720,720,720,Naive Union,480,0,
+structural,mutant,Deployment+Runtime,10,20,1,246,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-66,0,
+structural,mutant,Deployment+Runtime,10,20,2,262,320,320,320,Naive Union,58,0,
+structural,mutant,Deployment+Runtime,10,20,5,310,740,740,740,Naive Union,430,0,
+structural,mutant,Deployment+Runtime,15,0,1,151,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-11,0,
+structural,mutant,Deployment+Runtime,15,0,2,167,280,280,280,Naive Union,113,0,
+structural,mutant,Deployment+Runtime,15,0,5,215,700,700,700,Naive Union,485,0,
+structural,mutant,Deployment+Runtime,15,1,1,158,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-16,0,
+structural,mutant,Deployment+Runtime,15,1,2,174,282,282,282,Naive Union,108,0,
+structural,mutant,Deployment+Runtime,15,1,5,222,702,702,702,Naive Union,480,0,
+structural,mutant,Deployment+Runtime,15,3,1,172,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-26,0,
+structural,mutant,Deployment+Runtime,15,3,2,188,286,286,286,Naive Union,98,0,
+structural,mutant,Deployment+Runtime,15,3,5,236,706,706,706,Naive Union,470,0,
+structural,mutant,Deployment+Runtime,15,5,1,186,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-36,0,
+structural,mutant,Deployment+Runtime,15,5,2,202,290,290,290,Naive Union,88,0,
+structural,mutant,Deployment+Runtime,15,5,5,250,710,710,710,Naive Union,460,0,
+structural,mutant,Deployment+Runtime,15,10,1,221,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-61,0,
+structural,mutant,Deployment+Runtime,15,10,2,237,300,300,300,Naive Union,63,0,
+structural,mutant,Deployment+Runtime,15,10,5,285,720,720,720,Naive Union,435,0,
+structural,mutant,Deployment+Runtime,15,20,1,291,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-111,0,
+structural,mutant,Deployment+Runtime,15,20,2,307,320,320,320,Naive Union,13,0,
+structural,mutant,Deployment+Runtime,15,20,5,355,740,740,740,Naive Union,385,0,
+structural,mutant,Deployment+Runtime,20,0,1,196,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-56,0,
+structural,mutant,Deployment+Runtime,20,0,2,212,280,280,280,Naive Union,68,0,
+structural,mutant,Deployment+Runtime,20,0,5,260,700,700,700,Naive Union,440,0,
+structural,mutant,Deployment+Runtime,20,1,1,203,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-61,0,
+structural,mutant,Deployment+Runtime,20,1,2,219,282,282,282,Naive Union,63,0,
+structural,mutant,Deployment+Runtime,20,1,5,267,702,702,702,Naive Union,435,0,
+structural,mutant,Deployment+Runtime,20,3,1,217,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-71,0,
+structural,mutant,Deployment+Runtime,20,3,2,233,286,286,286,Naive Union,53,0,
+structural,mutant,Deployment+Runtime,20,3,5,281,706,706,706,Naive Union,425,0,
+structural,mutant,Deployment+Runtime,20,5,1,231,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-81,0,
+structural,mutant,Deployment+Runtime,20,5,2,247,290,290,290,Naive Union,43,0,
+structural,mutant,Deployment+Runtime,20,5,5,295,710,710,710,Naive Union,415,0,
+structural,mutant,Deployment+Runtime,20,10,1,266,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-106,0,
+structural,mutant,Deployment+Runtime,20,10,2,282,300,300,300,Naive Union,18,0,
+structural,mutant,Deployment+Runtime,20,10,5,330,720,720,720,Naive Union,390,0,
+structural,mutant,Deployment+Runtime,20,20,1,336,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-156,0,
+structural,mutant,Deployment+Runtime,20,20,2,352,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-32,0,
+structural,mutant,Deployment+Runtime,20,20,5,400,740,740,740,Naive Union,340,0,
+structural,mutant,Deployment+Runtime,30,0,1,286,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-146,0,
+structural,mutant,Deployment+Runtime,30,0,2,302,280,280,280,Witness-Only Union|ECAC|ECAC with certificates,-22,0,
+structural,mutant,Deployment+Runtime,30,0,5,350,700,700,700,Naive Union,350,0,
+structural,mutant,Deployment+Runtime,30,1,1,293,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-151,0,
+structural,mutant,Deployment+Runtime,30,1,2,309,282,282,282,Witness-Only Union|ECAC|ECAC with certificates,-27,0,
+structural,mutant,Deployment+Runtime,30,1,5,357,702,702,702,Naive Union,345,0,
+structural,mutant,Deployment+Runtime,30,3,1,307,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-161,0,
+structural,mutant,Deployment+Runtime,30,3,2,323,286,286,286,Witness-Only Union|ECAC|ECAC with certificates,-37,0,
+structural,mutant,Deployment+Runtime,30,3,5,371,706,706,706,Naive Union,335,0,
+structural,mutant,Deployment+Runtime,30,5,1,321,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-171,0,
+structural,mutant,Deployment+Runtime,30,5,2,337,290,290,290,Witness-Only Union|ECAC|ECAC with certificates,-47,0,
+structural,mutant,Deployment+Runtime,30,5,5,385,710,710,710,Naive Union,325,0,
+structural,mutant,Deployment+Runtime,30,10,1,356,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-196,0,
+structural,mutant,Deployment+Runtime,30,10,2,372,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-72,0,
+structural,mutant,Deployment+Runtime,30,10,5,420,720,720,720,Naive Union,300,0,
+structural,mutant,Deployment+Runtime,30,20,1,426,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-246,0,
+structural,mutant,Deployment+Runtime,30,20,2,442,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-122,0,
+structural,mutant,Deployment+Runtime,30,20,5,490,740,740,740,Naive Union,250,0,
+structural,mutant,Deployment+Runtime,40,0,1,376,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-236,0,
+structural,mutant,Deployment+Runtime,40,0,2,392,280,280,280,Witness-Only Union|ECAC|ECAC with certificates,-112,0,
+structural,mutant,Deployment+Runtime,40,0,5,440,700,700,700,Naive Union,260,0,
+structural,mutant,Deployment+Runtime,40,1,1,383,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-241,0,
+structural,mutant,Deployment+Runtime,40,1,2,399,282,282,282,Witness-Only Union|ECAC|ECAC with certificates,-117,0,
+structural,mutant,Deployment+Runtime,40,1,5,447,702,702,702,Naive Union,255,0,
+structural,mutant,Deployment+Runtime,40,3,1,397,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-251,0,
+structural,mutant,Deployment+Runtime,40,3,2,413,286,286,286,Witness-Only Union|ECAC|ECAC with certificates,-127,0,
+structural,mutant,Deployment+Runtime,40,3,5,461,706,706,706,Naive Union,245,0,
+structural,mutant,Deployment+Runtime,40,5,1,411,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-261,0,
+structural,mutant,Deployment+Runtime,40,5,2,427,290,290,290,Witness-Only Union|ECAC|ECAC with certificates,-137,0,
+structural,mutant,Deployment+Runtime,40,5,5,475,710,710,710,Naive Union,235,0,
+structural,mutant,Deployment+Runtime,40,10,1,446,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-286,0,
+structural,mutant,Deployment+Runtime,40,10,2,462,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-162,0,
+structural,mutant,Deployment+Runtime,40,10,5,510,720,720,720,Naive Union,210,0,
+structural,mutant,Deployment+Runtime,40,20,1,516,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-336,0,
+structural,mutant,Deployment+Runtime,40,20,2,532,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-212,0,
+structural,mutant,Deployment+Runtime,40,20,5,580,740,740,740,Naive Union,160,0,
+structural,mutant,Deployment+Runtime,50,0,1,466,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-326,0,
+structural,mutant,Deployment+Runtime,50,0,2,482,280,280,280,Witness-Only Union|ECAC|ECAC with certificates,-202,0,
+structural,mutant,Deployment+Runtime,50,0,5,530,700,700,700,Naive Union,170,0,
+structural,mutant,Deployment+Runtime,50,1,1,473,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-331,0,
+structural,mutant,Deployment+Runtime,50,1,2,489,282,282,282,Witness-Only Union|ECAC|ECAC with certificates,-207,0,
+structural,mutant,Deployment+Runtime,50,1,5,537,702,702,702,Naive Union,165,0,
+structural,mutant,Deployment+Runtime,50,3,1,487,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-341,0,
+structural,mutant,Deployment+Runtime,50,3,2,503,286,286,286,Witness-Only Union|ECAC|ECAC with certificates,-217,0,
+structural,mutant,Deployment+Runtime,50,3,5,551,706,706,706,Naive Union,155,0,
+structural,mutant,Deployment+Runtime,50,5,1,501,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-351,0,
+structural,mutant,Deployment+Runtime,50,5,2,517,290,290,290,Witness-Only Union|ECAC|ECAC with certificates,-227,0,
+structural,mutant,Deployment+Runtime,50,5,5,565,710,710,710,Naive Union,145,0,
+structural,mutant,Deployment+Runtime,50,10,1,536,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-376,0,
+structural,mutant,Deployment+Runtime,50,10,2,552,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-252,0,
+structural,mutant,Deployment+Runtime,50,10,5,600,720,720,720,Naive Union,120,0,
+structural,mutant,Deployment+Runtime,50,20,1,606,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-426,0,
+structural,mutant,Deployment+Runtime,50,20,2,622,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-302,0,
+structural,mutant,Deployment+Runtime,50,20,5,670,740,740,740,Naive Union,70,0,
+structural,mutant,Deployment+Runtime,75,0,1,691,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-551,0,
+structural,mutant,Deployment+Runtime,75,0,2,707,280,280,280,Witness-Only Union|ECAC|ECAC with certificates,-427,0,
+structural,mutant,Deployment+Runtime,75,0,5,755,700,700,700,Witness-Only Union|ECAC|ECAC with certificates,-55,0,
+structural,mutant,Deployment+Runtime,75,1,1,698,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-556,0,
+structural,mutant,Deployment+Runtime,75,1,2,714,282,282,282,Witness-Only Union|ECAC|ECAC with certificates,-432,0,
+structural,mutant,Deployment+Runtime,75,1,5,762,702,702,702,Witness-Only Union|ECAC|ECAC with certificates,-60,0,
+structural,mutant,Deployment+Runtime,75,3,1,712,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-566,0,
+structural,mutant,Deployment+Runtime,75,3,2,728,286,286,286,Witness-Only Union|ECAC|ECAC with certificates,-442,0,
+structural,mutant,Deployment+Runtime,75,3,5,776,706,706,706,Witness-Only Union|ECAC|ECAC with certificates,-70,0,
+structural,mutant,Deployment+Runtime,75,5,1,726,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-576,0,
+structural,mutant,Deployment+Runtime,75,5,2,742,290,290,290,Witness-Only Union|ECAC|ECAC with certificates,-452,0,
+structural,mutant,Deployment+Runtime,75,5,5,790,710,710,710,Witness-Only Union|ECAC|ECAC with certificates,-80,0,
+structural,mutant,Deployment+Runtime,75,10,1,761,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-601,0,
+structural,mutant,Deployment+Runtime,75,10,2,777,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-477,0,
+structural,mutant,Deployment+Runtime,75,10,5,825,720,720,720,Witness-Only Union|ECAC|ECAC with certificates,-105,0,
+structural,mutant,Deployment+Runtime,75,20,1,831,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-651,0,
+structural,mutant,Deployment+Runtime,75,20,2,847,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-527,0,
+structural,mutant,Deployment+Runtime,75,20,5,895,740,740,740,Witness-Only Union|ECAC|ECAC with certificates,-155,0,
+structural,mutant,Deployment+Runtime,100,0,1,916,140,140,140,Witness-Only Union|ECAC|ECAC with certificates,-776,0,
+structural,mutant,Deployment+Runtime,100,0,2,932,280,280,280,Witness-Only Union|ECAC|ECAC with certificates,-652,0,
+structural,mutant,Deployment+Runtime,100,0,5,980,700,700,700,Witness-Only Union|ECAC|ECAC with certificates,-280,0,
+structural,mutant,Deployment+Runtime,100,1,1,923,142,142,142,Witness-Only Union|ECAC|ECAC with certificates,-781,0,
+structural,mutant,Deployment+Runtime,100,1,2,939,282,282,282,Witness-Only Union|ECAC|ECAC with certificates,-657,0,
+structural,mutant,Deployment+Runtime,100,1,5,987,702,702,702,Witness-Only Union|ECAC|ECAC with certificates,-285,0,
+structural,mutant,Deployment+Runtime,100,3,1,937,146,146,146,Witness-Only Union|ECAC|ECAC with certificates,-791,0,
+structural,mutant,Deployment+Runtime,100,3,2,953,286,286,286,Witness-Only Union|ECAC|ECAC with certificates,-667,0,
+structural,mutant,Deployment+Runtime,100,3,5,1001,706,706,706,Witness-Only Union|ECAC|ECAC with certificates,-295,0,
+structural,mutant,Deployment+Runtime,100,5,1,951,150,150,150,Witness-Only Union|ECAC|ECAC with certificates,-801,0,
+structural,mutant,Deployment+Runtime,100,5,2,967,290,290,290,Witness-Only Union|ECAC|ECAC with certificates,-677,0,
+structural,mutant,Deployment+Runtime,100,5,5,1015,710,710,710,Witness-Only Union|ECAC|ECAC with certificates,-305,0,
+structural,mutant,Deployment+Runtime,100,10,1,986,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-826,0,
+structural,mutant,Deployment+Runtime,100,10,2,1002,300,300,300,Witness-Only Union|ECAC|ECAC with certificates,-702,0,
+structural,mutant,Deployment+Runtime,100,10,5,1050,720,720,720,Witness-Only Union|ECAC|ECAC with certificates,-330,0,
+structural,mutant,Deployment+Runtime,100,20,1,1056,180,180,180,Witness-Only Union|ECAC|ECAC with certificates,-876,0,
+structural,mutant,Deployment+Runtime,100,20,2,1072,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-752,0,
+structural,mutant,Deployment+Runtime,100,20,5,1120,740,740,740,Witness-Only Union|ECAC|ECAC with certificates,-380,0,
+structural,mutant,Source+Deployment+Runtime,0,0,1,16,139,139,139,Naive Union,123,0,
+structural,mutant,Source+Deployment+Runtime,0,0,2,32,278,278,278,Naive Union,246,0,
+structural,mutant,Source+Deployment+Runtime,0,0,5,80,695,695,695,Naive Union,615,0,
+structural,mutant,Source+Deployment+Runtime,0,1,1,23,141,141,141,Naive Union,118,0,
+structural,mutant,Source+Deployment+Runtime,0,1,2,39,280,280,280,Naive Union,241,0,
+structural,mutant,Source+Deployment+Runtime,0,1,5,87,697,697,697,Naive Union,610,0,
+structural,mutant,Source+Deployment+Runtime,0,3,1,37,145,145,145,Naive Union,108,0,
+structural,mutant,Source+Deployment+Runtime,0,3,2,53,284,284,284,Naive Union,231,0,
+structural,mutant,Source+Deployment+Runtime,0,3,5,101,701,701,701,Naive Union,600,0,
+structural,mutant,Source+Deployment+Runtime,0,5,1,51,149,149,149,Naive Union,98,0,
+structural,mutant,Source+Deployment+Runtime,0,5,2,67,288,288,288,Naive Union,221,0,
+structural,mutant,Source+Deployment+Runtime,0,5,5,115,705,705,705,Naive Union,590,0,
+structural,mutant,Source+Deployment+Runtime,0,10,1,86,159,159,159,Naive Union,73,0,
+structural,mutant,Source+Deployment+Runtime,0,10,2,102,298,298,298,Naive Union,196,0,
+structural,mutant,Source+Deployment+Runtime,0,10,5,150,715,715,715,Naive Union,565,0,
+structural,mutant,Source+Deployment+Runtime,0,20,1,156,179,179,179,Naive Union,23,0,
+structural,mutant,Source+Deployment+Runtime,0,20,2,172,318,318,318,Naive Union,146,0,
+structural,mutant,Source+Deployment+Runtime,0,20,5,220,735,735,735,Naive Union,515,0,
+structural,mutant,Source+Deployment+Runtime,1,0,1,26,140,140,140,Naive Union,114,0,
+structural,mutant,Source+Deployment+Runtime,1,0,2,42,279,279,279,Naive Union,237,0,
+structural,mutant,Source+Deployment+Runtime,1,0,5,90,696,696,696,Naive Union,606,0,
+structural,mutant,Source+Deployment+Runtime,1,1,1,33,142,142,142,Naive Union,109,0,
+structural,mutant,Source+Deployment+Runtime,1,1,2,49,281,281,281,Naive Union,232,0,
+structural,mutant,Source+Deployment+Runtime,1,1,5,97,698,698,698,Naive Union,601,0,
+structural,mutant,Source+Deployment+Runtime,1,3,1,47,146,146,146,Naive Union,99,0,
+structural,mutant,Source+Deployment+Runtime,1,3,2,63,285,285,285,Naive Union,222,0,
+structural,mutant,Source+Deployment+Runtime,1,3,5,111,702,702,702,Naive Union,591,0,
+structural,mutant,Source+Deployment+Runtime,1,5,1,61,150,150,150,Naive Union,89,0,
+structural,mutant,Source+Deployment+Runtime,1,5,2,77,289,289,289,Naive Union,212,0,
+structural,mutant,Source+Deployment+Runtime,1,5,5,125,706,706,706,Naive Union,581,0,
+structural,mutant,Source+Deployment+Runtime,1,10,1,96,160,160,160,Naive Union,64,0,
+structural,mutant,Source+Deployment+Runtime,1,10,2,112,299,299,299,Naive Union,187,0,
+structural,mutant,Source+Deployment+Runtime,1,10,5,160,716,716,716,Naive Union,556,0,
+structural,mutant,Source+Deployment+Runtime,1,20,1,166,180,180,180,Naive Union,14,0,
+structural,mutant,Source+Deployment+Runtime,1,20,2,182,319,319,319,Naive Union,137,0,
+structural,mutant,Source+Deployment+Runtime,1,20,5,230,736,736,736,Naive Union,506,0,
+structural,mutant,Source+Deployment+Runtime,2,0,1,36,141,141,141,Naive Union,105,0,
+structural,mutant,Source+Deployment+Runtime,2,0,2,52,280,280,280,Naive Union,228,0,
+structural,mutant,Source+Deployment+Runtime,2,0,5,100,697,697,697,Naive Union,597,0,
+structural,mutant,Source+Deployment+Runtime,2,1,1,43,143,143,143,Naive Union,100,0,
+structural,mutant,Source+Deployment+Runtime,2,1,2,59,282,282,282,Naive Union,223,0,
+structural,mutant,Source+Deployment+Runtime,2,1,5,107,699,699,699,Naive Union,592,0,
+structural,mutant,Source+Deployment+Runtime,2,3,1,57,147,147,147,Naive Union,90,0,
+structural,mutant,Source+Deployment+Runtime,2,3,2,73,286,286,286,Naive Union,213,0,
+structural,mutant,Source+Deployment+Runtime,2,3,5,121,703,703,703,Naive Union,582,0,
+structural,mutant,Source+Deployment+Runtime,2,5,1,71,151,151,151,Naive Union,80,0,
+structural,mutant,Source+Deployment+Runtime,2,5,2,87,290,290,290,Naive Union,203,0,
+structural,mutant,Source+Deployment+Runtime,2,5,5,135,707,707,707,Naive Union,572,0,
+structural,mutant,Source+Deployment+Runtime,2,10,1,106,161,161,161,Naive Union,55,0,
+structural,mutant,Source+Deployment+Runtime,2,10,2,122,300,300,300,Naive Union,178,0,
+structural,mutant,Source+Deployment+Runtime,2,10,5,170,717,717,717,Naive Union,547,0,
+structural,mutant,Source+Deployment+Runtime,2,20,1,176,181,181,181,Naive Union,5,0,
+structural,mutant,Source+Deployment+Runtime,2,20,2,192,320,320,320,Naive Union,128,0,
+structural,mutant,Source+Deployment+Runtime,2,20,5,240,737,737,737,Naive Union,497,0,
+structural,mutant,Source+Deployment+Runtime,5,0,1,66,144,144,144,Naive Union,78,0,
+structural,mutant,Source+Deployment+Runtime,5,0,2,82,283,283,283,Naive Union,201,0,
+structural,mutant,Source+Deployment+Runtime,5,0,5,130,700,700,700,Naive Union,570,0,
+structural,mutant,Source+Deployment+Runtime,5,1,1,73,146,146,146,Naive Union,73,0,
+structural,mutant,Source+Deployment+Runtime,5,1,2,89,285,285,285,Naive Union,196,0,
+structural,mutant,Source+Deployment+Runtime,5,1,5,137,702,702,702,Naive Union,565,0,
+structural,mutant,Source+Deployment+Runtime,5,3,1,87,150,150,150,Naive Union,63,0,
+structural,mutant,Source+Deployment+Runtime,5,3,2,103,289,289,289,Naive Union,186,0,
+structural,mutant,Source+Deployment+Runtime,5,3,5,151,706,706,706,Naive Union,555,0,
+structural,mutant,Source+Deployment+Runtime,5,5,1,101,154,154,154,Naive Union,53,0,
+structural,mutant,Source+Deployment+Runtime,5,5,2,117,293,293,293,Naive Union,176,0,
+structural,mutant,Source+Deployment+Runtime,5,5,5,165,710,710,710,Naive Union,545,0,
+structural,mutant,Source+Deployment+Runtime,5,10,1,136,164,164,164,Naive Union,28,0,
+structural,mutant,Source+Deployment+Runtime,5,10,2,152,303,303,303,Naive Union,151,0,
+structural,mutant,Source+Deployment+Runtime,5,10,5,200,720,720,720,Naive Union,520,0,
+structural,mutant,Source+Deployment+Runtime,5,20,1,206,184,184,184,Witness-Only Union|ECAC|ECAC with certificates,-22,0,
+structural,mutant,Source+Deployment+Runtime,5,20,2,222,323,323,323,Naive Union,101,0,
+structural,mutant,Source+Deployment+Runtime,5,20,5,270,740,740,740,Naive Union,470,0,
+structural,mutant,Source+Deployment+Runtime,10,0,1,116,149,149,149,Naive Union,33,0,
+structural,mutant,Source+Deployment+Runtime,10,0,2,132,288,288,288,Naive Union,156,0,
+structural,mutant,Source+Deployment+Runtime,10,0,5,180,705,705,705,Naive Union,525,0,
+structural,mutant,Source+Deployment+Runtime,10,1,1,123,151,151,151,Naive Union,28,0,
+structural,mutant,Source+Deployment+Runtime,10,1,2,139,290,290,290,Naive Union,151,0,
+structural,mutant,Source+Deployment+Runtime,10,1,5,187,707,707,707,Naive Union,520,0,
+structural,mutant,Source+Deployment+Runtime,10,3,1,137,155,155,155,Naive Union,18,0,
+structural,mutant,Source+Deployment+Runtime,10,3,2,153,294,294,294,Naive Union,141,0,
+structural,mutant,Source+Deployment+Runtime,10,3,5,201,711,711,711,Naive Union,510,0,
+structural,mutant,Source+Deployment+Runtime,10,5,1,151,159,159,159,Naive Union,8,0,
+structural,mutant,Source+Deployment+Runtime,10,5,2,167,298,298,298,Naive Union,131,0,
+structural,mutant,Source+Deployment+Runtime,10,5,5,215,715,715,715,Naive Union,500,0,
+structural,mutant,Source+Deployment+Runtime,10,10,1,186,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-17,0,
+structural,mutant,Source+Deployment+Runtime,10,10,2,202,308,308,308,Naive Union,106,0,
+structural,mutant,Source+Deployment+Runtime,10,10,5,250,725,725,725,Naive Union,475,0,
+structural,mutant,Source+Deployment+Runtime,10,20,1,256,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-67,0,
+structural,mutant,Source+Deployment+Runtime,10,20,2,272,328,328,328,Naive Union,56,0,
+structural,mutant,Source+Deployment+Runtime,10,20,5,320,745,745,745,Naive Union,425,0,
+structural,mutant,Source+Deployment+Runtime,15,0,1,166,154,154,154,Witness-Only Union|ECAC|ECAC with certificates,-12,0,
+structural,mutant,Source+Deployment+Runtime,15,0,2,182,293,293,293,Naive Union,111,0,
+structural,mutant,Source+Deployment+Runtime,15,0,5,230,710,710,710,Naive Union,480,0,
+structural,mutant,Source+Deployment+Runtime,15,1,1,173,156,156,156,Witness-Only Union|ECAC|ECAC with certificates,-17,0,
+structural,mutant,Source+Deployment+Runtime,15,1,2,189,295,295,295,Naive Union,106,0,
+structural,mutant,Source+Deployment+Runtime,15,1,5,237,712,712,712,Naive Union,475,0,
+structural,mutant,Source+Deployment+Runtime,15,3,1,187,160,160,160,Witness-Only Union|ECAC|ECAC with certificates,-27,0,
+structural,mutant,Source+Deployment+Runtime,15,3,2,203,299,299,299,Naive Union,96,0,
+structural,mutant,Source+Deployment+Runtime,15,3,5,251,716,716,716,Naive Union,465,0,
+structural,mutant,Source+Deployment+Runtime,15,5,1,201,164,164,164,Witness-Only Union|ECAC|ECAC with certificates,-37,0,
+structural,mutant,Source+Deployment+Runtime,15,5,2,217,303,303,303,Naive Union,86,0,
+structural,mutant,Source+Deployment+Runtime,15,5,5,265,720,720,720,Naive Union,455,0,
+structural,mutant,Source+Deployment+Runtime,15,10,1,236,174,174,174,Witness-Only Union|ECAC|ECAC with certificates,-62,0,
+structural,mutant,Source+Deployment+Runtime,15,10,2,252,313,313,313,Naive Union,61,0,
+structural,mutant,Source+Deployment+Runtime,15,10,5,300,730,730,730,Naive Union,430,0,
+structural,mutant,Source+Deployment+Runtime,15,20,1,306,194,194,194,Witness-Only Union|ECAC|ECAC with certificates,-112,0,
+structural,mutant,Source+Deployment+Runtime,15,20,2,322,333,333,333,Naive Union,11,0,
+structural,mutant,Source+Deployment+Runtime,15,20,5,370,750,750,750,Naive Union,380,0,
+structural,mutant,Source+Deployment+Runtime,20,0,1,216,159,159,159,Witness-Only Union|ECAC|ECAC with certificates,-57,0,
+structural,mutant,Source+Deployment+Runtime,20,0,2,232,298,298,298,Naive Union,66,0,
+structural,mutant,Source+Deployment+Runtime,20,0,5,280,715,715,715,Naive Union,435,0,
+structural,mutant,Source+Deployment+Runtime,20,1,1,223,161,161,161,Witness-Only Union|ECAC|ECAC with certificates,-62,0,
+structural,mutant,Source+Deployment+Runtime,20,1,2,239,300,300,300,Naive Union,61,0,
+structural,mutant,Source+Deployment+Runtime,20,1,5,287,717,717,717,Naive Union,430,0,
+structural,mutant,Source+Deployment+Runtime,20,3,1,237,165,165,165,Witness-Only Union|ECAC|ECAC with certificates,-72,0,
+structural,mutant,Source+Deployment+Runtime,20,3,2,253,304,304,304,Naive Union,51,0,
+structural,mutant,Source+Deployment+Runtime,20,3,5,301,721,721,721,Naive Union,420,0,
+structural,mutant,Source+Deployment+Runtime,20,5,1,251,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-82,0,
+structural,mutant,Source+Deployment+Runtime,20,5,2,267,308,308,308,Naive Union,41,0,
+structural,mutant,Source+Deployment+Runtime,20,5,5,315,725,725,725,Naive Union,410,0,
+structural,mutant,Source+Deployment+Runtime,20,10,1,286,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-107,0,
+structural,mutant,Source+Deployment+Runtime,20,10,2,302,318,318,318,Naive Union,16,0,
+structural,mutant,Source+Deployment+Runtime,20,10,5,350,735,735,735,Naive Union,385,0,
+structural,mutant,Source+Deployment+Runtime,20,20,1,356,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-157,0,
+structural,mutant,Source+Deployment+Runtime,20,20,2,372,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-34,0,
+structural,mutant,Source+Deployment+Runtime,20,20,5,420,755,755,755,Naive Union,335,0,
+structural,mutant,Source+Deployment+Runtime,30,0,1,316,169,169,169,Witness-Only Union|ECAC|ECAC with certificates,-147,0,
+structural,mutant,Source+Deployment+Runtime,30,0,2,332,308,308,308,Witness-Only Union|ECAC|ECAC with certificates,-24,0,
+structural,mutant,Source+Deployment+Runtime,30,0,5,380,725,725,725,Naive Union,345,0,
+structural,mutant,Source+Deployment+Runtime,30,1,1,323,171,171,171,Witness-Only Union|ECAC|ECAC with certificates,-152,0,
+structural,mutant,Source+Deployment+Runtime,30,1,2,339,310,310,310,Witness-Only Union|ECAC|ECAC with certificates,-29,0,
+structural,mutant,Source+Deployment+Runtime,30,1,5,387,727,727,727,Naive Union,340,0,
+structural,mutant,Source+Deployment+Runtime,30,3,1,337,175,175,175,Witness-Only Union|ECAC|ECAC with certificates,-162,0,
+structural,mutant,Source+Deployment+Runtime,30,3,2,353,314,314,314,Witness-Only Union|ECAC|ECAC with certificates,-39,0,
+structural,mutant,Source+Deployment+Runtime,30,3,5,401,731,731,731,Naive Union,330,0,
+structural,mutant,Source+Deployment+Runtime,30,5,1,351,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-172,0,
+structural,mutant,Source+Deployment+Runtime,30,5,2,367,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-49,0,
+structural,mutant,Source+Deployment+Runtime,30,5,5,415,735,735,735,Naive Union,320,0,
+structural,mutant,Source+Deployment+Runtime,30,10,1,386,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-197,0,
+structural,mutant,Source+Deployment+Runtime,30,10,2,402,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-74,0,
+structural,mutant,Source+Deployment+Runtime,30,10,5,450,745,745,745,Naive Union,295,0,
+structural,mutant,Source+Deployment+Runtime,30,20,1,456,209,209,209,Witness-Only Union|ECAC|ECAC with certificates,-247,0,
+structural,mutant,Source+Deployment+Runtime,30,20,2,472,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-124,0,
+structural,mutant,Source+Deployment+Runtime,30,20,5,520,765,765,765,Naive Union,245,0,
+structural,mutant,Source+Deployment+Runtime,40,0,1,416,179,179,179,Witness-Only Union|ECAC|ECAC with certificates,-237,0,
+structural,mutant,Source+Deployment+Runtime,40,0,2,432,318,318,318,Witness-Only Union|ECAC|ECAC with certificates,-114,0,
+structural,mutant,Source+Deployment+Runtime,40,0,5,480,735,735,735,Naive Union,255,0,
+structural,mutant,Source+Deployment+Runtime,40,1,1,423,181,181,181,Witness-Only Union|ECAC|ECAC with certificates,-242,0,
+structural,mutant,Source+Deployment+Runtime,40,1,2,439,320,320,320,Witness-Only Union|ECAC|ECAC with certificates,-119,0,
+structural,mutant,Source+Deployment+Runtime,40,1,5,487,737,737,737,Naive Union,250,0,
+structural,mutant,Source+Deployment+Runtime,40,3,1,437,185,185,185,Witness-Only Union|ECAC|ECAC with certificates,-252,0,
+structural,mutant,Source+Deployment+Runtime,40,3,2,453,324,324,324,Witness-Only Union|ECAC|ECAC with certificates,-129,0,
+structural,mutant,Source+Deployment+Runtime,40,3,5,501,741,741,741,Naive Union,240,0,
+structural,mutant,Source+Deployment+Runtime,40,5,1,451,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-262,0,
+structural,mutant,Source+Deployment+Runtime,40,5,2,467,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-139,0,
+structural,mutant,Source+Deployment+Runtime,40,5,5,515,745,745,745,Naive Union,230,0,
+structural,mutant,Source+Deployment+Runtime,40,10,1,486,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-287,0,
+structural,mutant,Source+Deployment+Runtime,40,10,2,502,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-164,0,
+structural,mutant,Source+Deployment+Runtime,40,10,5,550,755,755,755,Naive Union,205,0,
+structural,mutant,Source+Deployment+Runtime,40,20,1,556,219,219,219,Witness-Only Union|ECAC|ECAC with certificates,-337,0,
+structural,mutant,Source+Deployment+Runtime,40,20,2,572,358,358,358,Witness-Only Union|ECAC|ECAC with certificates,-214,0,
+structural,mutant,Source+Deployment+Runtime,40,20,5,620,775,775,775,Naive Union,155,0,
+structural,mutant,Source+Deployment+Runtime,50,0,1,516,189,189,189,Witness-Only Union|ECAC|ECAC with certificates,-327,0,
+structural,mutant,Source+Deployment+Runtime,50,0,2,532,328,328,328,Witness-Only Union|ECAC|ECAC with certificates,-204,0,
+structural,mutant,Source+Deployment+Runtime,50,0,5,580,745,745,745,Naive Union,165,0,
+structural,mutant,Source+Deployment+Runtime,50,1,1,523,191,191,191,Witness-Only Union|ECAC|ECAC with certificates,-332,0,
+structural,mutant,Source+Deployment+Runtime,50,1,2,539,330,330,330,Witness-Only Union|ECAC|ECAC with certificates,-209,0,
+structural,mutant,Source+Deployment+Runtime,50,1,5,587,747,747,747,Naive Union,160,0,
+structural,mutant,Source+Deployment+Runtime,50,3,1,537,195,195,195,Witness-Only Union|ECAC|ECAC with certificates,-342,0,
+structural,mutant,Source+Deployment+Runtime,50,3,2,553,334,334,334,Witness-Only Union|ECAC|ECAC with certificates,-219,0,
+structural,mutant,Source+Deployment+Runtime,50,3,5,601,751,751,751,Naive Union,150,0,
+structural,mutant,Source+Deployment+Runtime,50,5,1,551,199,199,199,Witness-Only Union|ECAC|ECAC with certificates,-352,0,
+structural,mutant,Source+Deployment+Runtime,50,5,2,567,338,338,338,Witness-Only Union|ECAC|ECAC with certificates,-229,0,
+structural,mutant,Source+Deployment+Runtime,50,5,5,615,755,755,755,Naive Union,140,0,
+structural,mutant,Source+Deployment+Runtime,50,10,1,586,209,209,209,Witness-Only Union|ECAC|ECAC with certificates,-377,0,
+structural,mutant,Source+Deployment+Runtime,50,10,2,602,348,348,348,Witness-Only Union|ECAC|ECAC with certificates,-254,0,
+structural,mutant,Source+Deployment+Runtime,50,10,5,650,765,765,765,Naive Union,115,0,
+structural,mutant,Source+Deployment+Runtime,50,20,1,656,229,229,229,Witness-Only Union|ECAC|ECAC with certificates,-427,0,
+structural,mutant,Source+Deployment+Runtime,50,20,2,672,368,368,368,Witness-Only Union|ECAC|ECAC with certificates,-304,0,
+structural,mutant,Source+Deployment+Runtime,50,20,5,720,785,785,785,Naive Union,65,0,
+structural,mutant,Source+Deployment+Runtime,75,0,1,766,214,214,214,Witness-Only Union|ECAC|ECAC with certificates,-552,0,
+structural,mutant,Source+Deployment+Runtime,75,0,2,782,353,353,353,Witness-Only Union|ECAC|ECAC with certificates,-429,0,
+structural,mutant,Source+Deployment+Runtime,75,0,5,830,770,770,770,Witness-Only Union|ECAC|ECAC with certificates,-60,0,
+structural,mutant,Source+Deployment+Runtime,75,1,1,773,216,216,216,Witness-Only Union|ECAC|ECAC with certificates,-557,0,
+structural,mutant,Source+Deployment+Runtime,75,1,2,789,355,355,355,Witness-Only Union|ECAC|ECAC with certificates,-434,0,
+structural,mutant,Source+Deployment+Runtime,75,1,5,837,772,772,772,Witness-Only Union|ECAC|ECAC with certificates,-65,0,
+structural,mutant,Source+Deployment+Runtime,75,3,1,787,220,220,220,Witness-Only Union|ECAC|ECAC with certificates,-567,0,
+structural,mutant,Source+Deployment+Runtime,75,3,2,803,359,359,359,Witness-Only Union|ECAC|ECAC with certificates,-444,0,
+structural,mutant,Source+Deployment+Runtime,75,3,5,851,776,776,776,Witness-Only Union|ECAC|ECAC with certificates,-75,0,
+structural,mutant,Source+Deployment+Runtime,75,5,1,801,224,224,224,Witness-Only Union|ECAC|ECAC with certificates,-577,0,
+structural,mutant,Source+Deployment+Runtime,75,5,2,817,363,363,363,Witness-Only Union|ECAC|ECAC with certificates,-454,0,
+structural,mutant,Source+Deployment+Runtime,75,5,5,865,780,780,780,Witness-Only Union|ECAC|ECAC with certificates,-85,0,
+structural,mutant,Source+Deployment+Runtime,75,10,1,836,234,234,234,Witness-Only Union|ECAC|ECAC with certificates,-602,0,
+structural,mutant,Source+Deployment+Runtime,75,10,2,852,373,373,373,Witness-Only Union|ECAC|ECAC with certificates,-479,0,
+structural,mutant,Source+Deployment+Runtime,75,10,5,900,790,790,790,Witness-Only Union|ECAC|ECAC with certificates,-110,0,
+structural,mutant,Source+Deployment+Runtime,75,20,1,906,254,254,254,Witness-Only Union|ECAC|ECAC with certificates,-652,0,
+structural,mutant,Source+Deployment+Runtime,75,20,2,922,393,393,393,Witness-Only Union|ECAC|ECAC with certificates,-529,0,
+structural,mutant,Source+Deployment+Runtime,75,20,5,970,810,810,810,Witness-Only Union|ECAC|ECAC with certificates,-160,0,
+structural,mutant,Source+Deployment+Runtime,100,0,1,1016,239,239,239,Witness-Only Union|ECAC|ECAC with certificates,-777,0,
+structural,mutant,Source+Deployment+Runtime,100,0,2,1032,378,378,378,Witness-Only Union|ECAC|ECAC with certificates,-654,0,
+structural,mutant,Source+Deployment+Runtime,100,0,5,1080,795,795,795,Witness-Only Union|ECAC|ECAC with certificates,-285,0,
+structural,mutant,Source+Deployment+Runtime,100,1,1,1023,241,241,241,Witness-Only Union|ECAC|ECAC with certificates,-782,0,
+structural,mutant,Source+Deployment+Runtime,100,1,2,1039,380,380,380,Witness-Only Union|ECAC|ECAC with certificates,-659,0,
+structural,mutant,Source+Deployment+Runtime,100,1,5,1087,797,797,797,Witness-Only Union|ECAC|ECAC with certificates,-290,0,
+structural,mutant,Source+Deployment+Runtime,100,3,1,1037,245,245,245,Witness-Only Union|ECAC|ECAC with certificates,-792,0,
+structural,mutant,Source+Deployment+Runtime,100,3,2,1053,384,384,384,Witness-Only Union|ECAC|ECAC with certificates,-669,0,
+structural,mutant,Source+Deployment+Runtime,100,3,5,1101,801,801,801,Witness-Only Union|ECAC|ECAC with certificates,-300,0,
+structural,mutant,Source+Deployment+Runtime,100,5,1,1051,249,249,249,Witness-Only Union|ECAC|ECAC with certificates,-802,0,
+structural,mutant,Source+Deployment+Runtime,100,5,2,1067,388,388,388,Witness-Only Union|ECAC|ECAC with certificates,-679,0,
+structural,mutant,Source+Deployment+Runtime,100,5,5,1115,805,805,805,Witness-Only Union|ECAC|ECAC with certificates,-310,0,
+structural,mutant,Source+Deployment+Runtime,100,10,1,1086,259,259,259,Witness-Only Union|ECAC|ECAC with certificates,-827,0,
+structural,mutant,Source+Deployment+Runtime,100,10,2,1102,398,398,398,Witness-Only Union|ECAC|ECAC with certificates,-704,0,
+structural,mutant,Source+Deployment+Runtime,100,10,5,1150,815,815,815,Witness-Only Union|ECAC|ECAC with certificates,-335,0,
+structural,mutant,Source+Deployment+Runtime,100,20,1,1156,279,279,279,Witness-Only Union|ECAC|ECAC with certificates,-877,0,
+structural,mutant,Source+Deployment+Runtime,100,20,2,1172,418,418,418,Witness-Only Union|ECAC|ECAC with certificates,-754,0,
+structural,mutant,Source+Deployment+Runtime,100,20,5,1220,835,835,835,Witness-Only Union|ECAC|ECAC with certificates,-385,0,
+reviewed targets,baseline,Bounded,0,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,0,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,0,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,0,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,0,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,0,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,0,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,0,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,0,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,0,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,0,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,0,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,0,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,0,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,0,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,0,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,0,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,0,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,1,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,1,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,1,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,1,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,1,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,1,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,1,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,1,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,1,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,1,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,1,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,1,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,1,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,1,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,1,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,1,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,1,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,1,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,2,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,2,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,2,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,2,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,2,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,2,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,2,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,2,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,2,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,2,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,2,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,2,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,2,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,2,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,2,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,2,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,2,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,2,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,5,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,5,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,5,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,5,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,5,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,5,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,5,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,5,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,5,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,5,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,5,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,5,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,5,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,5,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,5,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,5,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,5,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,5,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,10,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,10,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,10,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,10,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,10,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,10,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,10,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,10,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,10,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,10,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,10,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,10,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,10,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,10,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,10,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,10,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,10,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,10,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,15,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,15,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,15,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,15,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,15,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,15,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,15,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,15,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,15,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,15,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,15,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,15,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,15,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,15,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,15,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,15,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,15,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,15,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,20,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,20,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,20,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,20,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,20,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,20,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,20,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,20,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,20,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,20,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,20,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,20,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,20,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,20,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,20,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,20,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,20,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,20,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,30,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,30,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,30,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,30,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,30,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,30,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,30,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,30,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,30,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,30,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,30,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,30,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,30,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,30,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,30,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,30,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,30,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,30,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,40,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,40,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,40,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,40,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,40,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,40,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,40,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,40,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,40,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,40,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,40,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,40,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,40,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,40,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,40,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,40,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,40,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,40,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,50,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,50,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,50,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,50,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,50,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,50,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,50,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,50,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,50,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,50,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,50,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,50,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,50,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,50,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,50,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,50,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,50,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,50,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,75,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,75,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,75,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,75,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,75,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,75,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,75,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,75,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,75,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,75,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,75,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,75,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,75,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,75,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,75,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,75,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,75,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,75,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,100,0,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,100,0,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,100,0,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,100,1,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,100,1,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,100,1,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,100,3,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,100,3,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,100,3,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,100,5,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,100,5,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,100,5,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,100,10,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,100,10,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,100,10,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,baseline,Bounded,100,20,1,0,4,4,0,Naive Union|ECAC with certificates|ECAC with mutant outage,4,-4,0
+reviewed targets,baseline,Bounded,100,20,2,0,8,8,0,Naive Union|ECAC with certificates|ECAC with mutant outage,8,-8,0
+reviewed targets,baseline,Bounded,100,20,5,0,20,20,0,Naive Union|ECAC with certificates|ECAC with mutant outage,20,-20,0
+reviewed targets,mutant,Bounded,0,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,0,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,0,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,0,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,0,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,0,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,0,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,0,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,0,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,0,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,0,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,0,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,0,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,0,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,0,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,0,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,0,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,0,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,1,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,1,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,1,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,1,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,1,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,1,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,1,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,1,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,1,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,1,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,1,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,1,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,1,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,1,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,1,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,1,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,1,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,1,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,2,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,2,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,2,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,2,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,2,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,2,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,2,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,2,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,2,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,2,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,2,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,2,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,2,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,2,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,2,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,2,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,2,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,2,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,5,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,5,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,5,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,5,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,5,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,5,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,5,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,5,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,5,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,5,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,5,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,5,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,5,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,5,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,5,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,5,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,5,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,5,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,10,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,10,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,10,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,10,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,10,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,10,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,10,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,10,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,10,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,10,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,10,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,10,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,10,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,10,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,10,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,10,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,10,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,10,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,15,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,15,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,15,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,15,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,15,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,15,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,15,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,15,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,15,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,15,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,15,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,15,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,15,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,15,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,15,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,15,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,15,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,15,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,20,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,20,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,20,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,20,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,20,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,20,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,20,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,20,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,20,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,20,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,20,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,20,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,20,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,20,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,20,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,20,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,20,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,20,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,30,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,30,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,30,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,30,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,30,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,30,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,30,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,30,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,30,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,30,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,30,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,30,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,30,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,30,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,30,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,30,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,30,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,30,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,40,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,40,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,40,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,40,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,40,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,40,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,40,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,40,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,40,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,40,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,40,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,40,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,40,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,40,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,40,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,40,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,40,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,40,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,50,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,50,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,50,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,50,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,50,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,50,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,50,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,50,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,50,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,50,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,50,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,50,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,50,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,50,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,50,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,50,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,50,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,50,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,75,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,75,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,75,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,75,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,75,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,75,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,75,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,75,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,75,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,75,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,75,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,75,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,75,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,75,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,75,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,75,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,75,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,75,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,100,0,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,100,0,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,100,0,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,100,1,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,100,1,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,100,1,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,100,3,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,100,3,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,100,3,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,100,5,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,100,5,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,100,5,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,100,10,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,100,10,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,100,10,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15
+reviewed targets,mutant,Bounded,100,20,1,0,3,3,0,Naive Union|ECAC with certificates,3,-3,3
+reviewed targets,mutant,Bounded,100,20,2,0,6,6,0,Naive Union|ECAC with certificates,6,-6,6
+reviewed targets,mutant,Bounded,100,20,5,0,15,15,0,Naive Union|ECAC with certificates,15,-15,15

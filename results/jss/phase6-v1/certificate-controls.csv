@@ -1,0 +1,17 @@
+population,fixture,present,contract_type,verdict,reason,conflict
+synthetic,unavailable,False,REQUIRED_RELATION,UNKNOWN,INCOMPLETE_SCOPE,False
+synthetic,complete,False,REQUIRED_RELATION,VIOLATED,REQUIRED_ABSENT,False
+synthetic,mismatched,False,REQUIRED_RELATION,UNKNOWN,INCOMPLETE_SCOPE,False
+synthetic,contradictory,False,REQUIRED_RELATION,UNKNOWN,CONFLICT,True
+synthetic,unavailable,False,FORBIDDEN_RELATION,UNKNOWN,INCOMPLETE_SCOPE,False
+synthetic,complete,False,FORBIDDEN_RELATION,SATISFIED,OBLIGATIONS_MET,False
+synthetic,mismatched,False,FORBIDDEN_RELATION,UNKNOWN,INCOMPLETE_SCOPE,False
+synthetic,contradictory,False,FORBIDDEN_RELATION,UNKNOWN,CONFLICT,True
+synthetic,unavailable,True,REQUIRED_RELATION,SATISFIED,OBLIGATIONS_MET,False
+synthetic,complete,True,REQUIRED_RELATION,SATISFIED,OBLIGATIONS_MET,False
+synthetic,mismatched,True,REQUIRED_RELATION,SATISFIED,OBLIGATIONS_MET,False
+synthetic,contradictory,True,REQUIRED_RELATION,UNKNOWN,CONFLICT,True
+synthetic,unavailable,True,FORBIDDEN_RELATION,VIOLATED,FORBIDDEN_PRESENT,False
+synthetic,complete,True,FORBIDDEN_RELATION,VIOLATED,FORBIDDEN_PRESENT,False
+synthetic,mismatched,True,FORBIDDEN_RELATION,VIOLATED,FORBIDDEN_PRESENT,False
+synthetic,contradictory,True,FORBIDDEN_RELATION,UNKNOWN,CONFLICT,True
