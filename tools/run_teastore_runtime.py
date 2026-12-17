@@ -77,7 +77,7 @@ def configure(
             raise RuntimeError("Maven is missing from PATH.")
         cache = root / "workspaces" / "tools" / "teastore-maven"
         built = war_path(workspace, name)
-        stamp = built.with_suffix(".phase4.json")
+        stamp = built.with_suffix(".capture.json")
         key = {"patch": hash_file(root / f"mutations/patches/teastore/{mutation}.patch")}
         if not (stamp.is_file() and built.is_file() and
                 json.loads(stamp.read_bytes()) == {**key, "war": hash_file(built)}):
@@ -242,7 +242,7 @@ def main() -> None:
     parser.add_argument("--repeat-product", action="store_true")
     args = parser.parse_args()
     if args.capture_dir:
-        from execute_jss_phase4 import wait_for_slot
+        from execute_capture import wait_for_slot
         wait_for_slot(args.capture_dir)
     if args.mutation == "TS-M11" and args.repeat_product:
         parser.error("TS-M11 uses the standard tea workload.")

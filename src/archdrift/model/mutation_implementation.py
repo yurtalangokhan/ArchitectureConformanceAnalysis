@@ -211,10 +211,10 @@ def load_mutation_implementation_manifest(
 def load_corpus_manifest(
     root: Path, *, include_supplement: bool = True
 ) -> MutationImplementationManifest:
-    """Preserve the Phase 3 roster for replay and include the supplement for new work."""
-    folders = ["mutations", "mutations/jss/phase3-v1"]
+    """Preserve the source ablation roster for replay and include the supplement for new work."""
+    folders = ["mutations", "mutations/study/ablation-v1"]
     if include_supplement:
-        folders.append("mutations/jss/phase4-v2")
+        folders.append("mutations/study/acquisition-v2")
     return MutationImplementationManifest(
         implementations=tuple(
             entry

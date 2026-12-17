@@ -6,7 +6,7 @@ from io import StringIO
 from pathlib import Path
 
 RESULTS = Path(__file__).resolve().parents[1] / "results"
-CURRENT = "jss/phase5-v1"
+CURRENT = "study/evaluation-v1"
 SYSTEMS = {
     "astronomy-shop": "OpenTelemetry Astronomy Shop",
     "eshop": ".NET eShop",
@@ -32,8 +32,8 @@ def records(file: str, **filters: str) -> dict[str, Row]:
 def join_releases() -> dict[str, list[Row]]:
     catalog = records(f"{CURRENT}/mutation-catalog.csv")
     pooled = records("real-experiments/master/suite-summary.csv", evidence_mode="FUSED")
-    paired = records("jss/phase1-v1/paired-mutation-summary.csv", mode="FUSED")
-    expanded = records("jss/phase3-v1/ablations.csv", profile="expanded-v1", view=FULL)
+    paired = records("study/baseline-v1/paired-mutation-summary.csv", mode="FUSED")
+    expanded = records("study/ablation-v1/ablations.csv", profile="expanded-v1", view=FULL)
     baseline, mutant = (
         records(f"{CURRENT}/evidence-inventory.csv", role=role) for role in ("baseline", "mutant")
     )

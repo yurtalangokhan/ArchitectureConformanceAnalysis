@@ -1,4 +1,4 @@
-"""Offline Phase 2 comparison on the role-separated Phase 1 cohort."""
+"""Offline contract comparison comparison on the role-separated historical cohort."""
 
 from __future__ import annotations
 
@@ -104,7 +104,7 @@ def _report(
         return "N/A" if value is None else f"{value:.3f}"
 
     lines = [
-        "# JSS Phase 2 — ECAC and Naive Union",
+        "# contract comparison — ECAC and Naive Union",
         "",
         f"Offline comparison of {len(audits)} frozen pairs. Both methods receive the same "
         "reconstruction, contracts and intent. No frozen input certifies exhaustive absence.",
@@ -236,7 +236,7 @@ def _report(
             "It cannot measure empirical accuracy of certified absence or of other contract kinds. "
             "Shared captures and incomplete Astronomy Shop records limit attribution. "
             "See the [formal semantics](../../../docs/research/evidence-completeness.md) "
-            "and the [Phase 1 audit](../phase1-v1/empirical-validity-report.md).",
+            "and the [baseline audit](../baseline-v1/empirical-validity-report.md).",
             "",
         ]
     )

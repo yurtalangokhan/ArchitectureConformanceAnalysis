@@ -1,0 +1,22 @@
+{
+  "evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M07/acquisition.json": "astronomy-shop/AS-M07/compose.yaml",
+  "evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M08/acquisition.json": "astronomy-shop/AS-M08/compose.yaml",
+  "evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M09/acquisition.json": "astronomy-shop/AS-M09/compose.yaml",
+  "evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M10/acquisition.json": "astronomy-shop/baseline/compose.yaml",
+  "evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M11/acquisition.json": "astronomy-shop/AS-M11/compose.yaml",
+  "evidence/study/acquisition-v1/astronomy-shop/non-runtime/baseline/acquisition.json": "astronomy-shop/baseline/compose.yaml",
+  "evidence/study/acquisition-v1/eshop/non-runtime/ES-M06/acquisition.json": "eshop/ES-M06/Program.cs",
+  "evidence/study/acquisition-v1/eshop/non-runtime/ES-M07/acquisition.json": "eshop/ES-M07/Program.cs",
+  "evidence/study/acquisition-v1/eshop/non-runtime/ES-M08/acquisition.json": "eshop/ES-M08/Program.cs",
+  "evidence/study/acquisition-v1/eshop/non-runtime/ES-M09/acquisition.json": "eshop/ES-M09/Program.cs",
+  "evidence/study/acquisition-v1/eshop/non-runtime/ES-M10/acquisition.json": "eshop/baseline/Program.cs",
+  "evidence/study/acquisition-v1/eshop/non-runtime/ES-M11/acquisition.json": "eshop/ES-M11/Program.cs",
+  "evidence/study/acquisition-v1/eshop/non-runtime/baseline/acquisition.json": "eshop/baseline/Program.cs",
+  "evidence/study/acquisition-v1/teastore/non-runtime/TS-M06/acquisition.json": "teastore/TS-M06/docker-compose_default.yaml",
+  "evidence/study/acquisition-v1/teastore/non-runtime/TS-M07/acquisition.json": "teastore/TS-M07/docker-compose_default.yaml",
+  "evidence/study/acquisition-v1/teastore/non-runtime/TS-M08/acquisition.json": "teastore/TS-M08/docker-compose_default.yaml",
+  "evidence/study/acquisition-v1/teastore/non-runtime/TS-M09/acquisition.json": "teastore/TS-M09/docker-compose_default.yaml",
+  "evidence/study/acquisition-v1/teastore/non-runtime/TS-M10/acquisition.json": "teastore/baseline/docker-compose_default.yaml",
+  "evidence/study/acquisition-v1/teastore/non-runtime/baseline/acquisition.json": "teastore/baseline/docker-compose_default.yaml",
+  "evidence/study/acquisition-v2/teastore/non-runtime/TS-M11/acquisition.json": "teastore/TS-M11/docker-compose_default.yaml"
+}

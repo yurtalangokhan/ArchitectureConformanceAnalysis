@@ -1,0 +1,63 @@
+schema_version: '1.0'
+case_id: study-ES-M09
+system_id: eshop
+variant: ES-M09
+baseline_graph: cases/study/ablation-v1/eshop/baseline.yaml
+contract_document: cases/study/ablation-v1/eshop/contracts.yaml
+mutation_oracle: mutations/eshop/ES-M09.yaml
+components:
+- id: basket-api
+  type: SERVICE
+- id: catalog-api
+  type: SERVICE
+- id: eventbus
+  type: BROKER
+- id: external-http
+  type: EXTERNAL
+- id: identity-api
+  type: SERVICE
+- id: mobile-bff
+  type: GATEWAY
+- id: order-processor
+  type: SERVICE
+- id: ordering-api
+  type: SERVICE
+- id: payment-processor
+  type: SERVICE
+- id: postgres
+  type: DATASTORE
+- id: redis
+  type: DATASTORE
+- id: webapp
+  type: SERVICE
+- id: webhooks-api
+  type: SERVICE
+- id: webhooksclient
+  type: SERVICE
+aliases: []
+non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/acquisition-v1/eshop/non-runtime/ES-M09/observations.json
+baseline_non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/acquisition-v1/eshop/non-runtime/baseline/observations.json
+runtime:
+  otlp_files:
+  - evidence/study/acquisition-v1/eshop/runtime/shop/ES-M09-1/attempt-02/traces.otlp.json
+  baseline_otlp_files:
+  - evidence/study/acquisition-v1/eshop/runtime/shop/baseline/attempt-01/traces.otlp.json
+provenance_files:
+- evidence/study/acquisition-v1/eshop/non-runtime/baseline/acquisition.json
+- evidence/study/acquisition-v1/eshop/non-runtime/ES-M09/acquisition.json
+- cases/study/acquisition-v1/protocol.yaml
+- mutations/patches/eshop/ES-M09.patch
+- evidence/study/acquisition-v1/eshop/runtime/shop/baseline/attempt-01/start.json
+- evidence/study/acquisition-v1/eshop/runtime/shop/baseline/attempt-01/outcome.json
+- evidence/study/acquisition-v1/eshop/runtime/shop/baseline/attempt-01/execution.json
+- evidence/study/acquisition-v1/eshop/runtime/shop/ES-M09-1/attempt-02/start.json
+- evidence/study/acquisition-v1/eshop/runtime/shop/ES-M09-1/attempt-02/outcome.json
+- evidence/study/acquisition-v1/eshop/runtime/shop/ES-M09-1/attempt-02/execution.json

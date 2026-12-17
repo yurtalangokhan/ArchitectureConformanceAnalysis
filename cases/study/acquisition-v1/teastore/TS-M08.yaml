@@ -1,0 +1,51 @@
+schema_version: '1.0'
+case_id: study-TS-M08
+system_id: teastore
+variant: TS-M08
+baseline_graph: cases/study/ablation-v1/teastore/baseline.yaml
+contract_document: cases/study/ablation-v1/teastore/contracts.yaml
+mutation_oracle: mutations/teastore/TS-M08.yaml
+components:
+- id: auth
+  type: SERVICE
+- id: database
+  type: DATASTORE
+- id: image
+  type: SERVICE
+- id: loopback-host
+  type: EXTERNAL
+- id: persistence
+  type: SERVICE
+- id: recommender
+  type: SERVICE
+- id: registry
+  type: REGISTRY
+- id: webui
+  type: SERVICE
+aliases: []
+non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/acquisition-v1/teastore/non-runtime/TS-M08/observations.json
+baseline_non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/acquisition-v1/teastore/non-runtime/baseline/observations.json
+runtime:
+  otlp_files:
+  - evidence/study/acquisition-v1/teastore/runtime/tea/TS-M08-1/attempt-01/traces.otlp.json
+  baseline_otlp_files:
+  - evidence/study/acquisition-v1/teastore/runtime/tea/baseline/attempt-01/traces.otlp.json
+provenance_files:
+- evidence/study/acquisition-v1/teastore/non-runtime/baseline/acquisition.json
+- evidence/study/acquisition-v1/teastore/non-runtime/TS-M08/acquisition.json
+- cases/study/acquisition-v1/protocol.yaml
+- mutations/patches/teastore/TS-M08.patch
+- evidence/study/acquisition-v1/teastore/runtime/tea/baseline/attempt-01/start.json
+- evidence/study/acquisition-v1/teastore/runtime/tea/baseline/attempt-01/outcome.json
+- evidence/study/acquisition-v1/teastore/runtime/tea/baseline/attempt-01/execution.json
+- evidence/study/acquisition-v1/teastore/runtime/tea/TS-M08-1/attempt-01/start.json
+- evidence/study/acquisition-v1/teastore/runtime/tea/TS-M08-1/attempt-01/outcome.json
+- evidence/study/acquisition-v1/teastore/runtime/tea/TS-M08-1/attempt-01/execution.json

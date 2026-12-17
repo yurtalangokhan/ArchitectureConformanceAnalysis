@@ -1,0 +1,188 @@
+$ docker compose --project-directory E:\Repositories\PythonProjects\ArchitectureDrift\workspaces\mutants\astronomy-shop\AS-M07 -f E:\Repositories\PythonProjects\ArchitectureDrift\workspaces\mutants\astronomy-shop\AS-M07\compose.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\core\AS-M07-1\attempt-01\raw\profile.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\core\AS-M07-1\attempt-01\raw\readiness.yaml build frontend
+2026/12/16 23:24:20 http2: server: error reading preface from client //./pipe/docker_engine: file has already been closed
+#0 building with "default" instance using docker driver
+
+#1 [frontend internal] load build definition from Dockerfile
+#1 transferring dockerfile:
+#1 transferring dockerfile: 1.99kB 0.0s done
+#1 DONE 0.5s
+
+#2 [frontend internal] load metadata for docker.io/library/node:25.9.0-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370
+#2 DONE 0.0s
+
+#3 [frontend internal] load metadata for gcr.io/distroless/nodejs24-debian13:nonroot@sha256:bb6b03d81066993293a10feda7250e8e1cc034035fe9b61cfceededa7c8bf04d
+#3 DONE 1.4s
+
+#4 [frontend internal] load .dockerignore
+#4 transferring context: 464B 0.0s done
+#4 DONE 0.4s
+
+#5 [frontend] importing cache manifest from ghcr.io/open-telemetry/demo:3.1.0-frontend
+#5 DONE 0.0s
+
+#6 [frontend stage-2 1/7] FROM gcr.io/distroless/nodejs24-debian13:nonroot@sha256:bb6b03d81066993293a10feda7250e8e1cc034035fe9b61cfceededa7c8bf04d
+#6 DONE 0.0s
+
+#7 [frontend deps 1/5] FROM docker.io/library/node:25.9.0-slim@sha256:81db02c4b671288a03915da9534dbd54f96d0e7c24d80ccc54f5b36b2e684370
+#7 DONE 0.0s
+
+#8 [frontend internal] load build context
+#8 transferring context: 859.65kB 0.1s done
+#8 DONE 1.0s
+
+#9 [frontend deps 2/5] WORKDIR /app
+#9 CACHED
+
+#10 [frontend deps 3/5] COPY ./src/frontend/package.json package.json
+#10 CACHED
+
+#11 [frontend deps 4/5] COPY ./src/frontend/package-lock.json package-lock.json
+#11 CACHED
+
+#12 [frontend builder  5/20] RUN npm ci
+#12 CACHED
+
+#13 [frontend builder  6/20] COPY ./src/frontend/components/ components/
+#13 CACHED
+
+#14 [frontend builder  7/20] COPY ./src/frontend/gateways/ gateways/
+#14 DONE 4.7s
+
+#15 [frontend builder  8/20] COPY ./src/frontend/pages/ pages/
+#15 DONE 4.6s
+
+#16 [frontend builder  9/20] COPY ./src/frontend/protos/ protos/
+#16 DONE 4.6s
+
+#17 [frontend builder 10/20] COPY ./src/frontend/providers/ providers/
+#17 DONE 2.0s
+
+#18 [frontend builder 11/20] COPY ./src/frontend/services/ services/
+#18 DONE 2.1s
+
+#19 [frontend builder 12/20] COPY ./src/frontend/styles/ styles/
+#19 DONE 2.3s
+
+#20 [frontend builder 13/20] COPY ./src/frontend/types/ types/
+#20 DONE 2.0s
+
+#21 [frontend builder 14/20] COPY ./src/frontend/utils/enums/ utils/enums/
+#21 DONE 2.2s
+
+#22 [frontend builder 15/20] COPY ./src/frontend/utils/telemetry/ utils/telemetry/
+#22 DONE 2.2s
+
+#23 [frontend builder 16/20] COPY ./src/frontend/utils/imageLoader.js utils/imageLoader.js
+#23 DONE 1.7s
+
+#24 [frontend builder 17/20] COPY ./src/frontend/utils/Request.ts utils/Request.ts
+#24 DONE 1.4s
+
+#25 [frontend builder 18/20] COPY ./src/frontend/next.config.js next.config.js
+#25 DONE 1.7s
+
+#26 [frontend builder 19/20] COPY ./src/frontend/tsconfig.json tsconfig.json
+#26 DONE 1.7s
+
+#27 [frontend builder 20/20] RUN npm run build
+#27 18.24 
+#27 18.24 > frontend@0.1.0 build
+#27 18.24 > next build
+#27 18.24 
+#27 42.94 ▲ Next.js 16.3.5 (Turbopack)
+#27 43.46 ◇ injected env (0) from ../.env
+#27 43.47 ✓ Running next.config.js took 525ms
+#27 43.67 Attention: Next.js now collects completely anonymous telemetry regarding usage.
+#27 43.67 This information is used to shape Next.js' roadmap and prioritize features.
+#27 43.67 You can learn more, including how to opt-out if you'd not like to participate in this anonymous program, by visiting the following URL:
+#27 43.67 https://nextjs.org/telemetry
+#27 43.67 
+#27 47.47 
+#27 47.51   Running TypeScript ...
+#27 77.23   Finished TypeScript in 29.7s ...
+#27 77.23   Creating an optimized production build ...
+#27 77.76 ◇ injected env (0) from ../.env
+#27 112.6 ✓ Compiled successfully in 34.3s
+#27 112.6   Collecting page data using 11 workers ...
+#27 122.1 Warning: You have opted-out of Automatic Static Optimization due to `getInitialProps` in `pages/_app`. This does not opt-out pages with `getStaticProps`
+#27 122.1 Read more: https://nextjs.org/docs/messages/opt-out-auto-static-optimization
+#27 122.1 
+#27 122.1   Finalizing page optimization ...
+#27 122.8 
+#27 122.8 Route (pages)
+#27 122.8 ┌ ƒ /
+#27 122.8 ├   /_app
+#27 122.8 ├ ƒ /404
+#27 122.8 ├ ƒ /500
+#27 122.8 ├ ƒ /api/cart
+#27 122.8 ├ ƒ /api/checkout
+#27 122.8 ├ ƒ /api/currency
+#27 122.8 ├ ƒ /api/data
+#27 122.8 ├ ƒ /api/products
+#27 122.8 ├ ƒ /api/products/[productId]
+#27 122.8 ├ ƒ /api/recommendations
+#27 122.8 ├ ƒ /api/shipping
+#27 122.8 ├ ƒ /cart
+#27 122.8 ├ ƒ /cart/checkout/[orderId]
+#27 122.8 └ ƒ /product/[productId]
+#27 122.8 
+#27 122.8 ƒ  (Dynamic)  server-rendered on demand
+#27 122.8 
+#27 122.8 npm notice
+#27 122.8 npm notice New minor version of npm available! 11.12.1 -> 11.21.3
+#27 122.8 npm notice Changelog: https://github.com/npm/cli/releases/tag/v11.21.3
+#27 122.8 npm notice To update run: npm install -g npm@11.21.3
+#27 122.8 npm notice
+#27 DONE 127.4s
+
+#28 [frontend deps 5/5] RUN npm ci --omit=dev
+#28 CACHED
+
+#29 [frontend stage-2 2/7] WORKDIR /app
+#29 CACHED
+
+#30 [frontend stage-2 3/7] COPY --from=builder /app/.next/standalone/ ./
+#30 DONE 6.4s
+
+#31 [frontend stage-2 4/7] COPY --from=builder /app/.next/static/ .next/static/
+#31 DONE 2.3s
+
+#32 [frontend stage-2 5/7] COPY --from=deps /app/node_modules/ node_modules/
+$ docker compose --project-directory E:\Repositories\PythonProjects\ArchitectureDrift\workspaces\mutants\astronomy-shop\AS-M07 -f E:\Repositories\PythonProjects\ArchitectureDrift\workspaces\mutants\astronomy-shop\AS-M07\compose.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\core\AS-M07-1\attempt-01\raw\profile.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\core\AS-M07-1\attempt-01\raw\readiness.yaml down --volumes --remove-orphans
+Traceback (most recent call last):
+  File "E:\Repositories\PythonProjects\ArchitectureDrift\tools\run_astronomy_runtime.py", line 914, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "E:\Repositories\PythonProjects\ArchitectureDrift\tools\run_astronomy_runtime.py", line 641, in main
+    run_command(
+  File "E:\Repositories\PythonProjects\ArchitectureDrift\tools\run_astronomy_runtime.py", line 114, in run_command
+    process = subprocess.run(
+              ^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1228, in communicate
+    sts = self.wait(timeout=self._remaining_time(endtime))
+          ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1264, in wait
+    return self._wait(timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1593, in _wait
+    raise TimeoutExpired(self.args, timeout)
+subprocess.TimeoutExpired: Command '['docker', 'compose', '--project-directory', 'E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\astronomy-shop\\AS-M07', '-f', 'E:\\Repositories\\PythonProjects\\ArchitectureDrift\\workspaces\\mutants\\astronomy-shop\\AS-M07\\compose.yaml', '-f', 'E:\\Repositories\\PythonProjects\\ArchitectureDrift\\runtime\\astronomy\\compose.runtime.yaml', '-f', 'E:\\Repositories\\PythonProjects\\ArchitectureDrift\\results\\runtime\\phase4-v1\\core\\AS-M07-1\\attempt-01\\raw\\profile.yaml', '-f', 'E:\\Repositories\\PythonProjects\\ArchitectureDrift\\results\\runtime\\phase4-v1\\core\\AS-M07-1\\attempt-01\\raw\\readiness.yaml', 'build', 'frontend']' timed out after 600.0 seconds
+#32 DONE 423.5s
+
+#33 [frontend stage-2 6/7] COPY ./src/frontend/public/ public/
+#33 DONE 6.6s
+
+#34 [frontend stage-2 7/7] COPY ./src/frontend/utils/telemetry/Instrumentation.js Instrumentation.js
+#34 DONE 3.6s
+
+#35 [frontend] exporting to image
+#35 exporting layers
+#35 exporting layers 6.9s done
+#35 writing image sha256:5f08c62789e2b002c7b874fd70d54d0ec445d1523e7e42d47246978b6c477ed6
+#35 writing image sha256:5f08c62789e2b002c7b874fd70d54d0ec445d1523e7e42d47246978b6c477ed6 0.2s done
+#35 naming to docker.io/library/archdrift-phase4-frontend:as-m07
+#35 naming to docker.io/library/archdrift-phase4-frontend:as-m07 0.3s done
+#35 DONE 9.2s

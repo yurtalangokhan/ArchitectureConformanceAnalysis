@@ -1,0 +1,204 @@
+[INFO] Starting Kafka before the application dependency graph.
+$ docker compose --project-directory E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop -f E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop\compose.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop\compose.full.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.full.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\full\baseline\attempt-02\raw\profile.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\full\baseline\attempt-02\raw\readiness.yaml up -d --no-build kafka
+ Network archdrift-astronomy-shop-as-m10-baseline-attempt-02  Creating
+ Network archdrift-astronomy-shop-as-m10-baseline-attempt-02  Created
+ Container kafka  Creating
+ Container kafka  Created
+ Container kafka  Starting
+ Container kafka  Started
+[INFO] kafka health=starting
+[INFO] kafka health=healthy
+[OK] kafka healthy
+[INFO] Kafka is ready; starting Astronomy application services.
+$ docker compose --project-directory E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop -f E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop\compose.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop\compose.full.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.full.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\full\baseline\attempt-02\raw\profile.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\full\baseline\attempt-02\raw\readiness.yaml up -d --no-build frontend astronomy-db accounting
+ Container astronomy-db  Creating
+ Container valkey-cart  Creating
+ Container otel-collector  Creating
+ Container kafka  Running
+ Container flagd  Creating
+ Container valkey-cart  Created
+ Container flagd  Created
+ Container astronomy-db  Created
+ Container otel-collector  Created
+ Container quote  Creating
+ Container ad  Creating
+ Container cart  Creating
+ Container product-catalog  Creating
+ Container currency  Creating
+ Container email  Creating
+ Container shipping  Creating
+ Container image-provider  Creating
+ Container payment  Creating
+ Container accounting  Creating
+ Container quote  Created
+ Container shipping  Created
+ Container ad  Created
+ Container payment  Created
+ Container image-provider  Created
+ Container cart  Created
+ Container email  Created
+ Container product-catalog  Created
+ Container recommendation  Creating
+ Container accounting  Created
+ Container currency  Created
+ Container checkout  Creating
+ Container recommendation  Created
+ Container checkout  Created
+ Container frontend  Creating
+ Container frontend  Created
+ Container valkey-cart  Starting
+ Container astronomy-db  Starting
+ Container flagd  Starting
+ Container otel-collector  Starting
+ Container flagd  Started
+ Container otel-collector  Started
+ Container ad  Starting
+ Container shipping  Starting
+ Container kafka  Waiting
+ Container payment  Starting
+ Container image-provider  Starting
+ Container email  Starting
+ Container quote  Starting
+ Container currency  Starting
+ Container kafka  Healthy
+ Container accounting  Starting
+ Container valkey-cart  Started
+ Container valkey-cart  Waiting
+ Container astronomy-db  Started
+ Container astronomy-db  Waiting
+ Container email  Started
+ Container valkey-cart  Healthy
+ Container cart  Starting
+ Container currency  Started
+ Container image-provider  Started
+ Container quote  Started
+ Container ad  Started
+ Container shipping  Started
+ Container payment  Started
+ Container accounting  Started
+ Container cart  Started
+ Container astronomy-db  Healthy
+ Container product-catalog  Starting
+ Container product-catalog  Started
+ Container currency  Waiting
+ Container kafka  Waiting
+ Container payment  Waiting
+ Container email  Waiting
+ Container recommendation  Starting
+ Container currency  Healthy
+ Container email  Healthy
+ Container kafka  Healthy
+ Container recommendation  Started
+ Container payment  Healthy
+ Container checkout  Starting
+ Container checkout  Started
+ Container currency  Waiting
+ Container quote  Waiting
+ Container recommendation  Waiting
+ Container ad  Waiting
+ Container image-provider  Waiting
+ Container image-provider  Healthy
+ Container quote  Healthy
+ Container currency  Healthy
+ Container recommendation  Healthy
+ Container ad  Healthy
+ Container frontend  Starting
+ Container frontend  Started
+[INFO] checkout health=starting
+[INFO] checkout health=healthy
+[OK] checkout healthy
+[OK] frontend endpoint resolved: http://127.0.0.1:65277
+[OK] frontend ready
+[WAIT] checkout attempt 1 failed: HTTP 500: {"error":"Failed to place order."}
+[OK] deterministic checkout completed after 2 attempt(s)
+$ docker compose --project-directory E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop -f E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop\compose.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\subjects\astronomy-shop\compose.full.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\runtime\astronomy\compose.runtime.full.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\full\baseline\attempt-02\raw\profile.yaml -f E:\Repositories\PythonProjects\ArchitectureDrift\results\runtime\phase4-v1\full\baseline\attempt-02\raw\readiness.yaml down --volumes --remove-orphans
+ Container accounting  Stopping
+ Container frontend  Stopping
+ Container frontend  Stopped
+ Container frontend  Removing
+ Container accounting  Stopped
+ Container accounting  Removing
+ Container frontend  Removed
+ Container ad  Stopping
+ Container quote  Stopping
+ Container image-provider  Stopping
+ Container recommendation  Stopping
+ Container checkout  Stopping
+ Container accounting  Removed
+ Container checkout  Stopped
+ Container checkout  Removing
+ Container quote  Stopped
+ Container quote  Removing
+ Container checkout  Removed
+ Container shipping  Stopping
+ Container email  Stopping
+ Container payment  Stopping
+ Container cart  Stopping
+ Container kafka  Stopping
+ Container currency  Stopping
+ Container ad  Stopped
+ Container ad  Removing
+ Container quote  Removed
+ Container image-provider  Stopped
+ Container image-provider  Removing
+ Container ad  Removed
+ Container image-provider  Removed
+ Container email  Stopped
+ Container email  Removing
+ Container cart  Stopped
+ Container cart  Removing
+ Container shipping  Stopped
+ Container shipping  Removing
+ Container email  Removed
+ Container cart  Removed
+ Container valkey-cart  Stopping
+ Container shipping  Removed
+ Container recommendation  Stopped
+ Container recommendation  Removing
+ Container currency  Stopped
+ Container currency  Removing
+ Container currency  Removed
+ Container recommendation  Removed
+ Container product-catalog  Stopping
+ Container payment  Stopped
+ Container payment  Removing
+ Container kafka  Stopped
+ Container kafka  Removing
+ Container payment  Removed
+ Container valkey-cart  Stopped
+ Container valkey-cart  Removing
+ Container product-catalog  Stopped
+ Container product-catalog  Removing
+ Container kafka  Removed
+ Container valkey-cart  Removed
+ Container product-catalog  Removed
+ Container otel-collector  Stopping
+ Container flagd  Stopping
+ Container astronomy-db  Stopping
+ Container flagd  Stopped
+ Container flagd  Removing
+ Container flagd  Removed
+ Container astronomy-db  Stopped
+ Container astronomy-db  Removing
+ Container astronomy-db  Removed
+ Container otel-collector  Stopped
+ Container otel-collector  Removing
+ Container otel-collector  Removed
+ Network archdrift-astronomy-shop-as-m10-baseline-attempt-02  Removing
+ Network archdrift-astronomy-shop-as-m10-baseline-attempt-02  Removed
+Traceback (most recent call last):
+  File "E:\Repositories\PythonProjects\ArchitectureDrift\tools\run_astronomy_runtime.py", line 913, in <module>
+    raise SystemExit(main())
+                     ^^^^^^
+  File "E:\Repositories\PythonProjects\ArchitectureDrift\tools\run_astronomy_runtime.py", line 858, in main
+    stats = subprocess.run(
+            ^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 550, in run
+    stdout, stderr = process.communicate(input, timeout=timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1209, in communicate
+    stdout, stderr = self._communicate(input, endtime, timeout)
+                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\<user>\AppData\Local\Programs\Python\Python312\Lib\subprocess.py", line 1630, in _communicate
+    raise TimeoutExpired(self.args, orig_timeout)
+subprocess.TimeoutExpired: Command '['docker', 'exec', 'kafka', '/opt/kafka/bin/kafka-get-offsets.sh', '--bootstrap-server', 'localhost:9092', '--topic', 'accounting-receipts']' timed out after 60 seconds

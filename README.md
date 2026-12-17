@@ -6,9 +6,9 @@ ArchitectureDrift checks microservice architecture contracts using source code, 
 
 ## Findings
 
-Naive Union, Witness-Only Union and evidence-completeness-aware conformance (ECAC) detected **18 of 33 controlled mutations** with all three evidence families. Naive Union decided 157 of 173 mutant contract checks and incorrectly reported satisfaction on 10 of 35 expected violations. ECAC decided 34 checks and made that error once. Witness-Only Union and ECAC agreed across all seven structural views. See the [measured comparison](results/jss/phase6-v1/tables/primary.csv).
+Naive Union, Witness-Only Union and evidence-completeness-aware conformance (ECAC) detected **18 of 33 controlled mutations** with all three evidence families. Naive Union decided 157 of 173 mutant contract checks and incorrectly reported satisfaction on 10 of 35 expected violations. ECAC decided 34 checks and made that error once. Witness-Only Union and ECAC agreed across all seven structural views. See the [measured comparison](results/study/completeness-v1/tables/primary.csv).
 
-For a narrower question about explicitly declared dependencies, exhaustive inventories resolved [43 previously unknown decisions](results/jss/phase6-v1/tables/coverage.csv). Seven agreed with separate patch-based checks, including three removals. The other 36 have no independent accuracy label. [Expert review is pending](results/jss/phase6-v1/ground-truth-review-status.md).
+For a narrower question about explicitly declared dependencies, exhaustive inventories resolved [43 previously unknown decisions](results/study/completeness-v1/tables/coverage.csv). Seven agreed with separate patch-based checks, including three removals. The other 36 have no independent accuracy label. [Expert review is pending](results/study/completeness-v1/ground-truth-review-status.md).
 
 ## Experiments by system
 
@@ -35,8 +35,8 @@ Activate the environment with `.\.venv\Scripts\Activate.ps1` in PowerShell or `s
 ```sh
 python -m pip install -e .
 python tools/index_results.py --check
-python tools/run_jss_phase5.py --verify
-python tools/run_jss_phase6.py --verify
+python tools/run_evaluation.py --verify
+python tools/run_completeness.py --verify
 ```
 
 Offline verification needs no upstream checkouts, Docker or Semgrep. Use a Git checkout so that the collector configuration has the exact line endings recorded during evidence acquisition.
@@ -44,31 +44,31 @@ Offline verification needs no upstream checkouts, Docker or Semgrep. Use a Git c
 <details>
 <summary>Archived benchmark instructions and machine-verified summary</summary>
 
-<!-- phase5:start -->
-## JSS Phase 5
+<!-- evaluation:start -->
+## Paired structural evaluation
 
-The [empirical package](results/jss/phase5-v1/report.md) evaluates the
-[master suite](cases/jss/phase5-v1/master-suite.yaml) offline using paired baselines and mutants.
+The [empirical package](results/study/evaluation-v1/report.md) evaluates the
+[master suite](cases/study/evaluation-v1/master-suite.yaml) using paired baselines and mutants.
 The two methods detected **18/33 mutations (54.5%)** with all evidence families. Naive Union and ECAC respectively returned incorrect satisfaction on 10/35 and 1/35 expected violations. Decision coverage was 157/173 (90.8%) and 34/173 (19.7%).
 
-See the [trace sensitivity results](results/jss/phase5-v1/robustness-summary.csv),
-[performance measurements](results/jss/phase5-v1/performance.md) and
-[protocol and limitations](cases/jss/phase5-v1/method.md).
+See the [trace sensitivity results](results/study/evaluation-v1/robustness-summary.csv),
+[performance measurements](results/study/evaluation-v1/performance.md) and
+[protocol and limitations](cases/study/evaluation-v1/method.md).
 Verify the frozen release from the repository root or generate a fresh benchmark in a new directory.
 
 ```powershell
-.\.venv\Scripts\python.exe tools/run_jss_phase5.py --verify
-.\.venv\Scripts\python.exe tools/run_jss_phase5.py --output workspaces/phase5-reproduction
+.\.venv\Scripts\python.exe tools/run_evaluation.py --verify
+.\.venv\Scripts\python.exe tools/run_evaluation.py --output workspaces/evaluation-reproduction
 ```
-<!-- phase5:end -->
+<!-- evaluation:end -->
 
 </details>
 
 ## Interpreting the results
 
-A paired hit requires every expected structural edit and a newly observed violation of every target contract. Missing observations alone cannot establish removal. The [decision ledger](results/jss/phase5-v1/contract-decisions.csv) separates existing violations from changes. The [report](results/report.md) explains what the results establish and where the evidence remains incomplete.
+A paired hit requires every expected structural edit and a newly observed violation of every target contract. Missing observations alone cannot establish removal. The [decision ledger](results/study/evaluation-v1/contract-decisions.csv) separates existing violations from changes. The [report](results/report.md) explains what the results establish and where the evidence remains incomplete.
 
-For an example, follow [ES-M06](cases/jss/phase4-v1/eshop/ES-M06.yaml) from the [patch](mutations/patches/eshop/ES-M06.patch) through the [oracle](mutations/eshop/ES-M06.yaml) to the [eShop results](results/eshop/README.md). The deployment binding was removed while source code still described a potential call.
+For an example, follow [ES-M06](cases/study/acquisition-v1/eshop/ES-M06.yaml) from the [patch](mutations/patches/eshop/ES-M06.patch) through the [oracle](mutations/eshop/ES-M06.yaml) to the [eShop results](results/eshop/README.md). The deployment binding was removed while source code still described a potential call.
 
 ## Repository guide
 
@@ -78,7 +78,7 @@ For an example, follow [ES-M06](cases/jss/phase4-v1/eshop/ES-M06.yaml) from the 
 | [cases](cases/) | [Subject pins](cases/subjects.lock.yaml), suites, acquisition profiles and study protocols |
 | [evidence](evidence/) | Frozen observations, traces, execution records and separate synthetic fixtures |
 | [mutations](mutations/) | Mutation definitions, reviewed implementations and patches |
-| [contracts](contracts/) and [graphs](graphs/baseline/) | Original contracts and reference models. [Extension models](cases/jss/phase3-v1/) are versioned separately |
+| [contracts](contracts/) and [graphs](graphs/baseline/) | Original contracts and reference models. [Extension models](cases/study/ablation-v1/) are versioned separately |
 | [src/archdrift](src/archdrift/) | CLI, adapters, graph reconstruction, contract evaluation and scoring |
 | [tools](tools/), [rules](rules/) and [runtime](runtime/) | Offline replay, acquisition scripts, static analysis rules and collector configuration |
 | [tests](tests/) | Unit tests, synthetic fixtures and empirical regressions |

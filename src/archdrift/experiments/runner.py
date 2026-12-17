@@ -47,6 +47,7 @@ from archdrift.experiments.activation import (
 from archdrift.experiments.evidence_snapshot import (
     load_observation_snapshot,
 )
+from archdrift.experiments.recorded_paths import recorded_id
 from archdrift.model._validation import (
     normalize_identifier,
 )
@@ -604,10 +605,7 @@ def _collect_runtime_candidates(
 
         observations = OtelAdapter(
             trace_path,
-            artifact_id=repository_artifact_id(
-                root,
-                trace_path,
-            ),
+            artifact_id=recorded_id(repository_artifact_id(root, trace_path)),
             aliases=case.alias_map,
             node_types=case.node_types,
         ).collect()

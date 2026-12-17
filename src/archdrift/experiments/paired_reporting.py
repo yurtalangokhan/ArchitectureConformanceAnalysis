@@ -288,7 +288,7 @@ def _report(
     captures = [role for c in cases for role in (c.baseline, c.mutant)]
     recovered = {c.baseline.files.snapshot for c in cases if c.baseline_snapshot != "unavailable"}
     lines = [
-        "# JSS Phase 1 empirical validity report",
+        "# Baseline and mutant validity audit",
         "",
         f"Offline reanalysis of {len(cases)} frozen pairs. No workloads were run. "
         "The historical results retain the original pooled trace analysis. Each observation "

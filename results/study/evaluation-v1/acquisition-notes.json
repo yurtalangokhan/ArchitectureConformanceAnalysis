@@ -1,0 +1,40 @@
+{
+  "acquisition-v1": {
+    "appended_logs": {
+      "core/AS-M07-1/attempt-01": {
+        "final_sha256": "d4388dac35b16deeaf6de7ad43243e6e1af740024dc3b9f47efbcfa601f96b60",
+        "original_bytes": 8425,
+        "reason": "BuildKit continued writing after the Compose parent timed out. Verify the recorded prefix and the complete log independently."
+      }
+    },
+    "exclusions": {
+      "core/AS-M07-1/attempt-01": "The frontend build command exceeded 600 s while copying node_modules. No deployment or workload started. The isolated image finished exporting after the wrapper exited.",
+      "core/AS-M08-3/attempt-01": "HTTP readiness failed before workload. Compose reported port 33105 before TCP health. Docker later reported port 53499 on the same frontend container (05f84f1ca614). Resolve the published port from the running container after health.",
+      "core/baseline/attempt-01": "Compose rejected the email dependency after the Ruby port 6060 readiness window. The checkout workload never started. The server subsequently became ready. Payment also exhausted individual 5 s probe deadlines at 137 of 140 MiB.",
+      "core/baseline/attempt-02": "Frontend TCP health passed late during startup. No successful HTTP readiness response within the 300 s window with 5 s requests. Workload not started. Wait for container health before HTTP probes on retry.",
+      "full/baseline/attempt-01": "Kafka and storefront started. The checkout gRPC health probe failed 20 times in its 20 MiB container, including 5 s probe timeouts and port 5050 connection timeouts. No checkout workload started.",
+      "proxy/baseline/attempt-01": "Host interruption during deployment. The database was unhealthy after the interruption and Compose aborted before checkout. No workload was accepted.",
+      "shop/ES-M08-1/attempt-01": "The host queue timed out across the interruption before eShop deployment.",
+      "shop/ES-M09-1/attempt-01": "The host queue timed out across the interruption before eShop deployment.",
+      "tea-extra/TS-M10-3/attempt-01": "The original 840 s host queue limit expired before the mutant could be deployed. The separately completed variation baseline was preserved.",
+      "tea/TS-M07-1/attempt-01": "The 840 s queue deadline expired while the first Astronomy core deployment was still cleaning up. No deployment started.",
+      "tea/TS-M09-1/attempt-01": "The host queue timed out across the interruption before TeaStore deployment.",
+      "tea/TS-M10-1/attempt-01": "The host queue timed out across the interruption before TeaStore deployment."
+    },
+    "non_runtime": [
+      {
+        "reason": "Semgrep timed out on src/WebApp/Extensions/Extensions.cs for archdrift.dotnet.http-client-base-address. No partial snapshot admitted.",
+        "recovery": "Verified Phase 3 raw findings against locked baseline acquisition hashes and identical Git indexes with frozen service and rule settings. Re-scanned changed roots and resolved every role independently.",
+        "role": "baseline",
+        "status": "invalid",
+        "system": "eshop"
+      }
+    ]
+  },
+  "acquisition-v2": {
+    "exclusions": {},
+    "startup": {
+      "tea/baseline/attempt-01": "The web UI logged a canceled HTTP operation during cold startup. The database became ready after the web UI. The unmodified login loop made multiple requests before success. The full captured interval, including startup traffic, is retained.\n"
+    }
+  }
+}

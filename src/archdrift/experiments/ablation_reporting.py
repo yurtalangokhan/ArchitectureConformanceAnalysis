@@ -1,4 +1,4 @@
-"""Versioned Phase 3 outputs for the historical pairs and unexecuted extension."""
+"""Versioned source ablation outputs for the historical pairs and unexecuted extension."""
 
 import csv
 import json
@@ -140,7 +140,7 @@ def _rate(hits: int, total: int) -> str:
 def _report(roster: list[Row], groups: dict[tuple[str, str], list[PairedView]]) -> str:
     historical = sum(r["cohort"] == "historical" for r in roster)
     lines = [
-        "# JSS Phase 3 offline evidence ablations",
+        "# Evidence ablations on the original cohort",
         "",
         f"The [roster](corpus.csv) contains {len(roster)} controlled mutations. "
         f"Only the {historical} historical pairs contribute observations. "
@@ -213,7 +213,7 @@ def _report(roster: list[Row], groups: dict[tuple[str, str], list[PairedView]]) 
             "Unknown positives count against recall. Blank ratios have zero denominators.",
             "",
             "The [input inventory](inputs.json) identifies the replay inputs. The "
-            "[Phase 1 audit](../phase1-v1/empirical-validity-report.md) describes the shared "
+            "[baseline audit](../baseline-v1/empirical-validity-report.md) describes the shared "
             "traces and gaps in historical execution records. No view certifies complete absence.",
             "",
         ]

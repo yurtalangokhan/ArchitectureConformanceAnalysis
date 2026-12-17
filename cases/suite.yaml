@@ -6,7 +6,7 @@ metadata:
   purpose: >
     Cross-system controlled mutation evaluation comparing
     Non-Runtime, Runtime, and Fused architecture evidence.
-  revision: WP15-01
+  revision: fixtures-v1
 
 cases:
   - cases/astronomy-shop/AS-M01.yaml

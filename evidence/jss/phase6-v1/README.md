@@ -1,9 +1,0 @@
-# Pinned declaration inputs
-
-These are offline descriptor recoveries for the [Phase 6 protocol](../../../cases/jss/phase6-v1/protocol.yaml). No subject was built or run. [Bindings](bindings.json) maps each Phase 4 acquisition record to the exact descriptor bytes it authenticates. A shared file retains separate role metadata. Baseline bytes also serve unchanged, source-only variants. Mutant files under mutation IDs include the corresponding project patch. The [subject lock](../../../cases/subjects.lock.yaml) identifies upstream revisions.
-
-The [optional pin check](../../../tools/phase6_pins.py) reads Git blobs from the three local checkouts at the specified commits. It applies only descriptor hunks in private temporary directories, reproduces original CRLF checkout bytes and checks SHA-256 against the frozen acquisition records. It verifies every archived file including licenses byte for byte. No external checkout or Git process is required for standard replay.
-
-For Astronomy Shop the overlay and an address-only projection of the pinned defaults accompany the primary descriptor. The projection retains the upstream file digest, service address and port assignments and the frontend host. This is a syntactic import question under the pinned defaults. The actual process environment and alternative overrides remain open. For eShop, direct initializer references exclude infrastructure references and helper behavior. TeaStore's default file defines the explicit registry and service address slots. The [original observation snapshots](../phase4-v1/) supply the observations. The descriptor inventory never supplies observed edges.
-
-The upstream licenses accompany [Astronomy Shop](astronomy-shop/LICENSE), [eShop](eshop/LICENSE) and [TeaStore](teastore/LICENSE). Files under mutation IDs were modified by the [controlled patches](../../../mutations/patches/). The project license does not replace upstream terms.

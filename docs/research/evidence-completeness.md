@@ -4,7 +4,7 @@
 
 When does a reconstructed architecture justify a definitive contract verdict? The [integrated report](../../results/report.md) compares three decision rules and evaluates bounded declarations separately. The evaluators use the existing canonical graph, adapters, candidate normalization, set union, and evidence support. The graph key remains `(source, relation, target)`. Policies are explicit arguments outside the legacy contract documents. The historical comparisons below use the original 16 paired cases.
 
-The [comparison](../../results/jss/phase2-v1/comparison.md) uses the [historical suite](../../cases/jss/phase1-v1.yaml) and its verified role separation. The [decision file](../../results/jss/phase2-v1/assessments.json) identifies inputs by SHA-256 and records the implementation fingerprint. This is offline reanalysis. No new workloads, source scans or deployments are needed.
+The [comparison](../../results/study/contracts-v1/comparison.md) uses the [historical suite](../../cases/study/baseline-v1.yaml) and its verified role separation. The [decision file](../../results/study/contracts-v1/assessments.json) identifies inputs by SHA-256 and records the implementation fingerprint. This is offline reanalysis. No new workloads, source scans or deployments are needed.
 
 ## Claims and admissible evidence
 
@@ -32,7 +32,7 @@ A slice fixes all of the following.
 - One family identified by the proof record, one relation type, and the source and target. An explicitly null source means every source for that target. A null target means every target for that source. At least one component must be fixed.
 - The complete inventory of matching canonical identities, possibly empty, a nonempty justification and a proof record with artifact and locator. The caller must establish exhaustiveness for the entire selected family in this scope. A single descriptor does not close a family spanning multiple descriptors.
 
-A defensible example is an independently checked, exhaustive enumeration of a bounded declaration language over all designated artifacts. Runtime absence requires an independent argument that every relevant interaction within the claimed boundary would necessarily have been captured, retained, attributed and recognized. Endpoint coverage, clean execution, passing workloads, span counts, full sampling and successful parsing do not supply that argument. The original cohort supplies no completeness certificates. The [bounded declaration analysis](../../results/jss/phase6-v1/certificate-validation.csv) separately compares inventories from verified descriptors with the reconstructed observations. A direct binding certificate is valid only for the named declaration language.
+A defensible example is an independently checked, exhaustive enumeration of a bounded declaration language over all designated artifacts. Runtime absence requires an independent argument that every relevant interaction within the claimed boundary would necessarily have been captured, retained, attributed and recognized. Endpoint coverage, clean execution, passing workloads, span counts, full sampling and successful parsing do not supply that argument. The original cohort supplies no completeness certificates. The [bounded declaration analysis](../../results/study/completeness-v1/certificate-validation.csv) separately compares inventories from verified descriptors with the reconstructed observations. A direct binding certificate is valid only for the named declaration language.
 
 For an existential predicate Q, compare the observed identities and each applicable certified inventory on their intersection with Q. A symmetric difference marks the affected family and identities disputed. A certificate never inserts a relation. A certificate for a narrower slice can expose a conflict but cannot close a larger query.
 
@@ -77,7 +77,7 @@ The narrower intent tables report verdict distributions only. Historical connect
 
 ## Metrics
 
-The [CSV](../../results/jss/phase2-v1/comparison.csv) gives counts and unrounded ratios per method and view. The unit is one mutant–contract instance. There are 86 per view, comprising 16 model positives and 70 model negatives. Define the following table for the same labelled rows in each method.
+The [CSV](../../results/study/contracts-v1/comparison.csv) gives counts and unrounded ratios per method and view. The unit is one mutant–contract instance. There are 86 per view, comprising 16 model positives and 70 model negatives. Define the following table for the same labelled rows in each method.
 
 | Expected | VIOLATED | SATISFIED | UNKNOWN |
 |---|---:|---:|---:|
@@ -105,14 +105,14 @@ A zero denominator gives null in JSON, a blank CSV cell and N/A in the report. P
 
 Sound positive results depend on faithful adapters, correct endpoint resolution, canonical classification and correct role binding. The TeaStore datastore misclassification in the baseline audit illustrates this dependency. Sound negative results additionally require truthful, exhaustive slice inventories and compatible scopes. The evaluator validates structure, scope and contradictions. It cannot independently prove an inventory exhaustive. The current tests exercise certified absences and compound contracts with bounded fixtures. The historical cohort contains only prohibitions and communication restrictions. It supports no empirical claim about certified absence accuracy or the other four contract kinds.
 
-The [baseline audit](../../results/jss/phase1-v1/empirical-validity-report.md) documents reused baselines, incomplete execution provenance and acquisition limitations. Case counts are descriptive. Reused baseline observations are correlated. No model performance gain follows from a lower error count accompanied by more abstentions.
+The [baseline audit](../../results/study/baseline-v1/empirical-validity-report.md) documents reused baselines, incomplete execution provenance and acquisition limitations. Case counts are descriptive. Reused baseline observations are correlated. No model performance gain follows from a lower error count accompanied by more abstentions.
 
 ## Reproduction
 
 From the repository root with the existing development environment, run the following PowerShell commands.
 
 ```powershell
-.\.venv\Scripts\python.exe tools/run_jss_phase2.py
+.\.venv\Scripts\python.exe tools/run_contract_comparison.py
 .\.venv\Scripts\python.exe -m pytest tests/test_ecac.py
 .\.venv\Scripts\python.exe -m pytest
 .\.venv\Scripts\python.exe -m ruff check

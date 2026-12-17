@@ -374,7 +374,7 @@ def capture_deployment(
 def main() -> int:
     args = parse_args()
     if args.capture_dir:
-        from execute_jss_phase4 import wait_for_slot
+        from execute_capture import wait_for_slot
         wait_for_slot(args.capture_dir)
 
     root = args.project_root.resolve()
@@ -387,7 +387,7 @@ def main() -> int:
     dependencies = workspace / "node_modules"
     if args.capture_dir and args.variant == "baseline":
         # A separate AppHost path prevents reactivation of old persistent containers.
-        workspace = root / "workspaces/phase4/eshop-baseline"
+        workspace = root / "workspaces/acquisition/eshop-baseline"
         if not workspace.exists():
             workspace.parent.mkdir(exist_ok=True, parents=True)
             run_command(["git", "clone", "--local", "--no-checkout",

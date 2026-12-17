@@ -1,0 +1,66 @@
+schema_version: '1.0'
+case_id: study-AS-M10
+system_id: astronomy-shop
+variant: AS-M10
+baseline_graph: cases/study/ablation-v1/astronomy-shop/baseline.yaml
+contract_document: cases/study/ablation-v1/astronomy-shop/contracts.yaml
+mutation_oracle: mutations/astronomy-shop/AS-M10.yaml
+components:
+- id: accounting
+  type: SERVICE
+- id: ad
+  type: SERVICE
+- id: cart
+  type: SERVICE
+- id: checkout
+  type: SERVICE
+- id: currency
+  type: SERVICE
+- id: email
+  type: SERVICE
+- id: frontend
+  type: SERVICE
+- id: frontend-proxy
+  type: GATEWAY
+- id: kafka
+  type: BROKER
+- id: payment
+  type: SERVICE
+- id: product-catalog
+  type: SERVICE
+- id: public-ingress
+  type: EXTERNAL
+- id: quote
+  type: SERVICE
+- id: recommendation
+  type: SERVICE
+- id: shipping
+  type: SERVICE
+aliases: []
+non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M10/observations.json
+baseline_non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/acquisition-v1/astronomy-shop/non-runtime/baseline/observations.json
+runtime:
+  otlp_files:
+  - evidence/study/acquisition-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/traces.otlp.json
+  baseline_otlp_files:
+  - evidence/study/acquisition-v1/astronomy-shop/runtime/full/baseline/attempt-02/traces.otlp.json
+provenance_files:
+- evidence/study/acquisition-v1/astronomy-shop/non-runtime/baseline/acquisition.json
+- evidence/study/acquisition-v1/astronomy-shop/non-runtime/AS-M10/acquisition.json
+- cases/study/acquisition-v1/protocol.yaml
+- mutations/patches/astronomy-shop/AS-M10.patch
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/baseline/attempt-02/start.json
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/baseline/attempt-02/outcome.json
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/baseline/attempt-02/execution.json
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/start.json
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/outcome.json
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/AS-M10-1/attempt-01/execution.json
+- evidence/study/acquisition-v1/astronomy-shop/runtime/full/baseline/attempt-02/review.json

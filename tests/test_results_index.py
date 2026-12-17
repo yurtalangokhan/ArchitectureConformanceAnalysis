@@ -12,7 +12,7 @@ RESULTS = ROOT / "results"
 
 def test_system_indexes_cover_the_catalog_once() -> None:
     subprocess.run([sys.executable, "tools/index_results.py", "--check"], cwd=ROOT, check=True)
-    with (RESULTS / "jss/phase5-v1/mutation-catalog.csv").open(encoding="utf-8") as stream:
+    with (RESULTS / "study/evaluation-v1/mutation-catalog.csv").open(encoding="utf-8") as stream:
         catalog = list(csv.DictReader(stream))
 
     published = []
@@ -33,7 +33,7 @@ def test_integrated_report_tables_match_the_archives() -> None:
     def table(
         release: str, name: str, columns: tuple[str, ...] = (), **filters: str
     ) -> list[list[str]]:
-        path = RESULTS / "jss" / release / "tables" / f"{name}.csv"
+        path = RESULTS / "study" / release / "tables" / f"{name}.csv"
         with path.open(encoding="utf-8", newline="") as stream:
             return [
                 [row[k] for k in columns or tuple(row)]
@@ -47,7 +47,7 @@ def test_integrated_report_tables_match_the_archives() -> None:
         for block in report.split("\n\n")
         if block.startswith("|")
     ]
-    paired, scoped = "phase5-v1", "phase6-v1"
+    paired, scoped = "evaluation-v1", "completeness-v1"
     assert tables == [
         table(
             paired,

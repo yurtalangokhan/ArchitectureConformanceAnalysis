@@ -1,4 +1,4 @@
-"""Review and verify the JSS roster independently of observation and detection."""
+"""Review and verify the roster independently of observation and detection."""
 
 import json
 from pathlib import Path
@@ -9,6 +9,7 @@ from pydantic import BaseModel, ConfigDict
 from archdrift.analysis.ecac import Intent
 from archdrift.experiments.mutation_validation import validate_mutation_set
 from archdrift.experiments.paired import IMPLEMENTATIONS, LOCK
+from archdrift.experiments.recorded_paths import RECORDED_PARENT, recorded_id
 from archdrift.experiments.runner import CaseDefinition, GroundTruth, load_ground_truth
 from archdrift.experiments.static_profile import load_non_runtime_evidence_profile
 from archdrift.experiments.subjects import load_subject_lock
@@ -18,17 +19,17 @@ from archdrift.model.mutation_implementation import (
     load_mutation_implementation_manifest,
 )
 
-PLAN = Path("cases/jss/phase3-v1")
+PLAN = Path("cases/study/ablation-v1")
 PROFILE = PLAN / "expanded-v1.yaml"
 REVIEW = PLAN / "ground-truth-review.yaml"
-EXTENSION = Path("mutations/jss/phase3-v1/implementation-manifest.yaml")
+EXTENSION = Path("mutations/study/ablation-v1/implementation-manifest.yaml")
 FREEZE = PLAN / "specifications.lock.json"
-# Frozen Phase 3 and Phase 4 v1 roster. The separate supplement adds the eleventh TeaStore case.
+# The supplement adds the eleventh TeaStore case to this original roster.
 COUNTS = {"astronomy-shop": ("AS", 11), "eshop": ("ES", 11), "teastore": ("TS", 10)}
-SUPPLEMENT = Path("cases/jss/phase4-v2")
+SUPPLEMENT = Path("cases/study/acquisition-v2")
 SUPPLEMENT_LOCK = SUPPLEMENT / "specifications.lock.json"
 SUPPLEMENT_PLAN = SUPPLEMENT / "protocol.yaml"
-SUPPLEMENT_MANIFEST = Path("mutations/jss/phase4-v2/implementation-manifest.yaml")
+SUPPLEMENT_MANIFEST = Path("mutations/study/acquisition-v2/implementation-manifest.yaml")
 
 
 class SourceCheck(BaseModel):
@@ -64,7 +65,7 @@ def planned_case(root: Path, system: str, mid: str) -> CaseDefinition:
     profile = load_non_runtime_evidence_profile(root / PROFILE, subject_id=system)
     return CaseDefinition.model_validate(
         {
-            "case_id": f"jss-{mid}",
+            "case_id": f"study-{mid}",
             "system_id": system,
             "variant": mid,
             "baseline_graph": (PLAN / system / "baseline.yaml").as_posix(),
@@ -91,12 +92,15 @@ def specification_hashes(root: Path) -> dict[str, str]:
         paths.update(PLAN / system / name for name in ("baseline.yaml", "contracts.yaml"))
     for item in load_corpus_manifest(root, include_supplement=False).implementations:
         paths.update([Path(item.patch), Path(item.oracle)])
-    return {p.as_posix(): digest_file(root=root, path=root / p).sha256 for p in sorted(paths)}
+    return {
+        recorded_id(p.as_posix()): digest_file(root=root, path=root / p).sha256
+        for p in sorted(paths)
+    }
 
 
 def verify_freeze(root: Path) -> None:
     if json.loads((root / FREEZE).read_bytes()) != specification_hashes(root):
-        raise ValueError("Frozen Phase 3 inputs changed. Use a new version.")
+        raise ValueError("Frozen source ablation inputs changed. Use a new version.")
 
 
 def supplement_hashes(root: Path) -> dict[str, str]:
@@ -106,14 +110,17 @@ def supplement_hashes(root: Path) -> dict[str, str]:
         raise ValueError("Unexpected supplement")
     paths = (
         FREEZE,
-        Path("results/jss/phase4-v1/hashes.json"),
+        RECORDED_PARENT,
         SUPPLEMENT_MANIFEST,
         SUPPLEMENT_PLAN,
         SUPPLEMENT / "teastore/contracts.yaml",
         Path(item.oracle),
         Path(item.patch),
     )
-    return {p.as_posix(): digest_file(root=root, path=root / p).sha256 for p in sorted(paths)}
+    return {
+        recorded_id(p.as_posix()): digest_file(root=root, path=root / p).sha256
+        for p in sorted(paths)
+    }
 
 
 def validate_supplement(root: Path) -> GroundTruth:
@@ -142,12 +149,12 @@ def validate_supplement(root: Path) -> GroundTruth:
 
 def require_fresh_case(root: Path, system: str, mutation: str) -> None:
     if (system, mutation) == ("teastore", "TS-M11"):
-        if (root / "results/jss/phase4-v2/hashes.json").exists():
+        if (root / "results/study/acquisition-v2/hashes.json").exists():
             raise ValueError("TS-M11 is frozen. Use offline verification.")
         validate_supplement(root)
         return
     if mutation not in extension_ids(root, system):
-        raise ValueError(f"Only new JSS implementations can be executed: {system}/{mutation}")
+        raise ValueError(f"Only new study implementations can be executed: {system}/{mutation}")
     verify_freeze(root)
 
 

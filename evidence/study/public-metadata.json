@@ -1,0 +1,97 @@
+{
+  "evidence/study/acquisition-v1/astronomy-shop/runtime/core/AS-M07-1/attempt-01/run.log.txt": {
+    "public_sha256": "fa4ac46774c8e92077584b88d5d72ba0629cefeb46a657e4c3e3556e58199288",
+    "recorded_sha256": "d4388dac35b16deeaf6de7ad43243e6e1af740024dc3b9f47efbcfa601f96b60",
+    "user_path_replacements": 4
+  },
+  "evidence/study/acquisition-v1/astronomy-shop/runtime/full/baseline/attempt-02/run.log.txt": {
+    "public_sha256": "337ac68d1911780d2aa4e30abc527abdf8f2e0d33afde0eafe9863b070d3f516",
+    "recorded_sha256": "68fd017255d0c1f1a244185b2fd62e550a23fe2f635947ca2fb26e8a2747f100",
+    "user_path_replacements": 3
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea-extra/TS-M10-3/attempt-01/start.json": {
+    "public_sha256": "11f5483a859fb2cd4e662c5c9fd107fe95840789823ca9ec1b37a1400dd5dd64",
+    "recorded_sha256": "fa82a7c34ab0471e7c0ecd500739c211a99a624eaa39b84c627fb235fedc12d0",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea-extra/TS-M10-3/attempt-02/start.json": {
+    "public_sha256": "1fbe57ec4c31b1367def1e9893f4161613adc4939beb598026fb57ad56481453",
+    "recorded_sha256": "d10dd5449b1fe9220bc4735eca2290ee799b93a1fab302681400e31f877ad469",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea-extra/baseline/attempt-01/start.json": {
+    "public_sha256": "9495a52d4183d9343e9d92d8c9bebe18664f13e7e93531ac22d12ae4133c4157",
+    "recorded_sha256": "71960011d6467c95446891caeeb76fce37ba1848bcf7ca5b2576daf2bc516e68",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M06-1/attempt-01/start.json": {
+    "public_sha256": "39671f88db72aca0f915013b5083654f37e3494f443e1a0778992304d3c1059a",
+    "recorded_sha256": "61d3d0dfc0d2af6fd72a1b52904cb0d2728c7a1c5a87d09a3d7a4f4643e4c6e3",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M07-1/attempt-01/start.json": {
+    "public_sha256": "ccb817ec063ba426d48184c4700ba71761908320072963cef8d84e4d82587ab3",
+    "recorded_sha256": "2deb1eb08ce7df58907e8c3df37b1b20a41e760542ebca4867a931295cb07549",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M07-1/attempt-02/start.json": {
+    "public_sha256": "bcc9c3bb36daad29f327b3dd38cce44e28799b61c75ad12726fc63acdac448b3",
+    "recorded_sha256": "96975b8c09220a5c607e27fbe11bba07567ece1241874fc97591433433abd9dc",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M08-1/attempt-01/start.json": {
+    "public_sha256": "feeb98d0781bea6aa456e821a2f8b6998201d5a5f79e6b52245f4d38336eb372",
+    "recorded_sha256": "ff6e28d0e0cd812f824caa377efd744026c5d27e3daf02360e3b4aa097c57b68",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M09-1/attempt-01/start.json": {
+    "public_sha256": "076fb487d91f0999345c8c70447853eab53c87fa1f43ff70ce25c8ec9b63b320",
+    "recorded_sha256": "421d9276025e1484c4bc62b325774801f4055bb0bd9513327400000ed08d18dd",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M09-1/attempt-02/start.json": {
+    "public_sha256": "4412d33fd1b619356d5463986fab99a7ef48c50cf8795da067e5b2d9e634c0c9",
+    "recorded_sha256": "81a677a8835442ffcafbea769082b2ad9cdabed795e66a6bca0567b17765ba50",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M10-1/attempt-01/start.json": {
+    "public_sha256": "3e1c299b31bdf38b598db10c906c18326ddd2679a1d78a363804426703374275",
+    "recorded_sha256": "452f58f85337aba38c94a34db3e3c1b1ca4486187a97a5965a661fcd8bc9e5bd",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M10-1/attempt-02/start.json": {
+    "public_sha256": "9dc19ad4cdcea8d5a3d3b9411dbed819fd796adb2598549908fd37cc709c55b9",
+    "recorded_sha256": "83eb76a400deba358a851e677c70cc1a119d63e8861e65558ec75b89a4e46753",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/TS-M10-2/attempt-01/start.json": {
+    "public_sha256": "c0a258f09ce01c984e6af90a3e05fcc30e418c74a03581ccb59bd8239d0bc067",
+    "recorded_sha256": "2e3226f081eed5f8f4a25a53692b298b9593593c6f57bc8d2563456395decfd7",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v1/teastore/runtime/tea/baseline/attempt-01/start.json": {
+    "public_sha256": "2144bde311ed36c670c3eefb974c2ec7a29f75f6c1dd6834f2e270d92b5f6818",
+    "recorded_sha256": "7a1ea4d490b206dbffefc6845d9ff16b353387fbfab8e16b11188ae40dcaae74",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v2/teastore/runtime/tea/TS-M11-1/attempt-01/start.json": {
+    "public_sha256": "7430e06a674ce1fee4e8ff8938225084786f4ddfa462b1e2f27696066bf7fdc0",
+    "recorded_sha256": "6fd44472ddde8763ebca6efd9472dfe252843c03fcacfd2fe57598bb521ff9c2",
+    "user_path_replacements": 1
+  },
+  "evidence/study/acquisition-v2/teastore/runtime/tea/baseline/attempt-01/start.json": {
+    "public_sha256": "db953b5e3827a37aecf2a40d82745ed95da13332c90d585462ec36436ead2016",
+    "recorded_sha256": "169f5df6398cd8a9dfad451a3d5897fd4505a0e43626ba979dac0baebb387ec3",
+    "user_path_replacements": 1
+  },
+  "results/study/acquisition-v1/attempts.json": {
+    "public_sha256": "7c1d52096399c34be50e92f53174c9fa7c25495adc2bd1e75b33b0f133b1a1f7",
+    "recorded_sha256": "94a2622c64138f63fff272fc6d13fd4934c340e4e74ee4861f12aa22c32c06c4",
+    "user_path_replacements": 13
+  },
+  "results/study/acquisition-v2/attempts.json": {
+    "public_sha256": "f20fe5c4ad78fe91b52c060cbbbc5fe614372f5a5415774a179d226a4d1caf5d",
+    "recorded_sha256": "2d7f59ba084f2a2761643268fa46ebaa5f5e943b617f86de6472b934e1e9181e",
+    "user_path_replacements": 2
+  }
+}

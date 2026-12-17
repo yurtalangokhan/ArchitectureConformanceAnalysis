@@ -1,0 +1,51 @@
+schema_version: '1.0'
+case_id: eshop-real-ES-M01
+system_id: eshop
+variant: ES-M01
+baseline_graph: graphs/baseline/eshop/baseline.yaml
+contract_document: contracts/eshop.yaml
+mutation_oracle: mutations/eshop/ES-M01.yaml
+components:
+- id: basket-api
+  type: SERVICE
+- id: catalog-api
+  type: SERVICE
+- id: eventbus
+  type: BROKER
+- id: identity-api
+  type: SERVICE
+- id: order-processor
+  type: SERVICE
+- id: ordering-api
+  type: SERVICE
+- id: payment-processor
+  type: SERVICE
+- id: postgres
+  type: DATASTORE
+- id: redis
+  type: DATASTORE
+- id: webapp
+  type: SERVICE
+- id: webhooks-api
+  type: SERVICE
+- id: webhooksclient
+  type: SERVICE
+aliases: []
+non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/real/experiments/eshop/ES-M01/non-runtime/observations.json
+baseline_non_runtime:
+  compose_files: []
+  aspire_files: []
+  observation_files:
+  - evidence/study/baseline-v1/eshop/observations.json
+runtime:
+  otlp_files:
+  - evidence/real/experiments/eshop/ES-M01/runtime/mutant.otlp.json
+  baseline_otlp_files:
+  - evidence/real/experiments/eshop/ES-M01/runtime/baseline.otlp.json
+provenance_files:
+- evidence/real/experiments/eshop/ES-M01/runtime/baseline.execution.json
+- evidence/real/experiments/eshop/ES-M01/runtime/mutant.execution.json

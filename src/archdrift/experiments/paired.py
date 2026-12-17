@@ -1,4 +1,4 @@
-"""Integrity checks and independent reconstruction for the frozen JSS cohort."""
+"""Integrity checks and independent reconstruction for the frozen cohort."""
 
 from __future__ import annotations
 
@@ -12,6 +12,7 @@ from pydantic import BaseModel, ConfigDict, model_validator
 
 from archdrift.adapters.base import resolve_repository_path
 from archdrift.experiments.evidence_snapshot import load_observation_snapshot
+from archdrift.experiments.recorded_paths import recorded_id
 from archdrift.experiments.runner import (
     CaseDefinition,
     ExperimentConsistencyError,
@@ -30,8 +31,8 @@ from archdrift.experiments.suite import (
 from archdrift.model.mutation_implementation import load_mutation_implementation_manifest
 from archdrift.model.observation import NormalizedNodeObservation
 
-SUITE = "cases/jss/phase1-v1.yaml"
-REVIEW = "cases/jss/reference-review.yaml"
+SUITE = "cases/study/baseline-v1.yaml"
+REVIEW = "cases/study/reference-review.yaml"
 MASTER = "results/real-experiments/master"
 LOCK = "cases/subjects.lock.yaml"
 IMPLEMENTATIONS = "mutations/implementation-manifest.yaml"
@@ -182,7 +183,8 @@ def _verified_snapshot(
         or record["system_id"] != subject.id
         or record["repository"] != subject.repository
         or record["profile"] != profile.model_dump(mode="json")
-        or record["snapshot"] != digest_file(root=root, path=path).model_dump()
+        or record["snapshot"]
+        != {**digest_file(root=root, path=path).model_dump(), "path": recorded_id(snapshot)}
     ):
         return False
     for item in record["inputs"]:
@@ -215,7 +217,7 @@ def audit_suite(root: Path) -> tuple[Inventory, list[CaseDefinition]]:
         tuple(p.case_file for p in suite.cases) != master.cases
         or tuple(row["case_file"] for row in frozen["cases"]) != master.cases
     ):
-        raise ExperimentConsistencyError("JSS roster differs from historical master")
+        raise ExperimentConsistencyError("roster differs from historical master")
     subjects = {s.id: s for s in load_subject_lock(root / LOCK).subjects}
     implementations = load_mutation_implementation_manifest(root / IMPLEMENTATIONS)
     artifacts = {

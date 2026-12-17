@@ -18,13 +18,13 @@
 /cases/real-evidence.yaml text eol=crlf
 /rules/semgrep/packs/*.yaml text eol=crlf
 /mutations/implementation-manifest.yaml text eol=crlf
-/mutations/jss/** text eol=lf
-/cases/jss/** text eol=lf
-/evidence/jss/** text eol=lf
-/evidence/jss/phase4-v1/*/runtime/** -text
-/evidence/jss/phase4-v2/*/runtime/** -text
-/evidence/jss/phase6-v1/** -text
-/results/jss/** text eol=lf
+/mutations/study/** text eol=lf
+/cases/study/** text eol=lf
+/evidence/study/** text eol=lf
+/evidence/study/acquisition-v1/*/runtime/** -text whitespace=cr-at-eol
+/evidence/study/acquisition-v2/*/runtime/** -text whitespace=cr-at-eol
+/evidence/study/completeness-v1/** -text whitespace=cr-at-eol
+/results/study/** text eol=lf
 /results/real-experiments/master/suite-manifest.json text eol=crlf
 /results/real-experiments/master/suite-summary.csv text eol=crlf
 /mutations/patches/** -text

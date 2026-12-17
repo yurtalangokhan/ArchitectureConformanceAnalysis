@@ -479,7 +479,7 @@ def prepared_capture(
 def main() -> int:
     args = parse_args()
     if args.capture_dir:
-        from execute_jss_phase4 import wait_for_slot
+        from execute_capture import wait_for_slot
 
         wait_for_slot(args.capture_dir)
 
@@ -590,7 +590,7 @@ def main() -> int:
         service = profile.build_services[0]
         overrides += [
             f"  {service}:",
-            f"    image: archdrift-phase4-{service}:{args.mutation.lower()}",
+            f"    image: archdrift-capture-{service}:{args.mutation.lower()}",
         ]
     override = output_directory / "profile.yaml"
     override.write_text("\n".join(overrides) + "\n", encoding="utf-8")

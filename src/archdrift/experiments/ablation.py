@@ -33,7 +33,7 @@ from archdrift.model.mutation import MutationOracle
 from archdrift.model.source_static import StaticResolutionSet
 
 LABEL = {Intent.POTENTIAL: "Source", Intent.DECLARED: "Deployment", Intent.OBSERVED: "Runtime"}
-SOURCE_ROOT = Path("evidence/jss/phase3-v1")
+SOURCE_ROOT = Path("evidence/study/ablation-v1")
 Role = Literal["baseline", "mutant"]
 
 

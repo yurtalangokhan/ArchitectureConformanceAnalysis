@@ -131,7 +131,7 @@ def test_runtime_novelty_is_uncertain_even_if_endpoints_present() -> None:
 def test_unavailable_snapshot_is_listed_without_dropping_case(
     monkeypatch: pytest.MonkeyPatch,
 ) -> None:
-    missing = "evidence/jss/phase1-v1/teastore/observations.json"
+    missing = "evidence/study/baseline-v1/teastore/observations.json"
     is_file = Path.is_file
     monkeypatch.setattr(Path, "is_file", lambda path: path != ROOT / missing and is_file(path))
     inventory, cases = audit_suite(ROOT)
@@ -152,7 +152,7 @@ def test_declarations_require_verified_comparison_in_both_directions() -> None:
     case = load_case_definition(ROOT / "cases/real/eshop/ES-M02.yaml").model_copy(
         update={
             "baseline_non_runtime": NonRuntimeEvidenceConfig(
-                observation_files=("evidence/jss/phase1-v1/eshop/observations.json",)
+                observation_files=("evidence/study/baseline-v1/eshop/observations.json",)
             )
         }
     )
@@ -168,7 +168,7 @@ def test_declarations_require_verified_comparison_in_both_directions() -> None:
 
 
 @pytest.mark.integration
-def test_frozen_jss_reanalysis(tmp_path: Path) -> None:
+def test_frozen_baseline_reanalysis(tmp_path: Path) -> None:
     run_paired_suite(ROOT, tmp_path)
     inventory = json.loads((tmp_path / "evidence-inventory.json").read_bytes())
     data = json.loads((tmp_path / "paired-mutation-results.json").read_bytes())
@@ -199,4 +199,6 @@ def test_frozen_jss_reanalysis(tmp_path: Path) -> None:
         )
     for path in tmp_path.iterdir():
         if path.name != "evidence-inventory.json":
-            assert path.read_bytes() == (ROOT / "results/jss/phase1-v1" / path.name).read_bytes()
+            assert (
+                path.read_bytes() == (ROOT / "results/study/baseline-v1" / path.name).read_bytes()
+            )

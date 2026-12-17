@@ -1,4 +1,4 @@
-"""Observed changes and attribution for the Phase 1 positive-edge contracts."""
+"""Observed changes and attribution for the historical positive-edge contracts."""
 
 from __future__ import annotations
 
@@ -145,10 +145,10 @@ def score_changes(
     changes: Attribution,
     oracle: MutationOracle,
 ) -> PairedMetrics | None:
-    """Score predictions only after inference. All Phase 1 oracles add relations."""
+    """Score predictions only after inference. All historical oracles add relations."""
     expected = oracle.expected_delta
     if expected.added_nodes or expected.removed_nodes or expected.removed_relations:
-        raise ValueError("Phase 1 requires relation-addition oracles")
+        raise ValueError("historical requires relation-addition oracles")
     if not changes.comparable:
         return None
     ids = set(oracle.expected_violated_contracts)

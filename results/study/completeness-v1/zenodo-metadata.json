@@ -1,0 +1,18 @@
+{
+  "creators": [
+    {
+      "name": "Gokhan Yurtalan"
+    }
+  ],
+  "description": "Offline paired replay, scoped declaration inventories, abstention comparisons and reproducibility records. See per-subject license notices.",
+  "keywords": [
+    "architecture conformance",
+    "microservices",
+    "evidence completeness",
+    "replication"
+  ],
+  "license": "mit",
+  "title": "Evidence-Completeness-Aware Architecture Conformance for Microservice Systems — completeness analysis replication package",
+  "upload_type": "software",
+  "version": "completeness-v1"
+}

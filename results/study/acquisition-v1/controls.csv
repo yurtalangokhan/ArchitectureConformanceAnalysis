@@ -1,0 +1,7 @@
+system,kind,input,contract,verification,result
+astronomy-shop,verified baseline declaration,evidence/study/acquisition-v1/astronomy-shop/non-runtime/baseline/observations.json,AS-C007,frontend AD_ADDR resolves to ad,SATISFIED
+astronomy-shop,benign offline,evidence/study/acquisition-v1/astronomy-shop/non-runtime/benign/observations.json,,comment appended to compose.yaml,same nodes and edges
+eshop,verified baseline declaration,evidence/study/acquisition-v1/eshop/non-runtime/baseline/observations.json,ES-C006,webhooksclient WithReference(webHooksApi),SATISFIED
+eshop,benign offline,evidence/study/acquisition-v1/eshop/non-runtime/benign/observations.json,,comment appended to src/eShop.AppHost/Program.cs,same nodes and edges
+teastore,verified baseline declaration,evidence/study/acquisition-v1/teastore/non-runtime/baseline/observations.json,TS-C006,image REGISTRY_HOST names registry,SATISFIED
+teastore,benign offline,evidence/study/acquisition-v1/teastore/non-runtime/benign/observations.json,,comment appended to examples/docker/docker-compose_default.yaml,same nodes and edges

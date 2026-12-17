@@ -319,9 +319,9 @@ def test_metrics_include_abstentions_and_unlocated_provenance() -> None:
 
 
 @pytest.mark.integration
-def test_phase2_replays_frozen_roles_and_keeps_incompatible_claims_unscored(tmp_path: Path) -> None:
+def test_comparison_replays_roles_and_leaves_incompatible_claims_unscored(tmp_path: Path) -> None:
     run_comparison(ROOT, tmp_path)
-    published = ROOT / "results/jss/phase2-v1"
+    published = ROOT / "results/study/contracts-v1"
     for name in ("comparison.md", "comparison.csv"):
         assert (tmp_path / name).read_bytes() == (published / name).read_bytes()
     data = json.loads((tmp_path / "assessments.json").read_bytes())
