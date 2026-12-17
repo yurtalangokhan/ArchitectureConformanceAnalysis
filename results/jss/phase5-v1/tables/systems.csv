@@ -1,0 +1,7 @@
+System,Method,Paired,Confirmed,Edit P/R/F1,Contract P/R/F1,Definite
+astronomy-shop,Naive Union,7/11,4,1.000/0.583/0.737,0.800/0.727/0.762,61/61
+eshop,Naive Union,5/11,3,0.833/0.455/0.588,0.545/0.500/0.522,55/61
+teastore,Naive Union,6/11,3,0.750/0.545/0.632,1.000/0.583/0.737,41/51
+astronomy-shop,ECAC,7/11,4,1.000/0.583/0.737,0.778/0.636/0.700,13/61
+eshop,ECAC,5/11,3,0.833/0.455/0.588,1.000/0.417/0.588,11/61
+teastore,ECAC,6/11,3,0.750/0.545/0.632,1.000/0.500/0.667,10/51

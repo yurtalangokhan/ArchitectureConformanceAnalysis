@@ -1,0 +1,7 @@
+Cohort,Profile,Method,Paired,Unavailable,Definite,Contract P/R/F1
+historical,original,Naive Union,9/11,5,61/61,0.818/0.818/0.818
+historical,original,ECAC,9/11,5,11/61,0.818/0.818/0.818
+historical,expanded-v1,Naive Union,13/16,0,86/86,0.867/0.812/0.839
+extension,expanded-v1,Naive Union,5/17,0,71/87,0.615/0.421/0.500
+historical,expanded-v1,ECAC,13/16,0,15/86,0.867/0.812/0.839
+extension,expanded-v1,ECAC,5/17,0,19/87,1.000/0.263/0.417

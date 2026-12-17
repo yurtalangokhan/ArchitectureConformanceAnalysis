@@ -1,22 +1,18 @@
-# Virtual environment
+# Local Python environments and build products
 .venv/
 venv/
-
-# Python
 __pycache__/
-.mypy_cache
-.pytest_cache
-.ruff_cache/
 *.py[cod]
-*.pyo
-*.pyd
 *.egg-info/
 /build/
 /dist/
 
-# Testing
+# Analysis and test caches
+.mypy_cache/
+.ruff_cache/
 .pytest_cache/
 .coverage
+.coverage.*
 htmlcov/
 
 # IDE
@@ -27,7 +23,9 @@ htmlcov/
 .DS_Store
 Thumbs.db
 
-# Local experiment captures and generated working files
+# Local subject checkouts, trial outputs and working copies
+/subjects/
+/workspaces/
 /results/runtime/
 /results/real-baseline/
 /results/real-baseline.zip
@@ -40,11 +38,11 @@ Thumbs.db
 .env.*
 !.env.example
 /.aws/
+*.key
+*.p12
+*.pfx
+*.pem
 
 # Temporary files
 *.log
 *.tmp
-
-/subjects/*
-!/subjects/.gitkeep
-/workspaces/

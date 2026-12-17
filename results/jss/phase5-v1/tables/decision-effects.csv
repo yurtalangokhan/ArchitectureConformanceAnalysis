@@ -1,0 +1,5 @@
+Measure,Naive Union,ECAC,Difference in points [interval]
+Decision Coverage,90.8%,19.7%,"-71.1 [-78.7, -60.8]"
+Incorrect Satisfaction Rate,28.6%,2.9%,"-25.7 [-33.3, -16.7]"
+Incorrect Violation Rate,5.1%,1.4%,"-3.6 [-10.2, 0.0]"
+Contract Recall,60.0%,51.4%,"-8.6 [-9.1, -8.3]"

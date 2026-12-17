@@ -1,0 +1,34 @@
+version: phase5-v1
+suite: cases/jss/phase5-v1/master-suite.yaml
+design: Retrospective offline analysis of phase4-v2. Earlier results were available.
+unit: One distinct mutation with its designated baseline and primary mutant.
+questions:
+  - How do the two decision rules trade off structural model agreement, coverage and error?
+  - Which input families recover paired mutations, and where does reference agreement differ?
+  - How sensitive are the results to retained traces and the separately recorded workload change?
+  - What are the costs and provenance of a complete offline replay?
+primary: expanded-v1
+comparison: Original profile on the historical cohort, with matched subsets for profile contrasts.
+methods: [Naive Union, ECAC]
+intent: STRUCTURAL
+endpoint: >
+  Every oracle edit must be supported in the observed pair and all targeted contracts must
+  newly return VIOLATED. Missing observations supply no removal predictions. Record all
+  unconfirmed losses, pre-existing violations, incomplete decisions and additional changes.
+  Use the reviewed intent separately for the targeted contracts of the extensions.
+retention:
+  percentages: [100, 75, 50, 25]
+  seeds: [1729, 2718, 3141, 5772, 8119]
+  algorithm: >
+    Within each capture sort distinct trace IDs by SHA-256 of the UTF-8 decimal seed,
+    a slash and the trace ID, breaking ties by ID. Take the nearest integer count,
+    rounding halves up. Apply nested prefixes to both roles and every affected view.
+    Use one unsampled condition and reuse masks for identical bytes.
+benchmark:
+  repetitions: 3
+  scope: Fresh process per method and repetition, alternating order. Full primary view on both roles.
+statistics: >
+  Compare matched mutations within each view. Use system-level paired sign flips as an
+  exploratory symmetry sensitivity analysis, report discordances and leave-one-system-out
+  effects. Enumerate ordered bootstrap resamples of whole systems for descriptive intervals.
+  Do not pool conditions, seeds, contract instances or repeated runs as mutations.
