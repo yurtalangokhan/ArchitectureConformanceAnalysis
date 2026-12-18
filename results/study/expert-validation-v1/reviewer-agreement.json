@@ -1,0 +1,14 @@
+﻿{
+  "eligible": 33,
+  "matched": 33,
+  "missing_a": [],
+  "missing_b": [],
+  "matches": 30,
+  "disagreements": [
+    "AS-M02",
+    "ES-M04",
+    "TS-M02"
+  ],
+  "percent_agreement": 90.9090909090909,
+  "kappa": 0.7648456057007126
+}

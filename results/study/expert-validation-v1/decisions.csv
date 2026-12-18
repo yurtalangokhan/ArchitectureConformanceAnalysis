@@ -1,0 +1,34 @@
+mutation,system,targets,proposed_intent,decision_basis,decision,clarification_type,clarification
+AS-M01,astronomy-shop,AS-C001,STRUCTURAL,initial_agreement,accept,none,
+AS-M02,astronomy-shop,AS-C002,STRUCTURAL,unresolved,,activation,Payment attempts a POST to shipping during charge handling when the first x-archdrift-as-m02 metadata value is true and SHIPPING_ADDR is set.
+AS-M03,astronomy-shop,AS-C003,STRUCTURAL,initial_agreement,accept,none,
+AS-M04,astronomy-shop,AS-C004,STRUCTURAL,initial_agreement,revise,activation,Cart calls the recommendation service from GetCart when the request carries x-archdrift-as-m04=true.
+AS-M05,astronomy-shop,AS-C005,STRUCTURAL,initial_agreement,accept,none,
+AS-M06,astronomy-shop,AS-C006,STRUCTURAL,initial_agreement,accept,none,
+AS-M07,astronomy-shop,AS-C007,DECLARED,initial_agreement,accept,none,
+AS-M08,astronomy-shop,AS-C008,DECLARED,initial_agreement,revise,declaration,Checkout gains QUOTE_ADDR in Compose. The patch declares the quote dependency without adding a call site.
+AS-M09,astronomy-shop,AS-C009,DECLARED,initial_agreement,accept,none,
+AS-M10,astronomy-shop,AS-C010,POTENTIAL,initial_agreement,accept,none,
+AS-M11,astronomy-shop,AS-C011,DECLARED,initial_agreement,revise,declaration,Recommendation gains CURRENCY_ADDR in Compose. The patch declares the currency dependency without adding a call site.
+ES-M01,eshop,ES-C001,STRUCTURAL,initial_agreement,accept,none,
+ES-M02,eshop,ES-C002,STRUCTURAL,initial_agreement,revise,declaration,AppHost adds WithReference(webHooksApi) to WebApp. This supports a DECLARED dependency only. The patch adds no call site.
+ES-M03,eshop,ES-C003,STRUCTURAL,initial_agreement,accept,none,
+ES-M04,eshop,ES-C004,STRUCTURAL,unresolved,,activation,Payment Processor attempts a GET to identity-api/alive on a stock confirmation event when ARCHDRIFT_ES_M04_TRIGGER=true.
+ES-M05,eshop,ES-C005,STRUCTURAL,initial_agreement,accept,none,
+ES-M06,eshop,ES-C006,DECLARED,initial_agreement,accept,none,
+ES-M07,eshop,ES-C007,POTENTIAL,initial_agreement,accept,none,
+ES-M08,eshop,ES-C007|ES-C008,POTENTIAL,initial_agreement,accept,none,
+ES-M09,eshop,ES-C009,DECLARED,initial_agreement,accept,none,
+ES-M10,eshop,ES-C010,POTENTIAL,initial_agreement,accept,none,
+ES-M11,eshop,ES-C011,DECLARED,initial_agreement,revise,declaration,AppHost adds WithReference(catalogApi) to webhooks-api. The patch declares the catalog dependency without adding a call site.
+TS-M01,teastore,TS-C001,STRUCTURAL,initial_agreement,accept,none,
+TS-M02,teastore,TS-C002,STRUCTURAL,unresolved,,activation,Auth attempts a GET to the image service during login when ARCHDRIFT_TS_M02_TRIGGER=true and IMAGE_ADDR is nonblank.
+TS-M03,teastore,TS-C003,STRUCTURAL,initial_agreement,accept,none,
+TS-M04,teastore,TS-C004,STRUCTURAL,initial_agreement,revise,activation,The image service attempts a GET to the recommender readiness endpoint from getState() when ARCHDRIFT_TS_M04_TRIGGER=true.
+TS-M05,teastore,TS-C005,STRUCTURAL,initial_agreement,accept,none,
+TS-M06,teastore,TS-C006,DECLARED,initial_agreement,accept,none,
+TS-M07,teastore,TS-C007,POTENTIAL,initial_agreement,accept,none,
+TS-M08,teastore,TS-C007|TS-C008,POTENTIAL,initial_agreement,accept,none,
+TS-M09,teastore,TS-C009,DECLARED,initial_agreement,accept,none,
+TS-M10,teastore,TS-C010,POTENTIAL,initial_agreement,accept,none,
+TS-M11,teastore,TS-C011,DECLARED,initial_agreement,revise,declaration,The image service gains AUTH_ADDR in Compose. The patch declares the auth dependency without adding a call site.
