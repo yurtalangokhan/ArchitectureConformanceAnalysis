@@ -8,7 +8,9 @@ ArchitectureDrift checks microservice architecture contracts using source code, 
 
 Naive Union, Witness-Only Union and evidence-completeness-aware conformance (ECAC) detected **18 of 33 controlled mutations** with all three evidence families. Naive Union decided 157 of 173 mutant contract checks and incorrectly reported satisfaction on 10 of 35 expected violations. ECAC decided 34 checks and made that error once. Witness-Only Union and ECAC agreed across all seven structural views. See the [measured comparison](results/study/completeness-v1/tables/primary.csv).
 
-For a narrower question about explicitly declared dependencies, exhaustive inventories resolved [43 previously unknown decisions](results/study/completeness-v1/tables/coverage.csv). Seven agreed with separate patch-based checks, including three removals. The other 36 have no independent accuracy label. [Expert review is pending](results/study/completeness-v1/ground-truth-review-status.md).
+For explicitly declared dependencies, exhaustive inventories resolved [43 previously unknown decisions](results/study/completeness-v1/tables/coverage.csv). Seven agreed with author patch checks, including three removals. The [supplementary analysis](results/study/supplementary-v1/README.md) matched the remaining 36 against descriptor text across 18 distinct queries. Independent human validation of those queries remains open.
+
+The [initial design ratings](results/study/expert-validation-v1/README.md) agree on 30 of 33 mutations. Both reviewers accepted 23 designs and requested changes to seven. Three ratings differed. The [ten open cases](results/study/supplementary-v1/validation/expert-validation.md) have no final adjudication. Earlier reports describe the review status at their release dates.
 
 ## Experiments by system
 
@@ -30,13 +32,14 @@ Use a Git checkout with the supplied [line-ending rules](.gitattributes) and Pyt
 python -m venv .venv
 ```
 
-Activate the environment with `.\.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in Bash. Install the package and verify the tables and both offline analyses.
+Activate the environment with `.\.venv\Scripts\Activate.ps1` in PowerShell or `source .venv/bin/activate` in Bash. Install the package and verify the tables and offline analyses.
 
 ```sh
 python -m pip install -e .
 python tools/index_results.py --check
 python tools/run_evaluation.py --verify
 python tools/run_completeness.py --verify
+python tools/supplementary_analysis.py --verify
 ```
 
 Offline verification needs no upstream checkouts, Docker or Semgrep. Use a Git checkout so that the collector configuration has the exact line endings recorded during evidence acquisition.

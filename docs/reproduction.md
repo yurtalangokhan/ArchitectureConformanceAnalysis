@@ -43,7 +43,36 @@ python tools/index_results.py --check
 
 The first command validates the earlier release, the pinned inputs and the entire new package by independent offline replay. The second requires a new output directory. With no arguments the runner verifies an existing release or builds a missing one. The seven structural evidence views use the same paired observations as the primary evaluation. The bounded declaration results use their own denominators.
 
-Optional `python tools/completeness_pins.py` also checks recovery against the three existing local Git object stores. It runs no builds. For independent review use only the [blind packet procedure](../results/study/completeness-v1/ground-truth-review-status.md). Keep submissions private. The [release metadata](../results/study/completeness-v1/zenodo-metadata.json) is a draft.
+Optional `python tools/completeness_pins.py` also checks recovery against the three existing local Git object stores. It runs no builds. The [release metadata](../results/study/completeness-v1/zenodo-metadata.json) is a draft for that archive.
+
+## Supplementary analysis
+
+The [historical review notice](../results/study/completeness-v1/ground-truth-review-status.md) and the integrated report predate the [initial design ratings](../results/study/expert-validation-v1/README.md). The ratings matched on 30/33 designs (unweighted κ = 0.765). Seven joint revision requests and three splits still require a resolution. Design approval does not establish the correctness of individual declaration decisions.
+
+Use the [existing installation](../README.md#installation) and run the historical checks first. The [supplement](../results/study/supplementary-v1/README.md) reads only archived inputs and adds no dependencies. Run from the repository root with the environment active. Use fresh directories for generation. Verification regenerates outputs temporarily and compares every file.
+
+```powershell
+python tools/index_results.py --check
+python tools/run_evaluation.py --verify
+python tools/run_completeness.py --verify
+python tools/supplementary_analysis.py --verify
+python tools/supplementary_analysis.py --output workspaces/supplementary-replay
+python tools/supplementary_analysis.py --verify --output workspaces/supplementary-replay
+python tools/supplementary_analysis.py --review-packet workspaces/supplementary-review
+```
+
+Keep the review workspace private. Give the declaration reviewer only a fresh copy of `blind/`. Keep `private-mapping.csv` with the coordinator. The reviewer completes `blind/assessments.csv` for 18 distinct queries, following the enclosed instructions. Save the returned copy as `declarations-completed.csv` in the workspace. Record actual author assessments as `AUTHOR_REVIEW`. Use `INDEPENDENT_HUMAN_REVIEW` only after verifying independence and documenting prior exposure privately. A decision of `UNRESOLVED` supplies no label.
+
+Authors can clarify patches and gates. The adjudicators record actual resolutions on a copy of `adjudication.csv` named `adjudication-completed.csv`. Preserve every ID. Enter `accept`, `revise` or `reject` in `final_decision`, a nonblank `adjudication_reason` and `unchanged` in `target_expectation` unless the original target actually changed. Permitted alternatives are `SATISFIED`, `VIOLATED` and `UNRESOLVED`. A changed expectation triggers a separate structural sensitivity scenario. A revision request alone supplies no replacement label.
+
+Import either completed file independently by omitting the other option, or use both commands below with both files. Keep the same inputs for verification. The generated reports omit raw comments and identify protected files by digest. Review derived disclosures before sharing any new version.
+
+```powershell
+$review = 'workspaces/supplementary-review'
+$records = @('--adjudication', "$review/adjudication-completed.csv", '--assessments', "$review/declarations-completed.csv")
+python tools/supplementary_analysis.py --output workspaces/supplementary-reviewed-v1 @records
+python tools/supplementary_analysis.py --verify --output workspaces/supplementary-reviewed-v1 @records
+```
 
 ## Paired structural evaluation
 

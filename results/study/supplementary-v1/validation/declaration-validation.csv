@@ -1,0 +1,44 @@
+validation_id,mutation,role,contract,type,system,validation_source,expected,after,status,review_required,basis,limitation
+D-7281cc8eab8b0815,AS-M07,baseline,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-8d007286450b2d39,AS-M07,baseline,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-e2adf6161c790ada,AS-M07,mutant,AS-C007,REQUIRED_RELATION,astronomy-shop,EXISTING_AUTHOR_LABEL,VIOLATED,VIOLATED,consistent,False,signed patch review,pinned declaration projection only
+D-f7f62b4b4bc9809d,AS-M07,mutant,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-c0dff82036b48f0e,AS-M07,mutant,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-7281cc8eab8b0815,AS-M08,baseline,AS-C008,MEDIATION,astronomy-shop,EXISTING_AUTHOR_LABEL,SATISFIED,SATISFIED,consistent,False,signed patch review,pinned declaration projection only
+D-8d007286450b2d39,AS-M08,baseline,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-1633e8efd15915dd,AS-M08,mutant,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-7281cc8eab8b0815,AS-M09,baseline,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-8d007286450b2d39,AS-M09,baseline,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-e4bb42ec2189716c,AS-M09,mutant,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-d21f423115c9f63c,AS-M09,mutant,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-7281cc8eab8b0815,AS-M10,baseline,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-8d007286450b2d39,AS-M10,baseline,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-7281cc8eab8b0815,AS-M10,mutant,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-8d007286450b2d39,AS-M10,mutant,AS-C011,FORBIDDEN_RELATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-7281cc8eab8b0815,AS-M11,baseline,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-8d007286450b2d39,AS-M11,baseline,AS-C011,FORBIDDEN_RELATION,astronomy-shop,EXISTING_AUTHOR_LABEL,SATISFIED,SATISFIED,consistent,False,signed patch review,pinned declaration projection only
+D-9b3e2a02b8b55ee3,AS-M11,mutant,AS-C008,MEDIATION,astronomy-shop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M06,baseline,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-45d24c744648d737,ES-M06,mutant,ES-C006,REQUIRED_RELATION,eshop,EXISTING_AUTHOR_LABEL,VIOLATED,VIOLATED,consistent,False,signed patch review,pinned declaration projection only
+D-a6624eb7332bc594,ES-M06,mutant,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M07,baseline,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-ecd641879d956d34,ES-M07,mutant,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M08,baseline,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-fcfc0b9609794224,ES-M08,mutant,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M09,baseline,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-d05e024e1e4bf084,ES-M09,mutant,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M10,baseline,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M10,mutant,ES-C011,FORBIDDEN_RELATION,eshop,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-0e7f41e8a7a75071,ES-M11,baseline,ES-C011,FORBIDDEN_RELATION,eshop,EXISTING_AUTHOR_LABEL,SATISFIED,SATISFIED,consistent,False,signed patch review,pinned declaration projection only
+D-db18f5f0f60c8cef,TS-M06,baseline,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-c165c9aace875354,TS-M06,mutant,TS-C006,REQUIRED_RELATION,teastore,EXISTING_AUTHOR_LABEL,VIOLATED,VIOLATED,consistent,False,signed patch review,pinned declaration projection only
+D-b813b6755feb807d,TS-M06,mutant,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-db18f5f0f60c8cef,TS-M07,baseline,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-64a76e16f667288d,TS-M07,mutant,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-db18f5f0f60c8cef,TS-M08,baseline,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-3e09e5af0677b92e,TS-M08,mutant,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-db18f5f0f60c8cef,TS-M09,baseline,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-5d42c0d90afac405,TS-M09,mutant,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-db18f5f0f60c8cef,TS-M10,baseline,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-db18f5f0f60c8cef,TS-M10,mutant,TS-C010,FORBIDDEN_RELATION,teastore,AUTOMATED_ARTIFACT_CHECK,SATISFIED,SATISFIED,consistent,True,direct text,pinned declaration projection only
+D-7bcdb4c8758ef295,TS-M11,baseline,TS-C011,FORBIDDEN_RELATION,teastore,EXISTING_AUTHOR_LABEL,SATISFIED,SATISFIED,consistent,False,signed patch review,pinned declaration projection only

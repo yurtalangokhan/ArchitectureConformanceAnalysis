@@ -41,7 +41,7 @@ Structural decisions, eligible declaration checks, reviewed removals and synthet
 | Which scopes justify absence? | [Validation](study/completeness-v1/certificate-validation.csv) · [Rejections](study/completeness-v1/certificate-rejections.csv) · [Impact](study/completeness-v1/completeness-impact.csv) |
 | How do declaration and runtime claims differ? | [Removal analysis](study/completeness-v1/removal-analysis.md) · [Examples](study/completeness-v1/representative-cases.md) |
 | How does abstention affect decision utility? | [Risk and coverage](study/completeness-v1/risk-coverage.svg) · [Costs](study/completeness-v1/decision-utility.svg) · [Break-even conditions](study/completeness-v1/break-even-analysis.md) |
-| What is still pending? | [Review status](study/completeness-v1/ground-truth-review-status.md) · [Replication deposit instructions](study/completeness-v1/zenodo-release.md) |
+| What is still pending? | [Initial design ratings](study/expert-validation-v1/README.md) · [Current validation and sensitivity](study/supplementary-v1/README.md) · [Earlier review notice](study/completeness-v1/ground-truth-review-status.md) · [Deposit draft](study/completeness-v1/zenodo-release.md) |
 
 ## Inspect the structural study
 

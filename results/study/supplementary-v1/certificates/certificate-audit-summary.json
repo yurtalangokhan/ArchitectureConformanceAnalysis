@@ -1,0 +1,13 @@
+{
+  "conflicts": 0,
+  "empty": 132,
+  "issued": 205,
+  "matched_snapshots": 20,
+  "nonempty": 73,
+  "rejections_by_unit": {
+    "descriptor bundle": 19,
+    "published port or ingress": 20
+  },
+  "synthetic_conflicts": 4,
+  "synthetic_controls": 16
+}

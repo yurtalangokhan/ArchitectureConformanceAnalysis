@@ -1,0 +1,35 @@
+{
+  "acceptances_after_adjudication": null,
+  "action_cases": 10,
+  "adjudicated": 0,
+  "adjudication_counts": {},
+  "changed_expectations": [],
+  "disagreements": [
+    "AS-M02",
+    "ES-M04",
+    "TS-M02"
+  ],
+  "eligible": 33,
+  "final_accepted": null,
+  "further_revisions": [],
+  "joint_revisions": 7,
+  "jointly_accepted": 23,
+  "kappa": 0.7648456057007126,
+  "matched": 33,
+  "matches": 30,
+  "missing_a": [],
+  "missing_b": [],
+  "pending": [
+    "AS-M02",
+    "AS-M04",
+    "AS-M08",
+    "AS-M11",
+    "ES-M02",
+    "ES-M04",
+    "ES-M11",
+    "TS-M02",
+    "TS-M04",
+    "TS-M11"
+  ],
+  "percent_agreement": 90.9090909090909
+}

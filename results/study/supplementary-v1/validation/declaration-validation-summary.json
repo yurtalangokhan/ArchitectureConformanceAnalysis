@@ -1,0 +1,114 @@
+{
+  "assessments": {
+    "after": 76,
+    "before": 33,
+    "to_satisfied": 40,
+    "to_violated": 3,
+    "total": 76
+  },
+  "contexts": {
+    "after": 39,
+    "before": 17,
+    "to_satisfied": 19,
+    "to_violated": 3,
+    "total": 39
+  },
+  "human_submissions": 0,
+  "overlapping_contexts": 3,
+  "pending_human_contexts": 18,
+  "previously_unlabelled": 36,
+  "review_contexts": 18,
+  "roles": {
+    "baseline": {
+      "after": 38,
+      "before": 16,
+      "contexts": 8,
+      "to_satisfied": 22,
+      "to_violated": 0,
+      "total": 38
+    },
+    "mutant": {
+      "after": 38,
+      "before": 17,
+      "contexts": 38,
+      "to_satisfied": 18,
+      "to_violated": 3,
+      "total": 38
+    }
+  },
+  "sources": {
+    "AUTHOR_REVIEW": {
+      "assessments": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "total": 0,
+        "unresolved": 0
+      },
+      "contexts": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "total": 0,
+        "unresolved": 0
+      }
+    },
+    "AUTOMATED_ARTIFACT_CHECK": {
+      "assessments": {
+        "consistent": 36,
+        "inconsistent": 0,
+        "total": 36,
+        "unresolved": 0
+      },
+      "contexts": {
+        "consistent": 18,
+        "inconsistent": 0,
+        "total": 18,
+        "unresolved": 0
+      }
+    },
+    "EXISTING_AUTHOR_LABEL": {
+      "assessments": {
+        "consistent": 7,
+        "inconsistent": 0,
+        "total": 7,
+        "unresolved": 0
+      },
+      "contexts": {
+        "consistent": 7,
+        "inconsistent": 0,
+        "total": 7,
+        "unresolved": 0
+      }
+    },
+    "INDEPENDENT_HUMAN_REVIEW": {
+      "assessments": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "total": 0,
+        "unresolved": 0
+      },
+      "contexts": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "total": 0,
+        "unresolved": 0
+      }
+    },
+    "UNRESOLVED": {
+      "assessments": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "total": 0,
+        "unresolved": 0
+      },
+      "contexts": {
+        "consistent": 0,
+        "inconsistent": 0,
+        "total": 0,
+        "unresolved": 0
+      }
+    }
+  },
+  "transitions": 43,
+  "unresolved": 0,
+  "unresolved_contexts": 0
+}

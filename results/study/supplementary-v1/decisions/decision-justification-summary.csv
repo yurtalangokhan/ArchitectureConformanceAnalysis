@@ -1,0 +1,19 @@
+view,role,left,right,matched,labelled,changed,same_verdict_changed_basis,assumed_to_certified,correct_to_correct,correct_to_incorrect,correct_to_unknown,incorrect_to_correct,incorrect_to_incorrect,incorrect_to_unknown,unknown_to_correct,unknown_to_incorrect,unknown_to_unknown,left_located,left_unknown,right_located,right_unknown
+Source+Deployment+Runtime,baseline,Naive Union,Witness-Only Union,173,0,139,0,0,,,,,,,,,,18,16,18,155
+Source+Deployment+Runtime,baseline,Naive Union,ECAC,173,0,139,0,0,,,,,,,,,,18,16,18,155
+Source+Deployment+Runtime,baseline,Witness-Only Union,ECAC,173,0,0,0,0,,,,,,,,,,18,155,18,155
+Source+Deployment+Runtime,baseline,ECAC,ECAC with certificates,173,0,0,0,0,,,,,,,,,,18,155,18,155
+Bounded,baseline,Naive Union,Witness-Only Union,38,7,22,0,0,3,0,4,0,0,0,0,0,0,16,0,16,22
+Bounded,baseline,Naive Union,ECAC,38,7,22,0,0,3,0,4,0,0,0,0,0,0,16,0,16,22
+Bounded,baseline,Witness-Only Union,ECAC,38,7,0,0,0,3,0,0,0,0,0,0,0,4,16,22,16,22
+Bounded,baseline,ECAC,ECAC with certificates,38,7,22,0,0,3,0,0,0,0,0,4,0,0,16,22,38,0
+Bounded,baseline,Naive Union,ECAC with certificates,38,7,0,22,22,7,0,0,0,0,0,0,0,0,16,0,38,0
+Source+Deployment+Runtime,mutant,Naive Union,Witness-Only Union,173,173,123,0,0,31,0,109,0,3,14,0,0,16,34,16,34,139
+Source+Deployment+Runtime,mutant,Naive Union,ECAC,173,173,123,0,0,31,0,109,0,3,14,0,0,16,34,16,34,139
+Source+Deployment+Runtime,mutant,Witness-Only Union,ECAC,173,173,0,0,0,31,0,0,0,3,0,0,0,139,34,139,34,139
+Source+Deployment+Runtime,mutant,ECAC,ECAC with certificates,173,173,0,0,0,31,0,0,0,3,0,0,0,139,34,139,34,139
+Bounded,mutant,Naive Union,Witness-Only Union,38,7,21,0,0,4,0,3,0,0,0,0,0,0,17,0,17,21
+Bounded,mutant,Naive Union,ECAC,38,7,21,0,0,4,0,3,0,0,0,0,0,0,17,0,17,21
+Bounded,mutant,Witness-Only Union,ECAC,38,7,0,0,0,4,0,0,0,0,0,0,0,3,17,21,17,21
+Bounded,mutant,ECAC,ECAC with certificates,38,7,21,0,0,4,0,0,0,0,0,3,0,0,17,21,38,0
+Bounded,mutant,Naive Union,ECAC with certificates,38,7,0,21,21,7,0,0,0,0,0,0,0,0,17,0,38,0
