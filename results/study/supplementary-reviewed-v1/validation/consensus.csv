@@ -1,0 +1,11 @@
+mutation,contract,proposed_intent,final_decision,target_expectation,sensitivity_use
+AS-M02,AS-C002,STRUCTURAL,revise,UNRESOLVED,exclude target only
+AS-M04,AS-C004,STRUCTURAL,revise,UNRESOLVED,exclude target only
+AS-M08,AS-C008,DECLARED,revise,SATISFIED,hypothetical structural substitution only
+AS-M11,AS-C011,DECLARED,revise,SATISFIED,hypothetical structural substitution only
+ES-M02,ES-C002,STRUCTURAL,revise,SATISFIED,hypothetical structural substitution only
+ES-M04,ES-C004,STRUCTURAL,revise,unchanged,retain structural label
+ES-M11,ES-C011,DECLARED,revise,SATISFIED,hypothetical structural substitution only
+TS-M02,TS-C002,STRUCTURAL,revise,unchanged,retain structural label
+TS-M04,TS-C004,STRUCTURAL,revise,unchanged,retain structural label
+TS-M11,TS-C011,DECLARED,revise,SATISFIED,hypothetical structural substitution only

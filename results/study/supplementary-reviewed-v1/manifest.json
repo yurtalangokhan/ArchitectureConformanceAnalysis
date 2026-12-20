@@ -1,0 +1,17 @@
+{
+  "algorithm": "SHA-256",
+  "artifacts_sha256": {
+    "README.md": "18f5a358492a0e3268282e8e398c508ebbd784dec9ee66235943bf7c8cd0cca0",
+    "input-hashes.json": "5081b9bf2248e5c15a51dc54e8f2e382fae12c7a51d18b8434e6eb8bb29d5129",
+    "sensitivity/accepted-designs.csv": "e23cd64f42f7978c318d0f19e444ece1cb2c4b58c13415e257168040d781d6af",
+    "sensitivity/differences.csv": "a01c615508756546e244312ca440f4ce37a5debfbb63652e911d5c3d3684b3b3",
+    "sensitivity/primary.csv": "c4784ca59e99b97c71ee8303c5138f1dbecf05580d8b4d117f69466988324830",
+    "sensitivity/reference-label-sensitivity.csv": "b5dfacb04be4f829daa3e5d0ce25b282fcc3780a3528204aebbc380e5d96d877",
+    "summary.json": "5185274cf77a982425770d78daf83391daecb3e753e2866c5b06f11795c4a952",
+    "validation/agreement.json": "e8b36b643d3278ee8f02d406b940ab8a0644245e9b0123e88fdbaeda143f309c",
+    "validation/confusion-matrix.csv": "365c4cb88c83e779a7663455d1ba4596e224816e410d2a186c169e9f290a60e8",
+    "validation/consensus.csv": "4f3dc992fe19fb0924e244e0c51b0b8aa1782bde1e338fbb525361dff92cebb7"
+  },
+  "digest": "8b3a24423e22c3b24fd590970b5b2e45f59d1b7f1102b3c1ae084772d514b630",
+  "release": "supplementary-reviewed-v1"
+}

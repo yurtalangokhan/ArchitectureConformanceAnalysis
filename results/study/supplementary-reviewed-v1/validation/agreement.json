@@ -1,0 +1,37 @@
+{
+  "both_unresolved": 0,
+  "confusion_matrix": {
+    "SATISFIED": {
+      "SATISFIED": 18,
+      "UNRESOLVED": 0,
+      "VIOLATED": 0
+    },
+    "UNRESOLVED": {
+      "SATISFIED": 0,
+      "UNRESOLVED": 0,
+      "VIOLATED": 0
+    },
+    "VIOLATED": {
+      "SATISFIED": 0,
+      "UNRESOLVED": 0,
+      "VIOLATED": 0
+    }
+  },
+  "disagreement_count": 0,
+  "expected_agreement": 1.0,
+  "kappa": null,
+  "matched": 18,
+  "matches": 18,
+  "raw_agreement": 1.0,
+  "reviewer_a": {
+    "SATISFIED": 18,
+    "UNRESOLVED": 0,
+    "VIOLATED": 0
+  },
+  "reviewer_b": {
+    "SATISFIED": 18,
+    "UNRESOLVED": 0,
+    "VIOLATED": 0
+  },
+  "unresolved_count": 0
+}

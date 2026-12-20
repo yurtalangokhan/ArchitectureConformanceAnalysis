@@ -8,9 +8,11 @@ ArchitectureDrift checks microservice architecture contracts using source code, 
 
 Naive Union, Witness-Only Union and evidence-completeness-aware conformance (ECAC) detected **18 of 33 controlled mutations** with all three evidence families. Naive Union decided 157 of 173 mutant contract checks and incorrectly reported satisfaction on 10 of 35 expected violations. ECAC decided 34 checks and made that error once. Witness-Only Union and ECAC agreed across all seven structural views. See the [measured comparison](results/study/completeness-v1/tables/primary.csv).
 
-For explicitly declared dependencies, exhaustive inventories resolved [43 previously unknown decisions](results/study/completeness-v1/tables/coverage.csv). Seven agreed with author patch checks, including three removals. The [supplementary analysis](results/study/supplementary-v1/README.md) matched the remaining 36 against descriptor text across 18 distinct queries. Independent human validation of those queries remains open.
+For explicitly declared dependencies, exhaustive inventories resolved [43 previously unknown decisions](results/study/completeness-v1/tables/coverage.csv). Seven agreed with author patch checks, including three removals. The remaining 36 assessments mapped to 18 distinct queries. The two design reviewers independently assigned SATISFIED to every query. The single category makes κ undefined and limits conclusions about correctness.
 
-The [initial design ratings](results/study/expert-validation-v1/README.md) agree on 30 of 33 mutations. Both reviewers accepted 23 designs and requested changes to seven. Three ratings differed. The [ten open cases](results/study/supplementary-v1/validation/expert-validation.md) have no final adjudication. Earlier reports describe the review status at their release dates.
+The [initial design ratings](results/study/expert-validation-v1/README.md) agree on 30 of 33 mutations. Both reviewers accepted 23 designs. Consensus adjudication covered seven joint revision requests and three disagreements. All ten [technical revisions](docs/expert-review-limitations.md) remain deferred. Earlier reports describe the review status at their release dates.
+
+The [reviewed supplement](results/study/supplementary-reviewed-v1/README.md) preserves the primary results. The [empirical summary](docs/final-empirical-summary.md) separates the hypothetical changes to target expectations from the post-hoc analysis of the 23 jointly accepted designs.
 
 ## Experiments by system
 
@@ -40,6 +42,7 @@ python tools/index_results.py --check
 python tools/run_evaluation.py --verify
 python tools/run_completeness.py --verify
 python tools/supplementary_analysis.py --verify
+python tools/reviewed_study.py --verify
 ```
 
 Offline verification needs no upstream checkouts, Docker or Semgrep. Use a Git checkout so that the collector configuration has the exact line endings recorded during evidence acquisition.

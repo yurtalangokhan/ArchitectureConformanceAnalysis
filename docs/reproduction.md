@@ -24,8 +24,10 @@ The [data index](../results/README.md) groups the study by analysis. Versioned d
 | Acquisition and supplement | `acquisition-v1`, `acquisition-v2` | `python tools/freeze_supplement.py` |
 | Paired evaluation | `evaluation-v1` | `python tools/run_evaluation.py --verify` |
 | Scoped declarations | `completeness-v1` | `python tools/run_completeness.py --verify` |
+| Supplementary analysis | `supplementary-v1` | `python tools/supplementary_analysis.py --verify` |
+| Reviewed release | `supplementary-reviewed-v1` | `python tools/reviewed_study.py --verify` |
 
-Use a disposable checkout for the first three commands, which regenerate the historical reports. The last three commands check the distributed files in place.
+Use a disposable checkout for the first three commands, which regenerate the historical reports. The remaining commands check the distributed files in place.
 
 Moving a file does not change the identity of a recorded observation. The original protocol, specification locks, acquisition metadata and runtime evidence IDs contain historical names. The [path mapping](../src/archdrift/experiments/recorded_paths.py) translates those exact prefixes. To locate a recorded witness, use `published_path(record["artifact"])` from `archdrift.experiments.recorded_paths` with the repository root. This preserves the graph and decision fingerprints used by the archived performance trials.
 
@@ -47,7 +49,7 @@ Optional `python tools/completeness_pins.py` also checks recovery against the th
 
 ## Supplementary analysis
 
-The [historical review notice](../results/study/completeness-v1/ground-truth-review-status.md) and the integrated report predate the [initial design ratings](../results/study/expert-validation-v1/README.md). The ratings matched on 30/33 designs (unweighted κ = 0.765). Seven joint revision requests and three splits still require a resolution. Design approval does not establish the correctness of individual declaration decisions.
+The [historical review notice](../results/study/completeness-v1/ground-truth-review-status.md) and the integrated report predate the [initial design ratings](../results/study/expert-validation-v1/README.md). Those ratings matched on 30/33 designs (unweighted κ = 0.765). The [reviewed supplement](#reviewed-supplement) records consensus on all seven joint revision requests and three splits. Technical revisions remain outstanding. For the closed campaign, skip packet preparation and use the reviewed supplement instructions.
 
 Use the [existing installation](../README.md#installation) and run the historical checks first. The [supplement](../results/study/supplementary-v1/README.md) reads only archived inputs and adds no dependencies. Run from the repository root with the environment active. Use fresh directories for generation. Verification regenerates outputs temporarily and compares every file.
 
@@ -58,21 +60,60 @@ python tools/run_completeness.py --verify
 python tools/supplementary_analysis.py --verify
 python tools/supplementary_analysis.py --output workspaces/supplementary-replay
 python tools/supplementary_analysis.py --verify --output workspaces/supplementary-replay
-python tools/supplementary_analysis.py --review-packet workspaces/supplementary-review
+python tools/supplementary_analysis.py --review-packet workspaces/supplementary-packet-copy
 ```
 
-Keep the review workspace private. Give the declaration reviewer only a fresh copy of `blind/`. Keep `private-mapping.csv` with the coordinator. The reviewer completes `blind/assessments.csv` for 18 distinct queries, following the enclosed instructions. Save the returned copy as `declarations-completed.csv` in the workspace. Record actual author assessments as `AUTHOR_REVIEW`. Use `INDEPENDENT_HUMAN_REVIEW` only after verifying independence and documenting prior exposure privately. A decision of `UNRESOLVED` supplies no label.
+Keep the review workspace private. Give each declaration reviewer a separate fresh copy of `blind/`. Keep `private-mapping.csv` with the coordinator. Reviewers complete `blind/assessments.csv` for 18 distinct queries, following the enclosed instructions. Record actual author assessments as `AUTHOR_REVIEW`. Use `INDEPENDENT_HUMAN_REVIEW` only after verifying independence and documenting prior exposure privately. A decision of `UNRESOLVED` supplies no label.
 
-Authors can clarify patches and gates. The adjudicators record actual resolutions on a copy of `adjudication.csv` named `adjudication-completed.csv`. Preserve every ID. Enter `accept`, `revise` or `reject` in `final_decision`, a nonblank `adjudication_reason` and `unchanged` in `target_expectation` unless the original target actually changed. Permitted alternatives are `SATISFIED`, `VIOLATED` and `UNRESOLVED`. A changed expectation triggers a separate structural sensitivity scenario. A revision request alone supplies no replacement label.
+### Compare independent declaration reviews
 
-Import either completed file independently by omitting the other option, or use both commands below with both files. Keep the same inputs for verification. The generated reports omit raw comments and identify protected files by digest. Review derived disclosures before sharing any new version.
+Preserve the two returns before any discussion. Use the architect as A and the senior software engineer as B. Set the paths to the actual filenames. The comparison reads UTF-8 CSV and also handles a single Excel worksheet with one complete CSV record per shared-string cell in column A, even under a `.csv` extension. It leaves both files intact. All outputs stay private and existing outputs are protected against overwrites.
+
+```powershell
+$review = 'workspaces/supplementary-packet-copy'
+$a = "$review/assessments-reviewer-a.csv"
+$b = "$review/assessments-reviewer-b.csv"
+$pair = @('--template', "$review/blind/assessments.csv", '--compare', $a, $b)
+python tools/declaration_agreement.py @pair --output $review
+```
+
+The tool checks both independent submissions against the blank prompts by `validation_id`. Each query contributes once, even when multiple assessment rows share it. Read `agreement.md` and `agreement.json` for pre-reconciliation raw agreement, marginal counts, unweighted Cohen’s κ and input digests. In `confusion-matrix.csv`, rows represent A and columns represent B. All three categories count toward agreement. The unresolved count covers unique queries where either reviewer answered `UNRESOLVED`. Joint abstentions remain unresolved. When expected agreement is one, κ is undefined (`null`). Interpret the small sample alongside the decision distributions. Use the procedure below for the completed round with Excel-quoted exports.
+
+Matching decisions retain both rationales. If decisions differ, the tool lists the pairs in `disagreements.csv` and withholds `declarations-completed.csv`. In that case, copy `reconciliation-template.csv` to `resolutions.csv` and record the actual `decision`, `rationale` and `source` for every split. Keep the paired reviews intact. Run the following command only after reconciliation, using the same inputs and a fresh output directory.
+
+```powershell
+python tools/declaration_agreement.py @pair --resolutions "$review/resolutions.csv" --output "$review/resolved"
+```
+
+Use the resulting `declarations-completed.csv` with `--assessments` below, adjusting the path to include `resolved/` if needed. A single reviewer can still supply the original completed CSV directly. The standalone comparison leaves the archived supplement and its verified code unchanged.
+
+## Reviewed supplement
+
+The [reviewed archive](../results/study/supplementary-reviewed-v1/README.md) records the completed review round. The [empirical summary](final-empirical-summary.md) traces each analysis to its source. All ten consensus outcomes request revisions. The [technical changes](expert-review-limitations.md) remain future work. The original 33 pairs and target labels remain primary. Scenario E applies hypothetical substitutions only to named targets. The accepted-design analysis filters complete mutation pairs by the two initial votes.
+
+For public verification, run the four historical checks above and then the following command. It checks the published manifest and input digests, replays the original supplement, and recomputes the structural tables from frozen decisions, public votes and the consensus outcomes. The released matrix supports the aggregate declaration comparison. Public verification cannot authenticate private submissions or recover free text.
+
+```powershell
+python tools/reviewed_study.py --verify
+```
+
+### Protected reproduction
+
+The coordinator retains both returns, the blank packet, private mapping, original agreement files, completed declarations and the meeting record. Running the following commands requires those protected inputs. Use fresh output locations for creation. For an existing replay, skip creation and verify it in place. Keep the private intermediate reports separate from the release. Their templates describe the earlier review workflow.
 
 ```powershell
 $review = 'workspaces/supplementary-review'
-$records = @('--adjudication', "$review/adjudication-completed.csv", '--assessments', "$review/declarations-completed.csv")
-python tools/supplementary_analysis.py --output workspaces/supplementary-reviewed-v1 @records
-python tools/supplementary_analysis.py --verify --output workspaces/supplementary-reviewed-v1 @records
+$normalized = 'workspaces/review-inputs-v1'
+$replay = 'workspaces/supplementary-reviewed-v1'
+python tools/review_inputs.py --review $review --output $normalized
+$records = @('--adjudication', "$normalized/adjudication-normalized.csv", '--assessments', "$normalized/declarations-completed.csv")
+python tools/supplementary_analysis.py --output $replay @records
+python tools/supplementary_analysis.py --verify --output $replay @records
+python tools/reviewed_study.py --review $review --replay $replay --output workspaces/reviewed-copy
+python tools/reviewed_study.py --review $review --replay $replay --verify
 ```
+
+The normalizer accepts the dot or hyphen reviewer filenames and prefers `adjudication-completed.csv` with `adjudication-normalized.csv` as a fallback. It decodes UTF-8 with an optional BOM and removes a single Excel quoting layer only when the record recovers the header width. It checks every design field and decision against the prepared tasks and meeting record. It verifies the blind prompts, descriptors and mapping and repeats the pre-reconciliation comparison. Earlier workbook digests differ from the current CSV exports. The combined decisions and rationales and the matrix reproduce byte for byte. The protected check repeats normalization in isolation and verifies the complete replay before comparing all released files. Never distribute the intermediate files.
 
 ## Paired structural evaluation
 

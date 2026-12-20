@@ -1,0 +1,35 @@
+{
+  "lf_sha256": {
+    "docs/expert-review-limitations.md": "3dbb797edde85085cfde81348722fbf22a05954ac211f7f0fa9e20608f0b77c9",
+    "docs/final-empirical-summary.md": "a02d5ed16f51831b011bf52438902564b7dc605e90a32f19c8b4e529d28e426c",
+    "tools/declaration_agreement.py": "297664c458ca316af1fdc31bc6910a88ca38b5dc30eb92560a2bd523c47a5e8b",
+    "tools/review_inputs.py": "0e62174272a2787fc24b1e44a6c27be37644ef68ec0719e3280408e888adcb7a",
+    "tools/reviewed_study.py": "757effef400f3355ae2063205acccc7737cdfabdb549a39ea8f94549ef8ad402"
+  },
+  "protected": {
+    "earlier_comparison_sha256": {
+      "reviewer_a": "cd96de084bd4859fa0d2d8b2b267342fabde5f8ef18394a9748d9532dcab244d",
+      "reviewer_b": "98958c9c2c7fa86b1d93a47ffcf811d2826763123213b1ca633b26f03ac6b413",
+      "template": "adedfdf226792e67650e22150bca68e91f65408dd09fc8bebc9501c687337840"
+    },
+    "normalized_sha256": {
+      "adjudication": "40062816135129bc7c0abb9d201a4d6862fa1cc61a3dc5fa56714390b8e17d61",
+      "assessments": "d6af788817af555907494cb526025c12e8255911239b0971efa734219554987e",
+      "reviewer_a": "8043f3a297f04fedb4904b59f3fc3dc67cb381185819cfe2ac95c27fed0ba482",
+      "reviewer_b": "6f689b59d8a125a1322eb64265914c806aa9ae7a6cb0154e021208306c7fcd0a",
+      "template": "adedfdf226792e67650e22150bca68e91f65408dd09fc8bebc9501c687337840"
+    },
+    "raw_sha256": {
+      "adjudication": "f647fd9ca8c3aa02f4011ce16df1cda509235bcf75ae087b1fef67f0580d47d9",
+      "assessments": "d6af788817af555907494cb526025c12e8255911239b0971efa734219554987e",
+      "reviewer_a": "8310b56616d3e419e5bae5f52d45d54818994839329d51730b5a1b1d86ce1287",
+      "reviewer_b": "d4cc864a2f9373e5727a141af6e7e900b3d1be8e4ee7d066d0e14d9b6f5f21da",
+      "template": "adedfdf226792e67650e22150bca68e91f65408dd09fc8bebc9501c687337840"
+    }
+  },
+  "public_sha256": {
+    "results/study/completeness-v1/manifest.json": "0ee250fe5603bb3588e60135ef81b8861fcde40e506d63da482d8b46727e6c74",
+    "results/study/evaluation-v1/manifest.json": "153ac4b7ff677b0fcd2e7b187066a43d4a9ef1b594f48bb13ff728c0fa20ca50",
+    "results/study/supplementary-v1/manifest.json": "40529fa729eb659e37dc7172953af51c7467b2fad19678d8d33bf547dd30452d"
+  }
+}
