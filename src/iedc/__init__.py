@@ -1,0 +1,1 @@
+"""Independent Exhaustive Descriptor Checker."""

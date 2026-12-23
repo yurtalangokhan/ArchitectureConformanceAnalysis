@@ -1,0 +1,7 @@
+{
+  "id": "direct-compose-imports-v1",
+  "parser": "compose",
+  "overlay": "compose.full.yaml",
+  "env": ".env",
+  "aliases": {}
+}
