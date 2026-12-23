@@ -1,0 +1,463 @@
+{
+  "complete_inputs": 76,
+  "differing_assessments": 43,
+  "eligible": 76,
+  "groups": {
+    "all": {
+      "distinct_queries": 39,
+      "iedc": {
+        "SATISFIED": 69,
+        "UNKNOWN": 0,
+        "VIOLATED": 7,
+        "coverage": 1.0,
+        "definitive": 76
+      },
+      "input_coverage": 1.0,
+      "n": 76,
+      "supported_inputs": 76,
+      "with": {
+        "SATISFIED": 69,
+        "UNKNOWN": 0,
+        "VIOLATED": 7,
+        "coverage": 1.0,
+        "definitive": 76
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 76,
+        "exact_rate": 1.0,
+        "joint_agreement": 76,
+        "joint_rate": 1.0,
+        "jointly_definitive": 76,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 29,
+        "UNKNOWN": 43,
+        "VIOLATED": 4,
+        "coverage": 0.43421053,
+        "definitive": 33
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 33,
+        "exact_rate": 0.43421053,
+        "joint_agreement": 33,
+        "joint_rate": 1.0,
+        "jointly_definitive": 33,
+        "only_iedc": 43,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 33,
+        "exact_rate": 0.43421053,
+        "joint_agreement": 33,
+        "joint_rate": 1.0,
+        "jointly_definitive": 33,
+        "only_with": 43,
+        "only_without": 0
+      }
+    },
+    "astronomy-shop": {
+      "distinct_queries": 15,
+      "iedc": {
+        "SATISFIED": 27,
+        "UNKNOWN": 0,
+        "VIOLATED": 3,
+        "coverage": 1.0,
+        "definitive": 30
+      },
+      "input_coverage": 1.0,
+      "n": 30,
+      "supported_inputs": 30,
+      "with": {
+        "SATISFIED": 27,
+        "UNKNOWN": 0,
+        "VIOLATED": 3,
+        "coverage": 1.0,
+        "definitive": 30
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 30,
+        "exact_rate": 1.0,
+        "joint_agreement": 30,
+        "joint_rate": 1.0,
+        "jointly_definitive": 30,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 9,
+        "UNKNOWN": 19,
+        "VIOLATED": 2,
+        "coverage": 0.36666667,
+        "definitive": 11
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 11,
+        "exact_rate": 0.36666667,
+        "joint_agreement": 11,
+        "joint_rate": 1.0,
+        "jointly_definitive": 11,
+        "only_iedc": 19,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 11,
+        "exact_rate": 0.36666667,
+        "joint_agreement": 11,
+        "joint_rate": 1.0,
+        "jointly_definitive": 11,
+        "only_with": 19,
+        "only_without": 0
+      }
+    },
+    "baseline": {
+      "distinct_queries": 8,
+      "iedc": {
+        "SATISFIED": 38,
+        "UNKNOWN": 0,
+        "VIOLATED": 0,
+        "coverage": 1.0,
+        "definitive": 38
+      },
+      "input_coverage": 1.0,
+      "n": 38,
+      "supported_inputs": 38,
+      "with": {
+        "SATISFIED": 38,
+        "UNKNOWN": 0,
+        "VIOLATED": 0,
+        "coverage": 1.0,
+        "definitive": 38
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 38,
+        "exact_rate": 1.0,
+        "joint_agreement": 38,
+        "joint_rate": 1.0,
+        "jointly_definitive": 38,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 16,
+        "UNKNOWN": 22,
+        "VIOLATED": 0,
+        "coverage": 0.42105263,
+        "definitive": 16
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 16,
+        "exact_rate": 0.42105263,
+        "joint_agreement": 16,
+        "joint_rate": 1.0,
+        "jointly_definitive": 16,
+        "only_iedc": 22,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 16,
+        "exact_rate": 0.42105263,
+        "joint_agreement": 16,
+        "joint_rate": 1.0,
+        "jointly_definitive": 16,
+        "only_with": 22,
+        "only_without": 0
+      }
+    },
+    "distinct": {
+      "distinct_queries": 39,
+      "iedc": {
+        "SATISFIED": 32,
+        "UNKNOWN": 0,
+        "VIOLATED": 7,
+        "coverage": 1.0,
+        "definitive": 39
+      },
+      "input_coverage": 1.0,
+      "n": 39,
+      "supported_inputs": 39,
+      "with": {
+        "SATISFIED": 32,
+        "UNKNOWN": 0,
+        "VIOLATED": 7,
+        "coverage": 1.0,
+        "definitive": 39
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": 1.0,
+        "exact": 39,
+        "exact_rate": 1.0,
+        "joint_agreement": 39,
+        "joint_rate": 1.0,
+        "jointly_definitive": 39,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 13,
+        "UNKNOWN": 22,
+        "VIOLATED": 4,
+        "coverage": 0.43589744,
+        "definitive": 17
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": 0.20334262,
+        "exact": 17,
+        "exact_rate": 0.43589744,
+        "joint_agreement": 17,
+        "joint_rate": 1.0,
+        "jointly_definitive": 17,
+        "only_iedc": 22,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": 0.20334262,
+        "exact": 17,
+        "exact_rate": 0.43589744,
+        "joint_agreement": 17,
+        "joint_rate": 1.0,
+        "jointly_definitive": 17,
+        "only_with": 22,
+        "only_without": 0
+      }
+    },
+    "eshop": {
+      "distinct_queries": 12,
+      "iedc": {
+        "SATISFIED": 22,
+        "UNKNOWN": 0,
+        "VIOLATED": 2,
+        "coverage": 1.0,
+        "definitive": 24
+      },
+      "input_coverage": 1.0,
+      "n": 24,
+      "supported_inputs": 24,
+      "with": {
+        "SATISFIED": 22,
+        "UNKNOWN": 0,
+        "VIOLATED": 2,
+        "coverage": 1.0,
+        "definitive": 24
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 24,
+        "exact_rate": 1.0,
+        "joint_agreement": 24,
+        "joint_rate": 1.0,
+        "jointly_definitive": 24,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 11,
+        "UNKNOWN": 12,
+        "VIOLATED": 1,
+        "coverage": 0.5,
+        "definitive": 12
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 12,
+        "exact_rate": 0.5,
+        "joint_agreement": 12,
+        "joint_rate": 1.0,
+        "jointly_definitive": 12,
+        "only_iedc": 12,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 12,
+        "exact_rate": 0.5,
+        "joint_agreement": 12,
+        "joint_rate": 1.0,
+        "jointly_definitive": 12,
+        "only_with": 12,
+        "only_without": 0
+      }
+    },
+    "mutant": {
+      "distinct_queries": 38,
+      "iedc": {
+        "SATISFIED": 31,
+        "UNKNOWN": 0,
+        "VIOLATED": 7,
+        "coverage": 1.0,
+        "definitive": 38
+      },
+      "input_coverage": 1.0,
+      "n": 38,
+      "supported_inputs": 38,
+      "with": {
+        "SATISFIED": 31,
+        "UNKNOWN": 0,
+        "VIOLATED": 7,
+        "coverage": 1.0,
+        "definitive": 38
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 38,
+        "exact_rate": 1.0,
+        "joint_agreement": 38,
+        "joint_rate": 1.0,
+        "jointly_definitive": 38,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 13,
+        "UNKNOWN": 21,
+        "VIOLATED": 4,
+        "coverage": 0.44736842,
+        "definitive": 17
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 17,
+        "exact_rate": 0.44736842,
+        "joint_agreement": 17,
+        "joint_rate": 1.0,
+        "jointly_definitive": 17,
+        "only_iedc": 21,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 17,
+        "exact_rate": 0.44736842,
+        "joint_agreement": 17,
+        "joint_rate": 1.0,
+        "jointly_definitive": 17,
+        "only_with": 21,
+        "only_without": 0
+      }
+    },
+    "teastore": {
+      "distinct_queries": 12,
+      "iedc": {
+        "SATISFIED": 20,
+        "UNKNOWN": 0,
+        "VIOLATED": 2,
+        "coverage": 1.0,
+        "definitive": 22
+      },
+      "input_coverage": 1.0,
+      "n": 22,
+      "supported_inputs": 22,
+      "with": {
+        "SATISFIED": 20,
+        "UNKNOWN": 0,
+        "VIOLATED": 2,
+        "coverage": 1.0,
+        "definitive": 22
+      },
+      "with_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 22,
+        "exact_rate": 1.0,
+        "joint_agreement": 22,
+        "joint_rate": 1.0,
+        "jointly_definitive": 22,
+        "only_iedc": 0,
+        "only_with": 0
+      },
+      "without": {
+        "SATISFIED": 9,
+        "UNKNOWN": 12,
+        "VIOLATED": 1,
+        "coverage": 0.45454545,
+        "definitive": 10
+      },
+      "without_vs_iedc": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 10,
+        "exact_rate": 0.45454545,
+        "joint_agreement": 10,
+        "joint_rate": 1.0,
+        "jointly_definitive": 10,
+        "only_iedc": 12,
+        "only_without": 0
+      },
+      "without_vs_with": {
+        "both_unknown": 0,
+        "definitive_disagreements": 0,
+        "descriptive_kappa": null,
+        "exact": 10,
+        "exact_rate": 0.45454545,
+        "joint_agreement": 10,
+        "joint_rate": 1.0,
+        "jointly_definitive": 10,
+        "only_with": 12,
+        "only_without": 0
+      }
+    }
+  },
+  "independent_assessments": 76,
+  "independent_queries": 39,
+  "matched": 76,
+  "provenance": {
+    "comparison_sha256": "d85404d515d0bac1ca348bfb7cc1ba9e6fd1308497f360160995700b1a15a533",
+    "ecac_input_index_sha256": "b3482fd64cb3362c3e99b9417a82c9f6bd554df2e4a55000ad61a2fbf8d43b71",
+    "ecac_release": "completeness-v1",
+    "ecac_table_sha256": "30e73e7abf154bc193beebfc9e36c19e064be6f1d19c9aec53d56d531720d9e9",
+    "independent_hashes_sha256": "9f12f9af04ff70ea868d31f274d96775c89fb7d0f02dfe35a307a65482ace7b9",
+    "manifest_sha256": "701d4f8a41b05791808aaa6e186514828c3f569b5cc17fb9b623da31d2df61c1",
+    "mapping_sha256": "213b6fc8dda0372b9503f7ae449f882942cff27d46b3de303c20c6629017e61b",
+    "protocol_sha256": "e459a56a7a98400015db2cdc327dae413a4a3aaec587193d9cfad696f1239f21"
+  },
+  "query_conflicts": [],
+  "unmatched": 0
+}
