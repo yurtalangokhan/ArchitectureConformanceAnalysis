@@ -1,0 +1,6 @@
+{
+  "id": "default-compose-registry-address-v1",
+  "parser": "compose",
+  "registry_key": "REGISTRY_HOST",
+  "aliases": {}
+}
