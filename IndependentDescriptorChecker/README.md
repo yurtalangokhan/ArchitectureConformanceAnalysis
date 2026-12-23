@@ -1,10 +1,10 @@
 # Independent Exhaustive Descriptor Checker
 
-[Monorepo overview](../README.md) · [ArchitectureDrift archive](../ArchitectureDrift/README.md)
+[Monorepo overview](../README.md) · [ECAC archive](../ECAC/README.md)
 
 IEDC checks explicit, bounded microservice declarations directly in Compose
 and .NET Aspire artifacts. Preparation and checking run without the
-ArchitectureDrift Python package or prior verdicts. The separate comparison
+ECAC Python package or prior verdicts. The separate comparison
 uses the archived completeness-v1 release only after verification.
 
 ## Study v1
@@ -42,11 +42,11 @@ Start in the monorepo root. Keep the checker in its own environment.
 
 ```powershell
 Set-Location .\IndependentDescriptorChecker
-$archive = (Resolve-Path -LiteralPath '..\ArchitectureDrift').Path
+$archive = (Resolve-Path -LiteralPath '..\ECAC').Path
 $subjects = Join-Path $archive 'subjects'
 $ecac = Join-Path $archive 'results\study\completeness-v1\intent-aware-decisions.csv'
 $manifest = 'experiments\query-manifest.json'
-$out = 'results\local-replay'
+$out = 'results\local-replay-ecac'
 
 $python312 = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python312\python.exe'
 if (-not (Test-Path .\.venv\Scripts\python.exe)) {
@@ -89,9 +89,11 @@ Never replace study-v1. The execution record identifies the last Git commit
 touching independent source files and their raw hashes. The comparison
 module is recorded separately. Missing Git history can change this metadata.
 
-The import into this monorepo changed the Git path of the checker.
+The checker now defaults to the sibling `../ECAC` archive. Use `--archive`
+to select a different location. The directory rename changed the CLI
+default and the replay output path. The inspection rules are unchanged.
 The original study-v1 execution records the standalone commit. A replay
-here records the import commit, which also changes the execution manifest
+here records the latest checker commit, which also changes the execution manifest
 hash and comparison provenance. The commands above write to a separate
 ignored directory. Compare the deterministic decisions with the original.
 

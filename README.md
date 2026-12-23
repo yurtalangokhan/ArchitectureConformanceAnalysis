@@ -1,4 +1,4 @@
-# ArchitectureDrift
+# ArchitectureConformanceStudy
 
 This monorepo contains two independently installable Python projects for
 studying architecture conformance in microservices. A single Git checkout
@@ -7,13 +7,13 @@ independent comparison.
 
 | Project | Purpose | Results |
 |---|---|---|
-| [ArchitectureDrift](ArchitectureDrift/README.md) | Evaluate architectural contracts using source, deployment and runtime evidence | [Study report](ArchitectureDrift/results/report.md) · [Data index](ArchitectureDrift/results/README.md) |
+| [ECAC](ECAC/README.md) | Evidence-Completeness-Aware Architecture Conformance using source, deployment and runtime evidence | [Study report](ECAC/results/report.md) · [Data index](ECAC/results/README.md) |
 | [IndependentDescriptorChecker](IndependentDescriptorChecker/README.md) | Check bounded declaration queries directly in Compose and Aspire files | [Independent results](IndependentDescriptorChecker/results/study-v1/independent-summary.json) · [Comparison](IndependentDescriptorChecker/results/study-v1/comparison/comparison-summary.md) |
 
 The [bounded comparison](IndependentDescriptorChecker/docs/experimental-protocol.md)
 matched 76 role-specific assessments covering 39 distinct queries. The
 independent checker and certificate-enabled ECAC agreed on all 39 queries.
-This comparison concerns declarations only. The [structural study](ArchitectureDrift/results/study/evaluation-v1/report.md)
+This comparison concerns declarations only. The [structural study](ECAC/results/study/evaluation-v1/report.md)
 has a different scope and denominator.
 
 ## Set up both projects
@@ -25,15 +25,15 @@ The two packages have no dependency on each other.
 
 ```powershell
 $python = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python312\python.exe'
-& $python -m venv .\ArchitectureDrift\.venv
+& $python -m venv .\ECAC\.venv
 & $python -m venv .\IndependentDescriptorChecker\.venv
-& .\ArchitectureDrift\.venv\Scripts\python.exe -m pip install -e '.\ArchitectureDrift[dev]' 'ruff==0.16.8'
+& .\ECAC\.venv\Scripts\python.exe -m pip install -e '.\ECAC[dev]' 'ruff==0.16.8'
 & .\IndependentDescriptorChecker\.venv\Scripts\python.exe -m pip install -e '.\IndependentDescriptorChecker[test]'
 ```
 
 Adjust the interpreter path if Python 3.12 or newer is installed elsewhere.
 On Linux or macOS use `python3.12` and the corresponding `.venv/bin/python`.
-ArchitectureDrift uses the pre-migration Ruff version to keep the archived
+ECAC uses the pre-migration Ruff version to keep the archived
 implementation unchanged. IEDC pins its own tool versions.
 
 ## Verify the checkout
@@ -48,8 +48,8 @@ runs when the Semgrep CLI is on `PATH`.
 ```
 
 To additionally reproduce the descriptor experiment offline, make the three
-[pinned subject repositories](ArchitectureDrift/cases/subjects.lock.yaml)
-available under `ArchitectureDrift/subjects/` or pass their parent directory.
+[pinned subject repositories](ECAC/cases/subjects.lock.yaml)
+available under `ECAC/subjects/` or pass their parent directory.
 The subject checkouts are local inputs and are ignored by Git.
 
 ```powershell
@@ -65,8 +65,13 @@ microservice applications or containers are started.
 
 ## Paths and provenance
 
-Start the [ArchitectureDrift instructions](ArchitectureDrift/docs/reproduction.md)
-inside `ArchitectureDrift/`. The [IEDC instructions](IndependentDescriptorChecker/README.md#windows-powershell-reproduction)
+Use `ArchitectureConformanceStudy` as the checkout name. The commands
+work from any checkout name. The original ArchitectureDrift project now
+lives in `ECAC/`. Its Python package and command retain the name `archdrift`
+so archived scripts and experiment fingerprints remain valid.
+
+Start the [ECAC instructions](ECAC/docs/reproduction.md)
+inside `ECAC/`. The [IEDC instructions](IndependentDescriptorChecker/README.md#windows-powershell-reproduction)
 start at this monorepo root. Manifest paths remain relative to their
 original project or archive. Archived references to the repository root
 mean the corresponding project directory.

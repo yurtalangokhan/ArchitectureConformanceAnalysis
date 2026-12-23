@@ -1,6 +1,6 @@
 param(
     [switch]$Replay,
-    [string]$Subjects = (Join-Path $PSScriptRoot 'ArchitectureDrift\subjects')
+    [string]$Subjects = (Join-Path $PSScriptRoot 'ECAC\subjects')
 )
 
 $ErrorActionPreference = 'Stop'
@@ -15,11 +15,11 @@ function Invoke-ProjectPython {
     }
 }
 
-foreach ($project in 'ArchitectureDrift', 'IndependentDescriptorChecker') {
+foreach ($project in 'ECAC', 'IndependentDescriptorChecker') {
     Push-Location -LiteralPath (Join-Path $PSScriptRoot $project)
     try {
         Write-Host "Checking $project"
-        $other = if ($project -eq 'ArchitectureDrift') { 'iedc' } else { 'archdrift' }
+        $other = if ($project -eq 'ECAC') { 'iedc' } else { 'archdrift' }
         Invoke-ProjectPython -c "import importlib.util, sys; sys.exit('$other must be isolated' if importlib.util.find_spec('$other') else 0)"
         Invoke-ProjectPython -m pytest
         Invoke-ProjectPython -m ruff check
@@ -35,9 +35,9 @@ foreach ($project in 'ArchitectureDrift', 'IndependentDescriptorChecker') {
 if ($Replay) {
     Push-Location -LiteralPath (Join-Path $PSScriptRoot 'IndependentDescriptorChecker')
     try {
-        $archive = Join-Path $PSScriptRoot 'ArchitectureDrift'
+        $archive = Join-Path $PSScriptRoot 'ECAC'
         $ecac = Join-Path $archive 'results\study\completeness-v1\intent-aware-decisions.csv'
-        $out = 'results\local-replay'
+        $out = 'results\local-replay-ecac'
         Invoke-ProjectPython -m iedc.cli prepare --archive $archive
         Invoke-ProjectPython -m iedc.cli validate --archive $archive --subjects $Subjects
         Invoke-ProjectPython tools\verify_pins.py --archive $archive --subjects $Subjects

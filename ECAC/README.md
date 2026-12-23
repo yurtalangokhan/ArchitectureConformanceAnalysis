@@ -1,8 +1,8 @@
-# ArchitectureDrift
+# ECAC
 
 [Monorepo overview](../README.md) · [Independent descriptor checker](../IndependentDescriptorChecker/README.md)
 
-ArchitectureDrift checks microservice architecture contracts using source code, deployment descriptors and OpenTelemetry traces. The study asks when these records justify a decision and when a missing observation should leave a contract unresolved.
+ECAC (Evidence-Completeness-Aware Architecture Conformance) checks microservice architecture contracts using source code, deployment descriptors and OpenTelemetry traces. The study asks when these records justify a decision and when a missing observation should leave a contract unresolved.
 
 **[Read the study report](results/report.md)** · [Browse the data](results/README.md) · [Reproduce the results](docs/reproduction.md) · [Evidence map](evidence/README.md)
 
@@ -30,7 +30,7 @@ The [original analysis](results/real-experiments/master/pooled-results-discussio
 
 ## Installation
 
-Use a Git checkout with the supplied [line-ending rules](.gitattributes) and Python 3.12 or newer. From the monorepo root, enter this project with `cd ArchitectureDrift`. All commands and historical references to the repository root below use this project directory.
+Use a Git checkout with the supplied [line-ending rules](.gitattributes) and Python 3.12 or newer. From the monorepo root, enter this project with `cd ECAC`. All commands and historical references to the repository root below use this project directory.
 
 ```sh
 python -m venv .venv
@@ -104,4 +104,4 @@ The [reproduction guide](docs/reproduction.md) covers historical replay, the fix
 
 ## License
 
-ArchitectureDrift is released under the [MIT License](../LICENSE).
+ECAC is released under the [MIT License](../LICENSE).

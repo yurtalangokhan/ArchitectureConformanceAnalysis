@@ -6,8 +6,8 @@ __pycache__/
 *.egg-info/
 /build/
 /dist/
-/ArchitectureDrift/build/
-/ArchitectureDrift/dist/
+/ECAC/build/
+/ECAC/dist/
 
 # Analysis and test caches
 .mypy_cache/
@@ -54,14 +54,14 @@ Thumbs.db
 /subjects/
 /workspaces/
 /runtime-effective.yaml
-/ArchitectureDrift/subjects/
-/ArchitectureDrift/workspaces/
-/ArchitectureDrift/results/runtime/
-/ArchitectureDrift/results/real-baseline/
-/ArchitectureDrift/results/real-baseline.zip
-/ArchitectureDrift/results/experiment-suite/
-/ArchitectureDrift/results/real-experiments/*/*-M*/
-/ArchitectureDrift/runtime-effective.yaml
+/ECAC/subjects/
+/ECAC/workspaces/
+/ECAC/results/runtime/
+/ECAC/results/real-baseline/
+/ECAC/results/real-baseline.zip
+/ECAC/results/experiment-suite/
+/ECAC/results/real-experiments/*/*-M*/
+/ECAC/runtime-effective.yaml
 /IndependentDescriptorChecker/results/local-replay*/
 
 # Local configuration and credentials

@@ -13,7 +13,7 @@ def main() -> None:
         cmd = commands.add_parser(name)
         cmd.add_argument("--manifest", type=Path, default=Path("experiments/query-manifest.json"))
         if name in ("prepare", "validate", "run", "compare"):
-            cmd.add_argument("--archive", type=Path, default=Path("../ArchitectureDrift"))
+            cmd.add_argument("--archive", type=Path, default=Path("../ECAC"))
         if name in ("validate", "run"):
             cmd.add_argument("--subjects", type=Path)
         if name in ("run", "verify", "compare"):
