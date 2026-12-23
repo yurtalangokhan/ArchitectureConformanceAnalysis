@@ -1,6 +1,11 @@
 # Independence boundary
 
-IEDC is implemented in a separate Git repository and Python environment.
+IEDC was implemented and frozen in a separate Git repository and Python
+environment. The monorepo now includes the original history and files
+under IndependentDescriptorChecker. Each project retains its own package,
+dependencies, virtual environment, tests and results. Neither package
+depends on the other. The shared repository makes both projects visible
+to contributors, so blinding future changes requires an explicit procedure.
 It uses the study's original files, locked revisions, expanded identity
 scope, explicit protocol, contracts and pairing metadata. Preparation
 selects system, variant, contract path, aliases and acquisition paths from
@@ -20,7 +25,9 @@ oracles and decision files are excluded. No study application is run.
 The CLI verifies all four independent output hashes, manifest hash and
 assessment identities before loading the comparison module. The comparison
 writes into a separate subdirectory. Independent files are write-once and
-can be regenerated identically. Results from another implementation are
+can be reproduced with the original environment and Git provenance.
+The monorepo replay records its own Git revision in a fresh directory.
+Results from another implementation are
 never used as parser tests or targets. A change to decision logic after
 comparison requires a new version, a recorded reason and preserved earlier
 results. Local Git history records the pre-comparison implementation.

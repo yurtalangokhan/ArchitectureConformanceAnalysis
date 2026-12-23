@@ -139,6 +139,12 @@ separate replay with only 17 primary files, the overlay, the original
 pinned environment blob and the frozen manifest reproduced all independent
 files byte for byte. The post-hoc comparison also reproduced all six files.
 
+This byte comparison predates the monorepo migration. For a new checkout
+use the separate replay directory in the README. Compare decision files,
+summaries and paired tables directly. The execution record and hashes
+derived from its Git revision reflect the new source path. The original
+study-v1 directory remains the record of the independent experiment.
+
 The experiment is retrospective. Shared specifications and role metadata
 can induce correlated mistakes. ECAC used an archived projection of the
 defaults while IEDC reads the original pinned file. The projected lines

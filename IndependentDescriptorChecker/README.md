@@ -1,5 +1,7 @@
 # Independent Exhaustive Descriptor Checker
 
+[Monorepo overview](../README.md) · [ArchitectureDrift archive](../ArchitectureDrift/README.md)
+
 IEDC checks explicit, bounded microservice declarations directly in Compose
 and .NET Aspire artifacts. Preparation and checking run without the
 ArchitectureDrift Python package or prior verdicts. The separate comparison
@@ -36,14 +38,15 @@ used here. Adjust the interpreter location for another installation.
 Dependency installation can require a package index. All subsequent
 steps use local files. Stop on a nonzero exit code and inspect the error.
 The already provisioned environment can skip creation and installation.
+Start in the monorepo root. Keep the checker in its own environment.
 
 ```powershell
-Set-Location 'E:\Repositories\PythonProjects\IndependentDescriptorChecker'
-$archive = 'E:\Repositories\PythonProjects\ArchitectureDrift'
+Set-Location .\IndependentDescriptorChecker
+$archive = (Resolve-Path -LiteralPath '..\ArchitectureDrift').Path
 $subjects = Join-Path $archive 'subjects'
 $ecac = Join-Path $archive 'results\study\completeness-v1\intent-aware-decisions.csv'
 $manifest = 'experiments\query-manifest.json'
-$out = 'results\study-v1'
+$out = 'results\local-replay'
 
 $python312 = Join-Path $env:LOCALAPPDATA 'Programs\Python\Python312\python.exe'
 if (-not (Test-Path .\.venv\Scripts\python.exe)) {
@@ -60,6 +63,7 @@ python -m pytest
 python -m ruff check
 python -m mypy src tests tools
 
+iedc verify --manifest $manifest --out results\study-v1
 iedc run --archive $archive --subjects $subjects --manifest $manifest --out $out
 iedc verify --manifest $manifest --out $out
 iedc compare --archive $archive --ecac $ecac --manifest $manifest --out $out
@@ -85,9 +89,11 @@ Never replace study-v1. The execution record identifies the last Git commit
 touching independent source files and their raw hashes. The comparison
 module is recorded separately. Missing Git history can change this metadata.
 
-For a reproduction with fresh output, set `$out = 'results\local-replay'`
-before the run, verification, comparison and reading commands. Compare
-the deterministic decisions using the following command.
+The import into this monorepo changed the Git path of the checker.
+The original study-v1 execution records the standalone commit. A replay
+here records the import commit, which also changes the execution manifest
+hash and comparison provenance. The commands above write to a separate
+ignored directory. Compare the deterministic decisions with the original.
 
 ```powershell
 (Get-FileHash "$out\independent-verdicts.jsonl").Hash -eq (Get-FileHash 'results\study-v1\independent-verdicts.jsonl').Hash

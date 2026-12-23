@@ -2,6 +2,11 @@
 
 [Installation](../README.md#installation) · [Study report](../results/report.md) · [Results by system](../results/README.md) · [Evidence inventory](../evidence/README.md)
 
+From the [monorepo root](../../README.md), run `cd ArchitectureDrift` before
+following this guide. Archived commands and manifest paths resolve from
+this directory. The [independent checker](../../IndependentDescriptorChecker/README.md)
+has its own installation and replay instructions.
+
 ## Checkout and input integrity
 
 Use a Git checkout on Linux, macOS and Windows. The [attributes](../.gitattributes) specify the byte representation required by the capture records. In particular, `runtime/astronomy/otelcol-capture.yml` uses CRLF in the working tree even with `core.autocrlf=false`. The acquisition record checks the SHA-256 of those exact bytes. Source archives and automatic editor conversions can change them.
@@ -14,7 +19,7 @@ Expect `i/lf`, `w/crlf` and `text eol=crlf`. An existing working tree may retain
 
 ## Recorded identifiers and public paths
 
-The [data index](../results/README.md) groups the study by analysis. Versioned directories under `cases/study`, `evidence/study`, `mutations/study` and `results/study` use the same names. The following commands run from the repository root with the installed environment active.
+The [data index](../results/README.md) groups the study by analysis. Versioned directories under `cases/study`, `evidence/study`, `mutations/study` and `results/study` use the same names. The following commands run from the ArchitectureDrift project directory with the installed environment active.
 
 | Analysis | Directory | Offline entry point |
 |---|---|---|
@@ -29,13 +34,13 @@ The [data index](../results/README.md) groups the study by analysis. Versioned d
 
 Use a disposable checkout for the first three commands, which regenerate the historical reports. The remaining commands check the distributed files in place.
 
-Moving a file does not change the identity of a recorded observation. The original protocol, specification locks, acquisition metadata and runtime evidence IDs contain historical names. The [path mapping](../src/archdrift/experiments/recorded_paths.py) translates those exact prefixes. To locate a recorded witness, use `published_path(record["artifact"])` from `archdrift.experiments.recorded_paths` with the repository root. This preserves the graph and decision fingerprints used by the archived performance trials.
+Moving a file does not change the identity of a recorded observation. The original protocol, specification locks, acquisition metadata and runtime evidence IDs contain historical names. The [path mapping](../src/archdrift/experiments/recorded_paths.py) translates those exact prefixes. To locate a recorded witness, use `published_path(record["artifact"])` from `archdrift.experiments.recorded_paths` with the ArchitectureDrift project directory. This preserves the graph and decision fingerprints used by the archived performance trials.
 
 The supplement pins the [original acquisition manifest](../results/study/acquisition-v1/recorded-hashes.json). The [distribution manifest](../results/study/acquisition-v1/hashes.json) checks the files under their public paths. For records with masked account names, the [metadata ledger](../evidence/study/public-metadata.json) distinguishes original and public digests. Replaying the results uses the public copies and requires no private files. The [evidence map](../evidence/README.md) describes the remaining benchmark configuration and environment metadata.
 
 ## Scoped completeness and validity
 
-The [declaration study](../results/study/completeness-v1/report.md) uses the existing frozen pairs and [verified declarations](../evidence/study/completeness-v1/README.md). After installation, run from the repository root.
+The [declaration study](../results/study/completeness-v1/report.md) uses the existing frozen pairs and [verified declarations](../evidence/study/completeness-v1/README.md). After installation, run from the ArchitectureDrift project directory.
 
 ```powershell
 python tools/run_completeness.py --verify
@@ -51,7 +56,7 @@ Optional `python tools/completeness_pins.py` also checks recovery against the th
 
 The [historical review notice](../results/study/completeness-v1/ground-truth-review-status.md) and the integrated report predate the [initial design ratings](../results/study/expert-validation-v1/README.md). Those ratings matched on 30/33 designs (unweighted κ = 0.765). The [reviewed supplement](#reviewed-supplement) records consensus on all seven joint revision requests and three splits. Technical revisions remain outstanding. For the closed campaign, skip packet preparation and use the reviewed supplement instructions.
 
-Use the [existing installation](../README.md#installation) and run the historical checks first. The [supplement](../results/study/supplementary-v1/README.md) reads only archived inputs and adds no dependencies. Run from the repository root with the environment active. Use fresh directories for generation. Verification regenerates outputs temporarily and compares every file.
+Use the [existing installation](../README.md#installation) and run the historical checks first. The [supplement](../results/study/supplementary-v1/README.md) reads only archived inputs and adds no dependencies. Run from the ArchitectureDrift project directory with the environment active. Use fresh directories for generation. Verification regenerates outputs temporarily and compares every file.
 
 ```powershell
 python tools/index_results.py --check
@@ -117,7 +122,7 @@ The normalizer accepts the dot or hyphen reviewer filenames and prefers `adjudic
 
 ## Paired structural evaluation
 
-From the repository root, use an installed Python 3.12+ environment. The commands below work in PowerShell and Bash with the virtual environment active.
+From the ArchitectureDrift project directory, use an installed Python 3.12+ environment. The commands below work in PowerShell and Bash with the virtual environment active.
 
 ```sh
 python tools/index_results.py --check
@@ -144,7 +149,7 @@ The [expanded suite](../cases/study/acquisition-v2/master-suite.yaml) has **33 u
 
 Like AS-M11 and ES-M11, TS-M11 introduces a service endpoint through deployment configuration. The [protocol](../cases/study/acquisition-v2/protocol.yaml) specifies one fresh unpatched TeaStore execution and one mutant execution under the standard workload. The [report](../results/study/acquisition-v2/report.md) separates the declared dependency from source and runtime observations.
 
-Verify both releases and recompute the TS-M11 comparison offline from the repository root. The verification uses the frozen artifacts and requires no Docker daemon or subject checkout.
+Verify both releases and recompute the TS-M11 comparison offline from the ArchitectureDrift project directory. The verification uses the frozen artifacts and requires no Docker daemon or subject checkout.
 
 ```powershell
 .\.venv\Scripts\python.exe tools/freeze_supplement.py
@@ -176,7 +181,7 @@ The expanded profile still misses all three gated M04 changes. The [.NET rule](.
 
 The [offline comparison](../results/study/contracts-v1/comparison.md) evaluates Naive Union and evidence-completeness-aware conformance (ECAC) on the same 16 frozen pairs. The [decision rules and metrics](research/evidence-completeness.md) explain when missing evidence leaves a claim unknown and which historical labels can be scored.
 
-Run the comparison from the repository root with the existing Python environment.
+Run the comparison from the ArchitectureDrift project directory with the existing Python environment.
 
 ```powershell
 .\.venv\Scripts\python.exe tools/run_contract_comparison.py
@@ -185,7 +190,7 @@ Get-Content results/study/contracts-v1/comparison.md -Encoding utf8
 
 ### Baseline and mutant separation
 
-From the repository root, use Python 3.12+ with the project installed. These PowerShell commands read the [explicit evidence roles](../cases/study/baseline-v1.yaml), [recovered baseline snapshots](../evidence/study/baseline-v1/) and frozen captures. They run no subjects and require no upstream checkout.
+From the ArchitectureDrift project directory, use Python 3.12+ with the project installed. These PowerShell commands read the [explicit evidence roles](../cases/study/baseline-v1.yaml), [recovered baseline snapshots](../evidence/study/baseline-v1/) and frozen captures. They run no subjects and require no upstream checkout.
 
 ```powershell
 .\.venv\Scripts\python.exe tools/run_baseline_audit.py

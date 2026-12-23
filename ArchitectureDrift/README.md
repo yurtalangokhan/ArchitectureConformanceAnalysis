@@ -1,5 +1,7 @@
 # ArchitectureDrift
 
+[Monorepo overview](../README.md) · [Independent descriptor checker](../IndependentDescriptorChecker/README.md)
+
 ArchitectureDrift checks microservice architecture contracts using source code, deployment descriptors and OpenTelemetry traces. The study asks when these records justify a decision and when a missing observation should leave a contract unresolved.
 
 **[Read the study report](results/report.md)** · [Browse the data](results/README.md) · [Reproduce the results](docs/reproduction.md) · [Evidence map](evidence/README.md)
@@ -28,7 +30,7 @@ The [original analysis](results/real-experiments/master/pooled-results-discussio
 
 ## Installation
 
-Use a Git checkout with the supplied [line-ending rules](.gitattributes) and Python 3.12 or newer. Run from the repository root.
+Use a Git checkout with the supplied [line-ending rules](.gitattributes) and Python 3.12 or newer. From the monorepo root, enter this project with `cd ArchitectureDrift`. All commands and historical references to the repository root below use this project directory.
 
 ```sh
 python -m venv .venv
@@ -92,7 +94,7 @@ For an example, follow [ES-M06](cases/study/acquisition-v1/eshop/ES-M06.yaml) fr
 ## Development
 
 ```sh
-python -m pip install -e ".[dev]"
+python -m pip install -e ".[dev]" "ruff==0.16.8"
 python -m pytest
 python -m ruff check
 python -m mypy src tests tools
@@ -102,4 +104,4 @@ The [reproduction guide](docs/reproduction.md) covers historical replay, the fix
 
 ## License
 
-ArchitectureDrift is released under the [MIT License](LICENSE).
+ArchitectureDrift is released under the [MIT License](../LICENSE).

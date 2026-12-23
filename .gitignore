@@ -12,7 +12,7 @@ __pycache__/
 # Analysis and test caches
 .mypy_cache/
 .ruff_cache/
-.pytest_cache/
+.pytest_cache*/
 .coverage
 .coverage.*
 htmlcov/
@@ -68,15 +68,15 @@ Thumbs.db
 .env
 .env.*
 !.env.example
-/.aws/
-/.azure/
-/.ssh/
-/.docker/
-/.netrc
-/.npmrc
-/.pypirc
-/.secrets/
-/.envrc
+.aws/
+.azure/
+.ssh/
+.docker/
+.netrc
+.npmrc
+.pypirc
+.secrets/
+.envrc
 *.kdbx
 *.key
 *.p12
