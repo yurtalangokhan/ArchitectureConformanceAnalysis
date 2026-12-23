@@ -1,0 +1,48 @@
+{
+  "acquisitions": 20,
+  "assessments": 76,
+  "by_role": {
+    "baseline": {
+      "SATISFIED": 38,
+      "UNKNOWN": 0,
+      "VIOLATED": 0
+    },
+    "mutant": {
+      "SATISFIED": 31,
+      "UNKNOWN": 0,
+      "VIOLATED": 7
+    }
+  },
+  "by_subject": {
+    "astronomy-shop": {
+      "SATISFIED": 27,
+      "UNKNOWN": 0,
+      "VIOLATED": 3
+    },
+    "eshop": {
+      "SATISFIED": 22,
+      "UNKNOWN": 0,
+      "VIOLATED": 2
+    },
+    "teastore": {
+      "SATISFIED": 20,
+      "UNKNOWN": 0,
+      "VIOLATED": 2
+    }
+  },
+  "distinct_verdicts": {
+    "SATISFIED": 32,
+    "UNKNOWN": 0,
+    "VIOLATED": 7
+  },
+  "primary_hashes": 17,
+  "queries": 39,
+  "status": {
+    "COMPLETE": 76
+  },
+  "verdicts": {
+    "SATISFIED": 69,
+    "UNKNOWN": 0,
+    "VIOLATED": 7
+  }
+}

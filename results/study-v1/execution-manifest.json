@@ -1,0 +1,110 @@
+{
+  "checker_files": {
+    "__init__.py": "17da23f04797368936d917320140ffef6a0ac7fdf1c99062bab2f6058bd5ee2a",
+    "aspire_checker.py": "cf7beaecd9ba97ce292bb50849e62decf424b2b97f72cbe580883f5be9e6929e",
+    "cli.py": "e394baf58987010e68b3168d1c76aa78c404d6e6bbbc535c4051a5bb51d41312",
+    "compose_checker.py": "6936e8a22aef0c524e3b3f193c571a243eaff6b52258881ead954b948e92770b",
+    "evaluator.py": "469ee5ef9aab02a8d9c7403a0b507cf92f39fb5cc0ec3196c358c0641e69a3e8",
+    "execution.py": "da26370c280cf4832b8c9a0d18212291f63f1f807a03185d82a9fdbe848ff61c",
+    "manifest.py": "811eb668cabf5edeb3b50409124c04d01e4a329ad805136f82fa79d0222e2993",
+    "models.py": "c5c638c957be542520025c7f96bd87d5dfb3f299675f4e2fe879b0074b4bb719"
+  },
+  "checker_git_revision": "12129caa031fc7aa8d418f48396b68f7c09b8bc7",
+  "configuration": {
+    "mode": "offline",
+    "ordering": "assessment_id",
+    "profiles": {
+      "astronomy-shop": {
+        "aliases": {},
+        "env": ".env",
+        "id": "direct-compose-imports-v1",
+        "original_path": "compose.yaml",
+        "overlay": "compose.full.yaml",
+        "parser": "compose",
+        "registries": [],
+        "services": [
+          "accounting",
+          "ad",
+          "cart",
+          "checkout",
+          "currency",
+          "email",
+          "frontend",
+          "payment",
+          "product-catalog",
+          "quote",
+          "recommendation",
+          "shipping"
+        ]
+      },
+      "eshop": {
+        "aliases": {},
+        "id": "direct-aspire-initializers-v1",
+        "original_path": "src/eShop.AppHost/Program.cs",
+        "parser": "aspire",
+        "registries": [],
+        "services": [
+          "basket-api",
+          "catalog-api",
+          "identity-api",
+          "order-processor",
+          "ordering-api",
+          "payment-processor",
+          "webapp",
+          "webhooks-api",
+          "webhooksclient"
+        ]
+      },
+      "teastore": {
+        "aliases": {},
+        "id": "default-compose-registry-address-v1",
+        "original_path": "examples/docker/docker-compose_default.yaml",
+        "parser": "compose",
+        "registries": [
+          "registry"
+        ],
+        "registry_key": "REGISTRY_HOST",
+        "services": [
+          "auth",
+          "image",
+          "persistence",
+          "recommender",
+          "webui"
+        ]
+      }
+    }
+  },
+  "dependencies": {
+    "iedc": "1.0.0",
+    "ruamel.yaml": "0.19.1",
+    "tree-sitter": "0.27.0",
+    "tree-sitter-c-sharp": "0.25.0"
+  },
+  "inputs": {
+    "cases/study/ablation-v1/astronomy-shop/contracts.yaml": "cf10ea60ce0f15c59c8ef2fde764d508e6e0edcc0d8d3022aa7e8ef1b417512c",
+    "cases/study/ablation-v1/eshop/contracts.yaml": "6413cbb6b5ec1e1042f653e7ff48e2ff0cd3a2196fa99ab06ddc387e49c163af",
+    "cases/study/ablation-v1/teastore/contracts.yaml": "956816927be8d5860c54b87e1f11022b6fafa6080d2097e1ad6fddba3e9dbdc0",
+    "cases/study/acquisition-v2/teastore/contracts.yaml": "e4b59d32da0d1dfa9d6552701567fecfa7e095f12f205279793e1a51ad2dd447",
+    "evidence/study/completeness-v1/astronomy-shop/AS-M07/compose.yaml": "96a6cf14036eb56e4e74341641eb0dc5a83dbf7065e0ae65543503e9e53336fe",
+    "evidence/study/completeness-v1/astronomy-shop/AS-M08/compose.yaml": "5b0cc0a6297b874e38b91d3efa83485fea1aefd8c6b8e5d45f619f94c73c515e",
+    "evidence/study/completeness-v1/astronomy-shop/AS-M09/compose.yaml": "343149b0fbcaa0d340c0a9013b0524e50b934c1419ef67c14c89f60a33726c9a",
+    "evidence/study/completeness-v1/astronomy-shop/AS-M11/compose.yaml": "700acf21c117766ac6cb35bd1a802fee2f953475f2c87ae1eb633c5fd63db286",
+    "evidence/study/completeness-v1/astronomy-shop/baseline/compose.yaml": "501d4eb31d2c972bf4bcdbedcfa185d4728d3db87d5d56a51f5fc855cea01a29",
+    "evidence/study/completeness-v1/astronomy-shop/compose.full.yaml": "a9d53f12e95e5e9572c219da815ed3489b5d71e8690f81078e157161645d87f2",
+    "evidence/study/completeness-v1/eshop/ES-M06/Program.cs": "4acf0cfda12d9320b06c219fbe501a130021c192f88ca86fb12048aff793b3e3",
+    "evidence/study/completeness-v1/eshop/ES-M07/Program.cs": "c2279b70b0a587b710dda88f29ddd510121e9824fa9af37c5c6090f466eacf71",
+    "evidence/study/completeness-v1/eshop/ES-M08/Program.cs": "d79697d14e22110498870e1ab8a089900680c6cd6f0c95f8af60f2a4e77df466",
+    "evidence/study/completeness-v1/eshop/ES-M09/Program.cs": "37d45a6fa93a8e8935e2e13017c0a64ac398c19567e16957911763ac0d7bbf83",
+    "evidence/study/completeness-v1/eshop/ES-M11/Program.cs": "28225c1b84fa60f40ca07309188e4c23e6a02e358ce71fe21f4749f158b33d79",
+    "evidence/study/completeness-v1/eshop/baseline/Program.cs": "e4a75b56a283458c8a961fe65f03cd00b82e9a2d2c42a21add4d946cbaa17c5a",
+    "evidence/study/completeness-v1/teastore/TS-M06/docker-compose_default.yaml": "8a0ff04afd98da084cc804a1426f831e3518e49987eedf4f259c0b0f62676e83",
+    "evidence/study/completeness-v1/teastore/TS-M07/docker-compose_default.yaml": "25066e7e678c0c1963ae80c1b07017c29ccdb4bd7c9d5d0f07263d55fae286fa",
+    "evidence/study/completeness-v1/teastore/TS-M08/docker-compose_default.yaml": "7d8a49fd137025ec3484c08de9fbd8308de7f75723d59d33c305008c16db93f6",
+    "evidence/study/completeness-v1/teastore/TS-M09/docker-compose_default.yaml": "dbfbdcba5725b1210e3be42180938e261c7e5e14a18e2dfc4d7b6daba12d69e5",
+    "evidence/study/completeness-v1/teastore/TS-M11/docker-compose_default.yaml": "d05e539aeade857669d97494caa96d40e2062f58f4e054790235a441e9ac8dbb",
+    "evidence/study/completeness-v1/teastore/baseline/docker-compose_default.yaml": "ab8c063d43aeb3b3e58ce8ae19e29b8bd35b365e26fa3b8c3e5915d4a4d2336a",
+    "subjects/astronomy-shop/.env": "4bd47690770336dcdd68fe217436ad9640d5cadc98dfaffa61450ee4cf882334"
+  },
+  "manifest_sha256": "701d4f8a41b05791808aaa6e186514828c3f569b5cc17fb9b623da31d2df61c1",
+  "python": "3.12.10"
+}
