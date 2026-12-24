@@ -1,0 +1,166 @@
+{
+  "number_of_reviewers": 2,
+  "number_of_reviewed_cases": 3,
+  "counting_unit": "Overall counts refer to paired contract verdicts, one per mutation and role. Each field below uses one pair per mutation. UNKNOWN and INDETERMINATE are recorded categories.",
+  "paired_count": 6,
+  "agreement_count": 5,
+  "disagreement_count": 1,
+  "raw_agreement": 0.8333333333333334,
+  "raw_agreement_percentage": 83.33,
+  "baseline_presence_agreement": {
+    "paired_count": 3,
+    "agreement_count": 3,
+    "disagreement_count": 0,
+    "raw_agreement": 1,
+    "raw_agreement_percentage": 100,
+    "reviewer_a": {
+      "PRESENT": 3
+    },
+    "reviewer_b": {
+      "PRESENT": 3
+    },
+    "expected_agreement": 1,
+    "kappa": null,
+    "kappa_reason": "Both reviewers used the same single category. Expected agreement is 1, so the denominator is zero."
+  },
+  "baseline_verdict_agreement": {
+    "paired_count": 3,
+    "agreement_count": 3,
+    "disagreement_count": 0,
+    "raw_agreement": 1,
+    "raw_agreement_percentage": 100,
+    "reviewer_a": {
+      "SATISFIED": 3
+    },
+    "reviewer_b": {
+      "SATISFIED": 3
+    },
+    "expected_agreement": 1,
+    "kappa": null,
+    "kappa_reason": "Both reviewers used the same single category. Expected agreement is 1, so the denominator is zero."
+  },
+  "mutant_presence_agreement": {
+    "paired_count": 3,
+    "agreement_count": 2,
+    "disagreement_count": 1,
+    "raw_agreement": 0.6666666666666666,
+    "raw_agreement_percentage": 66.67,
+    "reviewer_a": {
+      "ABSENT": 3
+    },
+    "reviewer_b": {
+      "ABSENT": 2,
+      "INDETERMINATE": 1
+    },
+    "expected_agreement": 0.6666666666666666,
+    "kappa": 0
+  },
+  "mutant_verdict_agreement": {
+    "paired_count": 3,
+    "agreement_count": 2,
+    "disagreement_count": 1,
+    "raw_agreement": 0.6666666666666666,
+    "raw_agreement_percentage": 66.67,
+    "reviewer_a": {
+      "VIOLATED": 3
+    },
+    "reviewer_b": {
+      "UNKNOWN": 1,
+      "VIOLATED": 2
+    },
+    "expected_agreement": 0.6666666666666666,
+    "kappa": 0
+  },
+  "evidence_sufficiency_agreement": {
+    "paired_count": 3,
+    "agreement_count": 2,
+    "disagreement_count": 1,
+    "raw_agreement": 0.6666666666666666,
+    "raw_agreement_percentage": 66.67,
+    "reviewer_a": {
+      "SUFFICIENT": 3
+    },
+    "reviewer_b": {
+      "INSUFFICIENT": 1,
+      "SUFFICIENT": 2
+    },
+    "expected_agreement": 0.6666666666666666,
+    "kappa": 0
+  },
+  "scope_clarity_agreement": {
+    "paired_count": 3,
+    "agreement_count": 3,
+    "disagreement_count": 0,
+    "raw_agreement": 1,
+    "raw_agreement_percentage": 100,
+    "reviewer_a": {
+      "AMBIGUOUS": 1,
+      "CLEAR": 2
+    },
+    "reviewer_b": {
+      "AMBIGUOUS": 1,
+      "CLEAR": 2
+    },
+    "expected_agreement": 0.5555555555555556,
+    "kappa": 1
+  },
+  "alternative_declaration_agreement": {
+    "paired_count": 3,
+    "agreement_count": 2,
+    "disagreement_count": 1,
+    "raw_agreement": 0.6666666666666666,
+    "raw_agreement_percentage": 66.67,
+    "reviewer_a": {
+      "NO": 3
+    },
+    "reviewer_b": {
+      "NO": 2,
+      "UNDETERMINED": 1
+    },
+    "expected_agreement": 0.6666666666666666,
+    "kappa": 0
+  },
+  "mean_confidence_per_reviewer": {
+    "reviewer_a": 4.333333333333333,
+    "reviewer_b": 4
+  },
+  "kappa_method": "Unweighted Cohen's kappa is computed separately for each field. A constant marginal can yield a defined zero when the other reviewer varies.",
+  "disagreement_details": [
+    {
+      "mutation": "TS-M06",
+      "contract": "TS-C006",
+      "reviewer_a_case_id": "CASE-03",
+      "reviewer_b_case_id": "CASE-03",
+      "field": "mutant_presence",
+      "reviewer_a": "ABSENT",
+      "reviewer_b": "INDETERMINATE"
+    },
+    {
+      "mutation": "TS-M06",
+      "contract": "TS-C006",
+      "reviewer_a_case_id": "CASE-03",
+      "reviewer_b_case_id": "CASE-03",
+      "field": "mutant_verdict",
+      "reviewer_a": "VIOLATED",
+      "reviewer_b": "UNKNOWN"
+    },
+    {
+      "mutation": "TS-M06",
+      "contract": "TS-C006",
+      "reviewer_a_case_id": "CASE-03",
+      "reviewer_b_case_id": "CASE-03",
+      "field": "evidence_sufficiency",
+      "reviewer_a": "SUFFICIENT",
+      "reviewer_b": "INSUFFICIENT"
+    },
+    {
+      "mutation": "TS-M06",
+      "contract": "TS-C006",
+      "reviewer_a_case_id": "CASE-03",
+      "reviewer_b_case_id": "CASE-03",
+      "field": "alternative_declaration",
+      "reviewer_a": "NO",
+      "reviewer_b": "UNDETERMINED"
+    }
+  ]
+}

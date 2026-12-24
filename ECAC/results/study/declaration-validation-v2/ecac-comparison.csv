@@ -1,0 +1,7 @@
+mutation,contract,system,role,validation_id,ecac_without_certificate,ecac_with_certificate,reviewer_a_verdict,reviewer_b_verdict,reviewers_agree,agreed_expert_verdict,ecac_matches_reviewer_a,ecac_matches_reviewer_b,ecac_matches_agreed_experts,certificate_enabled_new_decision,independently_confirmed_new_violation
+AS-M07,AS-C007,astronomy-shop,baseline,D-bfca246d2e6122c6,SATISFIED,SATISFIED,SATISFIED,SATISFIED,True,SATISFIED,True,True,True,False,False
+AS-M07,AS-C007,astronomy-shop,mutant,D-e2adf6161c790ada,UNKNOWN,VIOLATED,VIOLATED,VIOLATED,True,VIOLATED,True,True,True,True,True
+ES-M06,ES-C006,eshop,baseline,D-9843f75b71c1fbb6,SATISFIED,SATISFIED,SATISFIED,SATISFIED,True,SATISFIED,True,True,True,False,False
+ES-M06,ES-C006,eshop,mutant,D-45d24c744648d737,UNKNOWN,VIOLATED,VIOLATED,VIOLATED,True,VIOLATED,True,True,True,True,True
+TS-M06,TS-C006,teastore,baseline,D-e7cbf3d094a46683,SATISFIED,SATISFIED,SATISFIED,SATISFIED,True,SATISFIED,True,True,True,False,False
+TS-M06,TS-C006,teastore,mutant,D-c165c9aace875354,UNKNOWN,VIOLATED,VIOLATED,UNKNOWN,False,,True,False,,True,False

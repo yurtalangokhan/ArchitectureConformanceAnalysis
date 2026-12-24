@@ -1,0 +1,229 @@
+{
+  "reviewed_mutations": 3,
+  "distinct_mutant_queries": 3,
+  "supporting_baseline_assessments": 3,
+  "independent_reviewers": 2,
+  "total_individual_assessments": 12,
+  "assessment_units": {
+    "reviewer_case_records": 6,
+    "individual_baseline_verdicts": 6,
+    "individual_mutant_verdicts": 6,
+    "definition": "Each baseline or mutant verdict by one reviewer is one individual assessment. Supporting baselines count paired cases."
+  },
+  "reviewer_basis": "Distinct reviewer IDs in the submissions. The records alone cannot establish blinding or procedural independence.",
+  "mutant_verdict_agreement": {
+    "paired_count": 3,
+    "agreement_count": 2,
+    "disagreement_count": 1,
+    "raw_agreement": 0.6666666666666666,
+    "raw_agreement_percentage": 66.67
+  },
+  "baseline_verdict_agreement": {
+    "paired_count": 3,
+    "agreement_count": 3,
+    "disagreement_count": 0,
+    "raw_agreement": 1,
+    "raw_agreement_percentage": 100
+  },
+  "certificate_enabled_violation_candidates": 3,
+  "independently_confirmed_new_violations": 2,
+  "independently_confirmed_transitions": 2,
+  "unconfirmed_violations": 1,
+  "disputed_cases": 1,
+  "unknown_cases": 1,
+  "case_sets": {
+    "confirmed_new_violations": [
+      "AS-M07",
+      "ES-M06"
+    ],
+    "confirmed_transitions": [
+      "AS-M07",
+      "ES-M06"
+    ],
+    "unconfirmed_violations": [
+      "TS-M06"
+    ],
+    "disputed_verdicts": [
+      "TS-M06"
+    ],
+    "any_reviewer_unknown": [
+      "TS-M06"
+    ],
+    "definition": "Counts use distinct mutations. A verdict disagreement and an UNKNOWN rating can occur on the same case. ECAC abstentions are separate."
+  },
+  "evidence_sufficiency_summary": {
+    "reviewer_a": {
+      "SUFFICIENT": 3
+    },
+    "reviewer_b": {
+      "INSUFFICIENT": 1,
+      "SUFFICIENT": 2
+    },
+    "overall": {
+      "INSUFFICIENT": 1,
+      "SUFFICIENT": 5
+    }
+  },
+  "confidence_summary": {
+    "scale": [
+      1,
+      5
+    ],
+    "reviewer_a": {
+      "n": 3,
+      "mean": 4.333333333333333,
+      "distribution": {
+        "3": 1,
+        "5": 2
+      }
+    },
+    "reviewer_b": {
+      "n": 3,
+      "mean": 4,
+      "distribution": {
+        "3": 1,
+        "4": 1,
+        "5": 1
+      }
+    },
+    "overall": {
+      "n": 6,
+      "mean": 4.166666666666667
+    }
+  },
+  "ecac_expert_agreement": {
+    "basis": "Exact verdict matches, including UNKNOWN. The joint comparison is restricted to cases with equal reviewer verdicts.",
+    "baseline": {
+      "without_certificate": {
+        "reviewer_a": {
+          "matches": 3,
+          "compared": 3
+        },
+        "reviewer_b": {
+          "matches": 3,
+          "compared": 3
+        },
+        "agreed_experts": {
+          "matches": 3,
+          "compared": 3
+        }
+      },
+      "with_certificate": {
+        "reviewer_a": {
+          "matches": 3,
+          "compared": 3
+        },
+        "reviewer_b": {
+          "matches": 3,
+          "compared": 3
+        },
+        "agreed_experts": {
+          "matches": 3,
+          "compared": 3
+        }
+      }
+    },
+    "mutant": {
+      "without_certificate": {
+        "reviewer_a": {
+          "matches": 0,
+          "compared": 3
+        },
+        "reviewer_b": {
+          "matches": 1,
+          "compared": 3
+        },
+        "agreed_experts": {
+          "matches": 0,
+          "compared": 2
+        }
+      },
+      "with_certificate": {
+        "reviewer_a": {
+          "matches": 3,
+          "compared": 3
+        },
+        "reviewer_b": {
+          "matches": 2,
+          "compared": 3
+        },
+        "agreed_experts": {
+          "matches": 2,
+          "compared": 2
+        }
+      }
+    }
+  },
+  "unresolved_disagreements": [
+    {
+      "mutation": "TS-M06",
+      "contract": "TS-C006",
+      "fields": {
+        "mutant_presence": {
+          "reviewer_a": "ABSENT",
+          "reviewer_b": "INDETERMINATE"
+        },
+        "mutant_verdict": {
+          "reviewer_a": "VIOLATED",
+          "reviewer_b": "UNKNOWN"
+        },
+        "evidence_sufficiency": {
+          "reviewer_a": "SUFFICIENT",
+          "reviewer_b": "INSUFFICIENT"
+        },
+        "alternative_declaration": {
+          "reviewer_a": "NO",
+          "reviewer_b": "UNDETERMINED"
+        }
+      }
+    }
+  ],
+  "query_overlap_check": {
+    "previous_distinct_queries": 18,
+    "targeted_mutant_validation_ids": [
+      "D-e2adf6161c790ada",
+      "D-45d24c744648d737",
+      "D-c165c9aace875354"
+    ],
+    "overlapping_validation_ids": [],
+    "combined_distinct_queries": 21,
+    "comparison_basis": "Both prior reviewer ID sets and declarations-completed.csv matched the published normalized SHA-256 digests and the earlier review set. The union excludes supporting baselines and does not pool ratings."
+  },
+  "source_checks": {
+    "missing_required_fields": [],
+    "invalid_values": [],
+    "blank_optional_comments": [
+      {
+        "reviewer": "reviewer-a",
+        "case_id": "CASE-01"
+      },
+      {
+        "reviewer": "reviewer-a",
+        "case_id": "CASE-02"
+      },
+      {
+        "reviewer": "reviewer-a",
+        "case_id": "CASE-03"
+      }
+    ],
+    "form_and_packet_id_differences": [],
+    "case_mapping_sha256": "f4aad738fa0209e21bbfdef1a8797e931df55393c1fb3963aa87b13923edda08",
+    "reviewer_a_sha256": "8934c773ba3fb61c6d49b51d54b13c8740c722d1f2cd9263d91f80ed9a27f016",
+    "reviewer_b_sha256": "7f334c3c3288193a138018f0e4483c736db55242816a3fdb6c413aa8efc7e30b",
+    "id_check": "The case IDs in each workbook's evidence paths match the form rows and case-mapping.json. The CSV files preserve these paths verbatim. Reviewer B's archived packet uses a different folder order. The lookup maps form IDs to archived folders by contract.",
+    "ecac_selection": {
+      "view": "Bounded",
+      "intent": "DECLARED",
+      "without_certificate": "ECAC",
+      "with_certificate": "ECAC with certificates",
+      "matched_method_rows": 6,
+      "matched_context_rows": 6,
+      "matched_changed_rows": 3
+    },
+    "archived_reviewer_b_folder_by_form_id": {
+      "CASE-01": "CASE-02",
+      "CASE-02": "CASE-03",
+      "CASE-03": "CASE-01"
+    }
+  }
+}
